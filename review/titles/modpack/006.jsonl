@@ -1978,13 +1978,13 @@
 {"id":"pZNSVepe","en":"REM OPTIMIZE","zh_draft":"","zh_ai":"REM优化","zh_human":"","zh":"REM优化","status":"ai"}
 {"id":"f4v13PJF","en":"DreamShift Enhanced+","zh_draft":"","zh_ai":"梦移增强+","zh_human":"","zh":"梦移增强+","status":"ai"}
 {"id":"qQTCMjF0","en":"Vanilla in Motion","zh_draft":"","zh_ai":"原味动起来","zh_human":"","zh":"原味动起来","status":"ai"}
-{"id":"7ssBN3jo","en":"CobblemonEspañol","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7uZ2IWJw","en":"SMC Vanilla","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wYj9L2Rl","en":"Bogwood Deep Freeze | Matcha Flavoured","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BXo6bQk1","en":"Wilder Adventures","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1LEUJtER","en":"Create Energized","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ugjhWRKQ","en":"STRASHILKA: The Broken Script","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"5WDRhjZb","en":"Create-ively Optimized","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"5jBgGWLo","en":"VO fps preset","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nmXU0WDH","en":"Cobblemon Dystoria Light","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"prJJiS1k","en":"Hardly Optimized","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"7ssBN3jo","en":"CobblemonEspañol","zh_draft":"","zh_ai":"Cobblemon 西班牙语","zh_human":"","zh":"Cobblemon 西班牙语","status":"ai"}
+{"id":"7uZ2IWJw","en":"SMC Vanilla","zh_draft":"","zh_ai":"SMC 原味","zh_human":"","zh":"SMC 原味","status":"ai"}
+{"id":"wYj9L2Rl","en":"Bogwood Deep Freeze | Matcha Flavoured","zh_draft":"","zh_ai":"泥炭木深层冷冻 | 抹茶口味","zh_human":"","zh":"泥炭木深层冷冻 | 抹茶口味","status":"ai"}
+{"id":"BXo6bQk1","en":"Wilder Adventures","zh_draft":"","zh_ai":"荒野冒险","zh_human":"","zh":"荒野冒险","status":"ai"}
+{"id":"1LEUJtER","en":"Create Energized","zh_draft":"","zh_ai":"Create 充能","zh_human":"","zh":"Create 充能","status":"ai"}
+{"id":"ugjhWRKQ","en":"STRASHILKA: The Broken Script","zh_draft":"","zh_ai":"STRASHILKA：破碎的脚本","zh_human":"","zh":"STRASHILKA：破碎的脚本","status":"ai"}
+{"id":"5WDRhjZb","en":"Create-ively Optimized","zh_draft":"","zh_ai":"创意优化 Create","zh_human":"","zh":"创意优化 Create","status":"ai"}
+{"id":"5jBgGWLo","en":"VO fps preset","zh_draft":"","zh_ai":"VO fps 预设","zh_human":"","zh":"VO fps 预设","status":"ai"}
+{"id":"nmXU0WDH","en":"Cobblemon Dystoria Light","zh_draft":"","zh_ai":"Cobblemon Dystoria 光明","zh_human":"","zh":"Cobblemon Dystoria 光明","status":"ai"}
+{"id":"prJJiS1k","en":"Hardly Optimized","zh_draft":"","zh_ai":"勉强优化","zh_human":"","zh":"勉强优化","status":"ai"}
