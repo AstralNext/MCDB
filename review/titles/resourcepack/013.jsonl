@@ -316,8 +316,8 @@
 {"id":"pfFt3Kap","en":"Candy Mace","zh_draft":"","zh_ai":"糖果麦斯","zh_human":"","zh":"糖果麦斯","status":"ai"}
 {"id":"s8gu5AVv","en":"Shader Panorama of Chaos Cubed","zh_draft":"","zh_ai":"混沌立方着色全景","zh_human":"","zh":"混沌立方着色全景","status":"ai"}
 {"id":"wRNQo590","en":"Objection Totem","zh_draft":"","zh_ai":"异议图腾","zh_human":"","zh":"异议图腾","status":"ai"}
-{"id":"TvcJANtv","en":"Clear Water and Lava","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GeEL3cNl","en":"The Broken Script - Morningstar's OST Retakes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LArWH5yr","en":"Utility Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2P8kSmt1","en":"Villar's Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zGfHszaU","en":"Calm4 Returns","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"TvcJANtv","en":"Clear Water and Lava","zh_draft":"","zh_ai":"清水与岩浆","zh_human":"","zh":"清水与岩浆","status":"ai"}
+{"id":"GeEL3cNl","en":"The Broken Script - Morningstar's OST Retakes","zh_draft":"","zh_ai":"破碎剧本 - 晨星原声带重录","zh_human":"","zh":"破碎剧本 - 晨星原声带重录","status":"ai"}
+{"id":"LArWH5yr","en":"Utility Pack","zh_draft":"","zh_ai":"实用包","zh_human":"","zh":"实用包","status":"ai"}
+{"id":"2P8kSmt1","en":"Villar's Pack","zh_draft":"","zh_ai":"维拉包","zh_human":"","zh":"维拉包","status":"ai"}
+{"id":"zGfHszaU","en":"Calm4 Returns","zh_draft":"","zh_ai":"平静4回归","zh_human":"","zh":"平静4回归","status":"ai"}
