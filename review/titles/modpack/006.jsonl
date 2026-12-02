@@ -2061,11 +2061,11 @@
 {"id":"3PcObb3L","en":"ClassicNightmare.exe","zh_draft":"","zh_ai":"经典噩梦.exe","zh_human":"","zh":"经典噩梦.exe","status":"ai"}
 {"id":"71v97qip","en":"Avaria","zh_draft":"","zh_ai":"Avaria","zh_human":"","zh":"Avaria","status":"ai"}
 {"id":"7VFXDm7c","en":"Cobblemon Academy","zh_draft":"","zh_ai":"圆石兽学院","zh_human":"","zh":"圆石兽学院","status":"ai"}
-{"id":"zzTOC1Bx","en":"Deckified Craft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2RFmjP5N","en":"Tekkit Reborn","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"sGHp9MRG","en":"optimized and pretty Minecraft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7YqIL4kf","en":"AxaCraft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LMOQX7eR","en":"Freddy Optimized","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FewMGHfr","en":"TheJoCraft's CraftAttack 14-Modpack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BF4xTtrf","en":"PECOLIX SURVIVAL","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uWKrmbX6","en":"MC Duels","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"zzTOC1Bx","en":"Deckified Craft","zh_draft":"","zh_ai":"卡牌化工艺","zh_human":"","zh":"卡牌化工艺","status":"ai"}
+{"id":"2RFmjP5N","en":"Tekkit Reborn","zh_draft":"","zh_ai":"泰克重生","zh_human":"","zh":"泰克重生","status":"ai"}
+{"id":"sGHp9MRG","en":"optimized and pretty Minecraft","zh_draft":"","zh_ai":"优化美化Minecraft","zh_human":"","zh":"优化美化Minecraft","status":"ai"}
+{"id":"7YqIL4kf","en":"AxaCraft","zh_draft":"","zh_ai":"艾克斯工坊","zh_human":"","zh":"艾克斯工坊","status":"ai"}
+{"id":"LMOQX7eR","en":"Freddy Optimized","zh_draft":"","zh_ai":"弗雷迪优化","zh_human":"","zh":"弗雷迪优化","status":"ai"}
+{"id":"FewMGHfr","en":"TheJoCraft's CraftAttack 14-Modpack","zh_draft":"","zh_ai":"TheJoCraft的CraftAttack 14模组包","zh_human":"","zh":"TheJoCraft的CraftAttack 14模组包","status":"ai"}
+{"id":"BF4xTtrf","en":"PECOLIX SURVIVAL","zh_draft":"","zh_ai":"PECOLIX生存","zh_human":"","zh":"PECOLIX生存","status":"ai"}
+{"id":"uWKrmbX6","en":"MC Duels","zh_draft":"","zh_ai":"MCDuels","zh_human":"","zh":"MCDuels","status":"ai"}
