@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-05T23:13:01Z",
-  "total_hits_reported": 171375,
-  "unique_projects": 176965,
-  "before": 176770,
-  "new_inserted": 195,
-  "meta_refreshed": 171181,
-  "review_lines_appended": 195,
-  "source_exported": 176965,
-  "pages": 1714,
+  "updated_at": "2026-12-06T23:18:47Z",
+  "total_hits_reported": 171503,
+  "unique_projects": 177194,
+  "before": 176965,
+  "new_inserted": 229,
+  "meta_refreshed": 171275,
+  "review_lines_appended": 229,
+  "source_exported": 177194,
+  "pages": 1716,
   "storage": "jsonl"
 }
