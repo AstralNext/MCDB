@@ -2310,30 +2310,30 @@
 {"id":"66tRTmnX","en":"Feeding Trough","zh_draft":"","zh_ai":"喂食槽","zh_human":"","zh":"喂食槽","status":"ai"}
 {"id":"krE00vM2","en":"Smoking Plus +1","zh_draft":"","zh_ai":"吸烟+1","zh_human":"","zh":"吸烟+1","status":"ai"}
 {"id":"oaJI3ewg","en":"Blasting Plus +1","zh_draft":"","zh_ai":"爆破+1","zh_human":"","zh":"爆破+1","status":"ai"}
-{"id":"UcroN4fZ","en":"Pym","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"C3m5F8BW","en":"XLuke44's MeeCreeps","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lHhMw6ze","en":"Suit Yourself","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hRT19d7o","en":"Machine Metrics","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"JR6gGjyv","en":"SafeSave","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"fw81daKJ","en":"Smart Harvest","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dIQgiN3Y","en":"Stream Chat Overlay","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iOwHzsM6","en":"Just Metal","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"czembsaQ","en":"Leaf It!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"TuEDh6Pg","en":"Wolf Of Minestreet","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"m8sbA4GS","en":"RedFox's Elytra Trinket","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uOmoPNFE","en":"Create Crystallized","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1jttMNN0","en":"Pooper List","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dU10nI3J","en":"VoteLite","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YQfNUZZ2","en":"Standing on Air","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IotF2lD8","en":"Multishot Bow Mod","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uaKt7mny","en":"Drone RC Weapons & More","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"15jzzz57","en":"Ring World Switch","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"SU7wkt9e","en":"Lightning Potion","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"gnSYP29H","en":"Tensura Size Scaling","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qYIBS1Tg","en":"Danciests Dirt Progression","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DzIL3VB1","en":"Water Bottle Oxidation","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"SqjZ2oEM","en":"Glowing Teammates","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qpr4rkoi","en":"e4steam Friends","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FJmnA0O2","en":"Doorbreaker","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UIjqjq4X","en":"justCombat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Wj53YMNA","en":"Stasis Chambers Reborn","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"UcroN4fZ","en":"Pym","zh_draft":"","zh_ai":"Pym","zh_human":"","zh":"Pym","status":"ai"}
+{"id":"C3m5F8BW","en":"XLuke44's MeeCreeps","zh_draft":"","zh_ai":"XLuke44的MeeCreeps","zh_human":"","zh":"XLuke44的MeeCreeps","status":"ai"}
+{"id":"lHhMw6ze","en":"Suit Yourself","zh_draft":"","zh_ai":"随心所欲","zh_human":"","zh":"随心所欲","status":"ai"}
+{"id":"hRT19d7o","en":"Machine Metrics","zh_draft":"","zh_ai":"机器指标","zh_human":"","zh":"机器指标","status":"ai"}
+{"id":"JR6gGjyv","en":"SafeSave","zh_draft":"","zh_ai":"安全保存","zh_human":"","zh":"安全保存","status":"ai"}
+{"id":"fw81daKJ","en":"Smart Harvest","zh_draft":"","zh_ai":"智能收割","zh_human":"","zh":"智能收割","status":"ai"}
+{"id":"dIQgiN3Y","en":"Stream Chat Overlay","zh_draft":"","zh_ai":"流聊天覆盖","zh_human":"","zh":"流聊天覆盖","status":"ai"}
+{"id":"iOwHzsM6","en":"Just Metal","zh_draft":"","zh_ai":"仅金属","zh_human":"","zh":"仅金属","status":"ai"}
+{"id":"czembsaQ","en":"Leaf It!","zh_draft":"","zh_ai":"让它去吧！","zh_human":"","zh":"让它去吧！","status":"ai"}
+{"id":"TuEDh6Pg","en":"Wolf Of Minestreet","zh_draft":"","zh_ai":"矿街之狼","zh_human":"","zh":"矿街之狼","status":"ai"}
+{"id":"m8sbA4GS","en":"RedFox's Elytra Trinket","zh_draft":"","zh_ai":"红狐的翼饰","zh_human":"","zh":"红狐的翼饰","status":"ai"}
+{"id":"uOmoPNFE","en":"Create Crystallized","zh_draft":"","zh_ai":"创造结晶","zh_human":"","zh":"创造结晶","status":"ai"}
+{"id":"1jttMNN0","en":"Pooper List","zh_draft":"","zh_ai":"便便列表","zh_human":"","zh":"便便列表","status":"ai"}
+{"id":"dU10nI3J","en":"VoteLite","zh_draft":"","zh_ai":"轻投票","zh_human":"","zh":"轻投票","status":"ai"}
+{"id":"YQfNUZZ2","en":"Standing on Air","zh_draft":"","zh_ai":"空中站立","zh_human":"","zh":"空中站立","status":"ai"}
+{"id":"IotF2lD8","en":"Multishot Bow Mod","zh_draft":"","zh_ai":"连射弓模组","zh_human":"","zh":"连射弓模组","status":"ai"}
+{"id":"uaKt7mny","en":"Drone RC Weapons & More","zh_draft":"","zh_ai":"无人机遥控武器与更多","zh_human":"","zh":"无人机遥控武器与更多","status":"ai"}
+{"id":"15jzzz57","en":"Ring World Switch","zh_draft":"","zh_ai":"环世界开关","zh_human":"","zh":"环世界开关","status":"ai"}
+{"id":"SU7wkt9e","en":"Lightning Potion","zh_draft":"","zh_ai":"闪电药水","zh_human":"","zh":"闪电药水","status":"ai"}
+{"id":"gnSYP29H","en":"Tensura Size Scaling","zh_draft":"","zh_ai":"Tensura尺寸缩放","zh_human":"","zh":"Tensura尺寸缩放","status":"ai"}
+{"id":"qYIBS1Tg","en":"Danciests Dirt Progression","zh_draft":"","zh_ai":"舞者泥土进步","zh_human":"","zh":"舞者泥土进步","status":"ai"}
+{"id":"DzIL3VB1","en":"Water Bottle Oxidation","zh_draft":"","zh_ai":"水瓶氧化","zh_human":"","zh":"水瓶氧化","status":"ai"}
+{"id":"SqjZ2oEM","en":"Glowing Teammates","zh_draft":"","zh_ai":"发光队友","zh_human":"","zh":"发光队友","status":"ai"}
+{"id":"qpr4rkoi","en":"e4steam Friends","zh_draft":"","zh_ai":"e4steam朋友","zh_human":"","zh":"e4steam朋友","status":"ai"}
+{"id":"FJmnA0O2","en":"Doorbreaker","zh_draft":"","zh_ai":"破门者","zh_human":"","zh":"破门者","status":"ai"}
+{"id":"UIjqjq4X","en":"justCombat","zh_draft":"","zh_ai":"justCombat","zh_human":"","zh":"justCombat","status":"ai"}
+{"id":"Wj53YMNA","en":"Stasis Chambers Reborn","zh_draft":"","zh_ai":"静止室重生","zh_human":"","zh":"静止室重生","status":"ai"}
