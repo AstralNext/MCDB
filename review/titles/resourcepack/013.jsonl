@@ -734,34 +734,34 @@
 {"id":"QSF7lTOJ","en":"Mystic Orb Totem","zh_draft":"","zh_ai":"神秘球图腾","zh_human":"","zh":"神秘球图腾","status":"ai"}
 {"id":"OV6g8Bxt","en":"nika models","zh_draft":"","zh_ai":"nika 模型","zh_human":"","zh":"nika 模型","status":"ai"}
 {"id":"PCjDNh9S","en":"Netherite Update RP","zh_draft":"","zh_ai":"下界合金更新角色扮演模式","zh_human":"","zh":"下界合金更新角色扮演模式","status":"ai"}
-{"id":"Am5Fk3iG","en":"Better Glowing Ores","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"PVM6YP3s","en":"Nova sky","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AjWRGFzD","en":"Citrus Sky","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WFAEhp8N","en":"Grassier Grass","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mfzn9ebl","en":"Irridescent Equipment","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4pF8gvMA","en":"Latteko_s Rose GUI","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hxzdU56T","en":"Blue Pearls","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uLUGtLoA","en":"【MTR4】Commuter Train Kit Type-A|通勤車両キットA","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DYgWVeBP","en":"Smooth Click Sound","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"XFPVoOfD","en":"Chilling_Fish's Enchantment Display","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kGAAhjeQ","en":"Shinx Totem of Undying","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6SgE3qdi","en":"Small Fireworks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"S7SuW5EG","en":"Stryke","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bb8dyIkg","en":"Red Pearls","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"EJbbB7yh","en":"Glooby Sound Effects","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UBjNspfq","en":"WynnReskinned - Tiny Two","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bGeSeADt","en":"Purple Glowstone","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"gvxUxnyP","en":"Fancy Tools","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"17sZKhfq","en":"Frostbitten Iceologers","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BTCL6Oz3","en":"Crow's Crow","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bOv92Efj","en":"WynnReskinned - Tiny Soosu","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cyMfAJYh","en":"Gray Simple Snow","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"linXsLZ6","en":"Rainbow Texture","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IEnoZrib","en":"agm-anime","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"5xuIFrHr","en":"Crow's Black Cats","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"76Kwae5q","en":"Furigane","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ISfHvoIi","en":"Pale Oak Birch Replacement","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iBGHjxFi","en":"Chinese Mythology Mash-Up Concept Update","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lIZW7Tii","en":"Panda Hearts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oHG0xbfo","en":"Glassy Ice","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ChGwNTBC","en":"birch to poplar","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"Am5Fk3iG","en":"Better Glowing Ores","zh_draft":"","zh_ai":"更好的发光矿石","zh_human":"","zh":"更好的发光矿石","status":"ai"}
+{"id":"PVM6YP3s","en":"Nova sky","zh_draft":"","zh_ai":"新星天空","zh_human":"","zh":"新星天空","status":"ai"}
+{"id":"AjWRGFzD","en":"Citrus Sky","zh_draft":"","zh_ai":"柑橘天空","zh_human":"","zh":"柑橘天空","status":"ai"}
+{"id":"WFAEhp8N","en":"Grassier Grass","zh_draft":"","zh_ai":"更茂盛的草","zh_human":"","zh":"更茂盛的草","status":"ai"}
+{"id":"mfzn9ebl","en":"Irridescent Equipment","zh_draft":"","zh_ai":"彩虹装备","zh_human":"","zh":"彩虹装备","status":"ai"}
+{"id":"4pF8gvMA","en":"Latteko_s Rose GUI","zh_draft":"","zh_ai":"Latteko_s的玫瑰GUI","zh_human":"","zh":"Latteko_s的玫瑰GUI","status":"ai"}
+{"id":"hxzdU56T","en":"Blue Pearls","zh_draft":"","zh_ai":"蓝色珍珠","zh_human":"","zh":"蓝色珍珠","status":"ai"}
+{"id":"uLUGtLoA","en":"【MTR4】Commuter Train Kit Type-A|通勤車両キットA","zh_draft":"","zh_ai":"【MTR4】通勤列车套件A","zh_human":"","zh":"【MTR4】通勤列车套件A","status":"ai"}
+{"id":"DYgWVeBP","en":"Smooth Click Sound","zh_draft":"","zh_ai":"平滑点击声","zh_human":"","zh":"平滑点击声","status":"ai"}
+{"id":"XFPVoOfD","en":"Chilling_Fish's Enchantment Display","zh_draft":"","zh_ai":"Chilling_Fish的附魔显示","zh_human":"","zh":"Chilling_Fish的附魔显示","status":"ai"}
+{"id":"kGAAhjeQ","en":"Shinx Totem of Undying","zh_draft":"","zh_ai":"不朽的Shinx图腾","zh_human":"","zh":"不朽的Shinx图腾","status":"ai"}
+{"id":"6SgE3qdi","en":"Small Fireworks","zh_draft":"","zh_ai":"小型烟花","zh_human":"","zh":"小型烟花","status":"ai"}
+{"id":"S7SuW5EG","en":"Stryke","zh_draft":"","zh_ai":"Stryke","zh_human":"","zh":"Stryke","status":"ai"}
+{"id":"bb8dyIkg","en":"Red Pearls","zh_draft":"","zh_ai":"红色珍珠","zh_human":"","zh":"红色珍珠","status":"ai"}
+{"id":"EJbbB7yh","en":"Glooby Sound Effects","zh_draft":"","zh_ai":"Glooby音效","zh_human":"","zh":"Glooby音效","status":"ai"}
+{"id":"UBjNspfq","en":"WynnReskinned - Tiny Two","zh_draft":"","zh_ai":"WynnReskinned - 小型二","zh_human":"","zh":"WynnReskinned - 小型二","status":"ai"}
+{"id":"bGeSeADt","en":"Purple Glowstone","zh_draft":"","zh_ai":"紫色发光石","zh_human":"","zh":"紫色发光石","status":"ai"}
+{"id":"gvxUxnyP","en":"Fancy Tools","zh_draft":"","zh_ai":"花哨工具","zh_human":"","zh":"花哨工具","status":"ai"}
+{"id":"17sZKhfq","en":"Frostbitten Iceologers","zh_draft":"","zh_ai":"冻伤冰学家","zh_human":"","zh":"冻伤冰学家","status":"ai"}
+{"id":"BTCL6Oz3","en":"Crow's Crow","zh_draft":"","zh_ai":"乌鸦的乌鸦","zh_human":"","zh":"乌鸦的乌鸦","status":"ai"}
+{"id":"bOv92Efj","en":"WynnReskinned - Tiny Soosu","zh_draft":"","zh_ai":"WynnReskinned - 小型松鼠","zh_human":"","zh":"WynnReskinned - 小型松鼠","status":"ai"}
+{"id":"cyMfAJYh","en":"Gray Simple Snow","zh_draft":"","zh_ai":"灰色简单雪","zh_human":"","zh":"灰色简单雪","status":"ai"}
+{"id":"linXsLZ6","en":"Rainbow Texture","zh_draft":"","zh_ai":"彩虹纹理","zh_human":"","zh":"彩虹纹理","status":"ai"}
+{"id":"IEnoZrib","en":"agm-anime","zh_draft":"","zh_ai":"agm动漫","zh_human":"","zh":"agm动漫","status":"ai"}
+{"id":"5xuIFrHr","en":"Crow's Black Cats","zh_draft":"","zh_ai":"乌鸦的黑猫","zh_human":"","zh":"乌鸦的黑猫","status":"ai"}
+{"id":"76Kwae5q","en":"Furigane","zh_draft":"","zh_ai":"毛笔字","zh_human":"","zh":"毛笔字","status":"ai"}
+{"id":"ISfHvoIi","en":"Pale Oak Birch Replacement","zh_draft":"","zh_ai":"苍白橡树桦树替代","zh_human":"","zh":"苍白橡树桦树替代","status":"ai"}
+{"id":"iBGHjxFi","en":"Chinese Mythology Mash-Up Concept Update","zh_draft":"","zh_ai":"中国神话混合概念更新","zh_human":"","zh":"中国神话混合概念更新","status":"ai"}
+{"id":"lIZW7Tii","en":"Panda Hearts","zh_draft":"","zh_ai":"熊猫心","zh_human":"","zh":"熊猫心","status":"ai"}
+{"id":"oHG0xbfo","en":"Glassy Ice","zh_draft":"","zh_ai":"玻璃冰","zh_human":"","zh":"玻璃冰","status":"ai"}
+{"id":"ChGwNTBC","en":"birch to poplar","zh_draft":"","zh_ai":"桦树到杨树","zh_human":"","zh":"桦树到杨树","status":"ai"}
