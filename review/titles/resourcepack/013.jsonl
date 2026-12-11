@@ -765,9 +765,9 @@
 {"id":"lIZW7Tii","en":"Panda Hearts","zh_draft":"","zh_ai":"熊猫心","zh_human":"","zh":"熊猫心","status":"ai"}
 {"id":"oHG0xbfo","en":"Glassy Ice","zh_draft":"","zh_ai":"玻璃冰","zh_human":"","zh":"玻璃冰","status":"ai"}
 {"id":"ChGwNTBC","en":"birch to poplar","zh_draft":"","zh_ai":"桦树到杨树","zh_human":"","zh":"桦树到杨树","status":"ai"}
-{"id":"7yf41oTi","en":"stardom snowed in","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"rGJrn0sJ","en":"Dark Bedrock","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6xjBaF5O","en":"Theone's Music Disc Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BIMJH5TK","en":"Variatify: Tree Hollows","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"KG15Hzs0","en":"rustic+","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"EFaiC25d","en":"Among Us Player Locator Bar","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"7yf41oTi","en":"stardom snowed in","zh_draft":"","zh_ai":"stardom雪景","zh_human":"","zh":"stardom雪景","status":"ai"}
+{"id":"rGJrn0sJ","en":"Dark Bedrock","zh_draft":"","zh_ai":"暗色基岩","zh_human":"","zh":"暗色基岩","status":"ai"}
+{"id":"6xjBaF5O","en":"Theone's Music Disc Pack","zh_draft":"","zh_ai":"Theone音乐光盘包","zh_human":"","zh":"Theone音乐光盘包","status":"ai"}
+{"id":"BIMJH5TK","en":"Variatify: Tree Hollows","zh_draft":"","zh_ai":"Variatify：树空洞","zh_human":"","zh":"Variatify：树空洞","status":"ai"}
+{"id":"KG15Hzs0","en":"rustic+","zh_draft":"","zh_ai":"乡村+","zh_human":"","zh":"乡村+","status":"ai"}
+{"id":"EFaiC25d","en":"Among Us Player Locator Bar","zh_draft":"","zh_ai":"我们中间玩家定位栏","zh_human":"","zh":"我们中间玩家定位栏","status":"ai"}
