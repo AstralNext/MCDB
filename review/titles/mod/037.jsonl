@@ -2782,22 +2782,22 @@
 {"id":"sI00lpfT","en":"Dokploy Smart Provider","zh_draft":"","zh_ai":"Dokploy智能提供者","zh_human":"","zh":"Dokploy智能提供者","status":"ai"}
 {"id":"R55raDSA","en":"Clean Chunk/Fog Fading","zh_draft":"","zh_ai":"清理区块/雾气消散","zh_human":"","zh":"清理区块/雾气消散","status":"ai"}
 {"id":"jGxGMI6P","en":"Shield Animations","zh_draft":"","zh_ai":"盾牌动画","zh_human":"","zh":"盾牌动画","status":"ai"}
-{"id":"AodOqbPi","en":"Create: Drinks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"yeqnS5M0","en":"From Darkness","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3rrGpAkH","en":"Evoker's Omen","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Mk2g6fFY","en":"Viltrumite: Kryptonians","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"gKRUxWyo","en":"Illager Attack +++","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7sqBHcnR","en":"Totem Armor Status","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DpOeC8N6","en":"Vitals","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"o8pSQmnK","en":"Chorus  Never Stop!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jHUUExf9","en":"Simple Arrow Switcher","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nuuDo3Y7","en":"Kings SMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xZiC2v3W","en":"Voice Inject","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8HvTAJo9","en":"Error Flinger","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"5MhyyueJ","en":"ReforegdProgression","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"MNcryTLF","en":"Quick Rekits","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"PRkYFddm","en":"Memento","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"RzOA2pZB","en":"Programmable Logistics","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zwOCaCeg","en":"XLT-ExcellentCratesAddon","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1PKbnxpt","en":"Unsuffocate","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WdE9tgPn","en":"UHC Bastion Datapack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"AodOqbPi","en":"Create: Drinks","zh_draft":"","zh_ai":"创造：饮品","zh_human":"","zh":"创造：饮品","status":"ai"}
+{"id":"yeqnS5M0","en":"From Darkness","zh_draft":"","zh_ai":"来自黑暗","zh_human":"","zh":"来自黑暗","status":"ai"}
+{"id":"3rrGpAkH","en":"Evoker's Omen","zh_draft":"","zh_ai":"唤魔者的预兆","zh_human":"","zh":"唤魔者的预兆","status":"ai"}
+{"id":"Mk2g6fFY","en":"Viltrumite: Kryptonians","zh_draft":"","zh_ai":"维尔特鲁米特：克普顿人","zh_human":"","zh":"维尔特鲁米特：克普顿人","status":"ai"}
+{"id":"gKRUxWyo","en":"Illager Attack +++","zh_draft":"","zh_ai":"恶灵攻击+++","zh_human":"","zh":"恶灵攻击+++","status":"ai"}
+{"id":"7sqBHcnR","en":"Totem Armor Status","zh_draft":"","zh_ai":"图腾护甲状态","zh_human":"","zh":"图腾护甲状态","status":"ai"}
+{"id":"DpOeC8N6","en":"Vitals","zh_draft":"","zh_ai":"生命体征","zh_human":"","zh":"生命体征","status":"ai"}
+{"id":"o8pSQmnK","en":"Chorus  Never Stop!","zh_draft":"","zh_ai":"合唱永不停止！","zh_human":"","zh":"合唱永不停止！","status":"ai"}
+{"id":"jHUUExf9","en":"Simple Arrow Switcher","zh_draft":"","zh_ai":"简单箭矢切换器","zh_human":"","zh":"简单箭矢切换器","status":"ai"}
+{"id":"nuuDo3Y7","en":"Kings SMP","zh_draft":"","zh_ai":"国王生存模式","zh_human":"","zh":"国王生存模式","status":"ai"}
+{"id":"xZiC2v3W","en":"Voice Inject","zh_draft":"","zh_ai":"语音注入","zh_human":"","zh":"语音注入","status":"ai"}
+{"id":"8HvTAJo9","en":"Error Flinger","zh_draft":"","zh_ai":"错误抛出器","zh_human":"","zh":"错误抛出器","status":"ai"}
+{"id":"5MhyyueJ","en":"ReforegdProgression","zh_draft":"","zh_ai":"重植进展","zh_human":"","zh":"重植进展","status":"ai"}
+{"id":"MNcryTLF","en":"Quick Rekits","zh_draft":"","zh_ai":"快速重装包","zh_human":"","zh":"快速重装包","status":"ai"}
+{"id":"PRkYFddm","en":"Memento","zh_draft":"","zh_ai":"纪念品","zh_human":"","zh":"纪念品","status":"ai"}
+{"id":"RzOA2pZB","en":"Programmable Logistics","zh_draft":"","zh_ai":"可编程物流","zh_human":"","zh":"可编程物流","status":"ai"}
+{"id":"zwOCaCeg","en":"XLT-ExcellentCratesAddon","zh_draft":"","zh_ai":"XLT-优秀宝箱插件","zh_human":"","zh":"XLT-优秀宝箱插件","status":"ai"}
+{"id":"1PKbnxpt","en":"Unsuffocate","zh_draft":"","zh_ai":"不窒息","zh_human":"","zh":"不窒息","status":"ai"}
+{"id":"WdE9tgPn","en":"UHC Bastion Datapack","zh_draft":"","zh_ai":"UHC堡垒数据包","zh_human":"","zh":"UHC堡垒数据包","status":"ai"}
