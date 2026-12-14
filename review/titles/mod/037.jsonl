@@ -2801,21 +2801,21 @@
 {"id":"zwOCaCeg","en":"XLT-ExcellentCratesAddon","zh_draft":"","zh_ai":"XLT-优秀宝箱插件","zh_human":"","zh":"XLT-优秀宝箱插件","status":"ai"}
 {"id":"1PKbnxpt","en":"Unsuffocate","zh_draft":"","zh_ai":"不窒息","zh_human":"","zh":"不窒息","status":"ai"}
 {"id":"WdE9tgPn","en":"UHC Bastion Datapack","zh_draft":"","zh_ai":"UHC堡垒数据包","zh_human":"","zh":"UHC堡垒数据包","status":"ai"}
-{"id":"p3Br8PTm","en":"WesterosMobs","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Z9G3kLxr","en":"WesterosTools","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zGTvjtP7","en":"BetterModmenu","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eLwyHtUJ","en":"Cobblemon Quest Bridge","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"a1ZKjdyN","en":"Gear Balancer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mvCVRTK0","en":"UPnP Reloaded","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dafKmcnu","en":"Botamochi Transit Expansion","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"T8sx6vZw","en":"Both Hands at a Time","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cmSdiOfN","en":"Player Voices","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"piA9PYlK","en":"Chatblocker (disable chat)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9eHaXXuN","en":"Eastium","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iMbwtnbY","en":"Argent","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"an73VMqm","en":"Create: Numismatics Plus","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"L4kXcAWG","en":"Elytra Cape Item Mod","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jhtig4OC","en":"dontdieinsun","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wQ4xJhYk","en":"No ice in snow worlds","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jxhSqihX","en":"Use saplings as fuel","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2vrjHIkR","en":"MC: Electrum Edition Tweaks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"p3Br8PTm","en":"WesterosMobs","zh_draft":"","zh_ai":"维斯特洛怪物","zh_human":"","zh":"维斯特洛怪物","status":"ai"}
+{"id":"Z9G3kLxr","en":"WesterosTools","zh_draft":"","zh_ai":"维斯特洛工具","zh_human":"","zh":"维斯特洛工具","status":"ai"}
+{"id":"zGTvjtP7","en":"BetterModmenu","zh_draft":"","zh_ai":"更好的模组菜单","zh_human":"","zh":"更好的模组菜单","status":"ai"}
+{"id":"eLwyHtUJ","en":"Cobblemon Quest Bridge","zh_draft":"","zh_ai":"方块兽探险桥","zh_human":"","zh":"方块兽探险桥","status":"ai"}
+{"id":"a1ZKjdyN","en":"Gear Balancer","zh_draft":"","zh_ai":"齿轮平衡器","zh_human":"","zh":"齿轮平衡器","status":"ai"}
+{"id":"mvCVRTK0","en":"UPnP Reloaded","zh_draft":"","zh_ai":"UPnP 重载","zh_human":"","zh":"UPnP 重载","status":"ai"}
+{"id":"dafKmcnu","en":"Botamochi Transit Expansion","zh_draft":"","zh_ai":"波塔莫奇交通扩展","zh_human":"","zh":"波塔莫奇交通扩展","status":"ai"}
+{"id":"T8sx6vZw","en":"Both Hands at a Time","zh_draft":"","zh_ai":"一次双手操作","zh_human":"","zh":"一次双手操作","status":"ai"}
+{"id":"cmSdiOfN","en":"Player Voices","zh_draft":"","zh_ai":"玩家声音","zh_human":"","zh":"玩家声音","status":"ai"}
+{"id":"piA9PYlK","en":"Chatblocker (disable chat)","zh_draft":"","zh_ai":"聊天屏蔽器（禁言）","zh_human":"","zh":"聊天屏蔽器（禁言）","status":"ai"}
+{"id":"9eHaXXuN","en":"Eastium","zh_draft":"","zh_ai":"艾斯蒂乌姆","zh_human":"","zh":"艾斯蒂乌姆","status":"ai"}
+{"id":"iMbwtnbY","en":"Argent","zh_draft":"","zh_ai":"银色","zh_human":"","zh":"银色","status":"ai"}
+{"id":"an73VMqm","en":"Create: Numismatics Plus","zh_draft":"","zh_ai":"机械动力：钱币学增强","zh_human":"","zh":"机械动力：钱币学增强","status":"ai"}
+{"id":"L4kXcAWG","en":"Elytra Cape Item Mod","zh_draft":"","zh_ai":"鞘翅披风物品模组","zh_human":"","zh":"鞘翅披风物品模组","status":"ai"}
+{"id":"jhtig4OC","en":"dontdieinsun","zh_draft":"","zh_ai":"别在阳光下死去","zh_human":"","zh":"别在阳光下死去","status":"ai"}
+{"id":"wQ4xJhYk","en":"No ice in snow worlds","zh_draft":"","zh_ai":"雪世界无冰","zh_human":"","zh":"雪世界无冰","status":"ai"}
+{"id":"jxhSqihX","en":"Use saplings as fuel","zh_draft":"","zh_ai":"使用树苗作为燃料","zh_human":"","zh":"使用树苗作为燃料","status":"ai"}
+{"id":"2vrjHIkR","en":"MC: Electrum Edition Tweaks","zh_draft":"","zh_ai":"Minecraft 银矿版调整","zh_human":"","zh":"Minecraft 银矿版调整","status":"ai"}
