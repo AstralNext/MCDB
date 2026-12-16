@@ -2914,20 +2914,20 @@
 {"id":"zCT8I3N6","en":"SKYERA","zh_draft":"","zh_ai":"天空之翼","zh_human":"","zh":"天空之翼","status":"ai"}
 {"id":"J7M6nu0v","en":"CrownTales","zh_draft":"","zh_ai":"王冠传说","zh_human":"","zh":"王冠传说","status":"ai"}
 {"id":"3J1NxfKL","en":"Joey's Cobblemon League","zh_draft":"","zh_ai":"乔伊的方块龙联盟","zh_human":"","zh":"乔伊的方块龙联盟","status":"ai"}
-{"id":"3LgdudJL","en":"MobSMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3uM57RZ0","en":"Sinto","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1vd0fByF","en":"Terrashift","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6X7vc3L8","en":"Grindsmp-Lifesteal","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6s7WIpy5","en":"OakGlow","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"83Cdb2o8","en":"GOATZ CAFE","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8vfLQN3A","en":"Eclipse Smp","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9sKvy3AX","en":"PedroPVP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CJMiYoAx","en":"Comfey-Craft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CTxzK9S0","en":"COM","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CvcqoUWZ","en":"FrogPvP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DbjINunO","en":"Fallenius","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"F4jiGv1i","en":"ShadowSMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GU8pLwji","en":"DripleafSMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IlikAOv7","en":"VoidMC","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"KG5ae1Ls","en":"Birch Leaf SMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"KYK13xQz","en":"LuckySMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"3LgdudJL","en":"MobSMP","zh_draft":"","zh_ai":"怪物生存模式","zh_human":"","zh":"怪物生存模式","status":"ai"}
+{"id":"3uM57RZ0","en":"Sinto","zh_draft":"","zh_ai":"神道","zh_human":"","zh":"神道","status":"ai"}
+{"id":"1vd0fByF","en":"Terrashift","zh_draft":"","zh_ai":"地形变换","zh_human":"","zh":"地形变换","status":"ai"}
+{"id":"6X7vc3L8","en":"Grindsmp-Lifesteal","zh_draft":"","zh_ai":"生命吸取生存模式","zh_human":"","zh":"生命吸取生存模式","status":"ai"}
+{"id":"6s7WIpy5","en":"OakGlow","zh_draft":"","zh_ai":"橡树发光","zh_human":"","zh":"橡树发光","status":"ai"}
+{"id":"83Cdb2o8","en":"GOATZ CAFE","zh_draft":"","zh_ai":"山羊咖啡","zh_human":"","zh":"山羊咖啡","status":"ai"}
+{"id":"8vfLQN3A","en":"Eclipse Smp","zh_draft":"","zh_ai":"日食生存模式","zh_human":"","zh":"日食生存模式","status":"ai"}
+{"id":"9sKvy3AX","en":"PedroPVP","zh_draft":"","zh_ai":"佩德罗PVP","zh_human":"","zh":"佩德罗PVP","status":"ai"}
+{"id":"CJMiYoAx","en":"Comfey-Craft","zh_draft":"","zh_ai":"舒适工坊","zh_human":"","zh":"舒适工坊","status":"ai"}
+{"id":"CTxzK9S0","en":"COM","zh_draft":"","zh_ai":"社区","zh_human":"","zh":"社区","status":"ai"}
+{"id":"CvcqoUWZ","en":"FrogPvP","zh_draft":"","zh_ai":"青蛙PVP","zh_human":"","zh":"青蛙PVP","status":"ai"}
+{"id":"DbjINunO","en":"Fallenius","zh_draft":"","zh_ai":"堕落者","zh_human":"","zh":"堕落者","status":"ai"}
+{"id":"F4jiGv1i","en":"ShadowSMP","zh_draft":"","zh_ai":"阴影生存模式","zh_human":"","zh":"阴影生存模式","status":"ai"}
+{"id":"GU8pLwji","en":"DripleafSMP","zh_draft":"","zh_ai":"滴水叶生存模式","zh_human":"","zh":"滴水叶生存模式","status":"ai"}
+{"id":"IlikAOv7","en":"VoidMC","zh_draft":"","zh_ai":"虚空MC","zh_human":"","zh":"虚空MC","status":"ai"}
+{"id":"KG5ae1Ls","en":"Birch Leaf SMP","zh_draft":"","zh_ai":"桦树叶生存模式","zh_human":"","zh":"桦树叶生存模式","status":"ai"}
+{"id":"KYK13xQz","en":"LuckySMP","zh_draft":"","zh_ai":"幸运生存模式","zh_human":"","zh":"幸运生存模式","status":"ai"}
