@@ -2108,8 +2108,8 @@
 {"id":"2D1Rp1Fu","en":"Vanilla+ (Plus)","zh_draft":"","zh_ai":"纯净+ (Plus)","zh_human":"","zh":"纯净+ (Plus)","status":"ai"}
 {"id":"2COU1Knn","en":"Project play","zh_draft":"","zh_ai":"项目玩法","zh_human":"","zh":"项目玩法","status":"ai"}
 {"id":"2UmG7Msi","en":"Universal Performance and pvp","zh_draft":"","zh_ai":"通用性能与PvP","zh_human":"","zh":"通用性能与PvP","status":"ai"}
-{"id":"5RUQWvWH","en":"HLStuff - Adventure & Exploration","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1FlSdW2f","en":"Cursed Apocalypse","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1PUMxCNm","en":"Technified Wither Storm","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1e8sMbxg","en":"PvP Kitchen","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oFQhMt6V","en":"Bogwood Vanilla+ | Deep Freeze","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"5RUQWvWH","en":"HLStuff - Adventure & Exploration","zh_draft":"","zh_ai":"HLStuff - 冒险与探索","zh_human":"","zh":"HLStuff - 冒险与探索","status":"ai"}
+{"id":"1FlSdW2f","en":"Cursed Apocalypse","zh_draft":"","zh_ai":"诅咒末日","zh_human":"","zh":"诅咒末日","status":"ai"}
+{"id":"1PUMxCNm","en":"Technified Wither Storm","zh_draft":"","zh_ai":"技术化凋零风暴","zh_human":"","zh":"技术化凋零风暴","status":"ai"}
+{"id":"1e8sMbxg","en":"PvP Kitchen","zh_draft":"","zh_ai":"PvP厨房","zh_human":"","zh":"PvP厨房","status":"ai"}
+{"id":"oFQhMt6V","en":"Bogwood Vanilla+ | Deep Freeze","zh_draft":"","zh_ai":"泥炭木原版+ | 深冻","zh_human":"","zh":"泥炭木原版+ | 深冻","status":"ai"}
