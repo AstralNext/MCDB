@@ -1,9 +1,9 @@
 {
-  "version": "731bcae0b905b2c8",
-  "built_at": "2026-12-18T21:04:15Z",
-  "pair_count": 178531,
+  "version": "24a0d2035f8d6235",
+  "built_at": "2026-12-18T21:18:50Z",
+  "pair_count": 178716,
   "status_counts": {
-    "ai": 178531
+    "ai": 178716
   },
   "format": "json-only",
   "files": {
