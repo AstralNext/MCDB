@@ -583,36 +583,36 @@
 {"id":"HNJeNC4h","en":"Glint Mayhem","zh_draft":"","zh_ai":"闪光混乱","zh_human":"","zh":"闪光混乱","status":"ai"}
 {"id":"IocTsF4T","en":"Real tnt","zh_draft":"","zh_ai":"真实TNT","zh_human":"","zh":"真实TNT","status":"ai"}
 {"id":"r4fApzTT","en":"7DaysSerwer","zh_draft":"","zh_ai":"7天服务器","zh_human":"","zh":"7天服务器","status":"ai"}
-{"id":"ljHsmMQM","en":"Subterrous","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"pB1iVfQO","en":"Structure Modernizer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xgzkRkxz","en":"Fireward","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"15TYTH1Q","en":"Create: Cablecars","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ASloWBAB","en":"Seamless Loading Screen Continued","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wReUEaNC","en":"A Broken SERVER","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZktrmSmP","en":"Ghostprint","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Iwrso8nm","en":"Cozy QoL","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lm54JV4G","en":"Dolt's Metadelights","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Aijdu458","en":"JJ Mando's Starcraft: Blasters and Verps","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"O4pWts9N","en":"LTS Terrain Atlas","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eVeRgNPh","en":"Coins Economy","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"14tYJjIh","en":"Dochi`s Spawn Control","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2CJ0a67m","en":"Kinetica","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3TGUFObZ","en":"VCI Bridge","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DsO7UOKS","en":"Create: Lanterns","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"h6zbYHHl","en":"Ultraspace[cobblemon]","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kAjkIFrz","en":"Better Minecarts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"plo2WELN","en":"Intelligent Progression","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2LSgTB9n","en":"Slugplush","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZcLPAh8X","en":"CBubblechat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cb8rhQd9","en":"Mebahel's RPG - Villager Quests and Companions: Lang Repairer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"g5qj1I6L","en":"CopyPic","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nW0IMZGb","en":"Solix","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"tV9L4NSC","en":"Ill(age) Intent","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9zWs1x9y","en":"Forging Legends","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZjCdNjoj","en":"The Awakening: Glycokenisis (Sugar Manipulation)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"aJcE2qk2","en":"Async-Catcher-Fabric","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bRpf51nC","en":"Dynamic Dash","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1xIuEWeQ","en":"Vanilla²","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"aj5eovX1","en":"Ill-equipped","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8GOsZoxD","en":"Vanilla Shaders for Sodium","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HbAfdUdF","en":"Throwing Discs Replica","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"ljHsmMQM","en":"Subterrous","zh_draft":"","zh_ai":"地下","zh_human":"","zh":"地下","status":"ai"}
+{"id":"pB1iVfQO","en":"Structure Modernizer","zh_draft":"","zh_ai":"结构现代化","zh_human":"","zh":"结构现代化","status":"ai"}
+{"id":"xgzkRkxz","en":"Fireward","zh_draft":"","zh_ai":"火光","zh_human":"","zh":"火光","status":"ai"}
+{"id":"15TYTH1Q","en":"Create: Cablecars","zh_draft":"","zh_ai":"缆车","zh_human":"","zh":"缆车","status":"ai"}
+{"id":"ASloWBAB","en":"Seamless Loading Screen Continued","zh_draft":"","zh_ai":"无缝加载界面续","zh_human":"","zh":"无缝加载界面续","status":"ai"}
+{"id":"wReUEaNC","en":"A Broken SERVER","zh_draft":"","zh_ai":"破碎的服务器","zh_human":"","zh":"破碎的服务器","status":"ai"}
+{"id":"ZktrmSmP","en":"Ghostprint","zh_draft":"","zh_ai":"鬼影","zh_human":"","zh":"鬼影","status":"ai"}
+{"id":"Iwrso8nm","en":"Cozy QoL","zh_draft":"","zh_ai":"舒适生活品质","zh_human":"","zh":"舒适生活品质","status":"ai"}
+{"id":"lm54JV4G","en":"Dolt's Metadelights","zh_draft":"","zh_ai":"傻瓜的元光","zh_human":"","zh":"傻瓜的元光","status":"ai"}
+{"id":"Aijdu458","en":"JJ Mando's Starcraft: Blasters and Verps","zh_draft":"","zh_ai":"JJ Mando的星际争霸：炮弹和Verps","zh_human":"","zh":"JJ Mando的星际争霸：炮弹和Verps","status":"ai"}
+{"id":"O4pWts9N","en":"LTS Terrain Atlas","zh_draft":"","zh_ai":"LTS地形图集","zh_human":"","zh":"LTS地形图集","status":"ai"}
+{"id":"eVeRgNPh","en":"Coins Economy","zh_draft":"","zh_ai":"硬币经济","zh_human":"","zh":"硬币经济","status":"ai"}
+{"id":"14tYJjIh","en":"Dochi`s Spawn Control","zh_draft":"","zh_ai":"Dochi的出生控制","zh_human":"","zh":"Dochi的出生控制","status":"ai"}
+{"id":"2CJ0a67m","en":"Kinetica","zh_draft":"","zh_ai":"动力学","zh_human":"","zh":"动力学","status":"ai"}
+{"id":"3TGUFObZ","en":"VCI Bridge","zh_draft":"","zh_ai":"VCI桥","zh_human":"","zh":"VCI桥","status":"ai"}
+{"id":"DsO7UOKS","en":"Create: Lanterns","zh_draft":"","zh_ai":"灯笼","zh_human":"","zh":"灯笼","status":"ai"}
+{"id":"h6zbYHHl","en":"Ultraspace[cobblemon]","zh_draft":"","zh_ai":"超空间[cobblemon]","zh_human":"","zh":"超空间[cobblemon]","status":"ai"}
+{"id":"kAjkIFrz","en":"Better Minecarts","zh_draft":"","zh_ai":"更好的矿车","zh_human":"","zh":"更好的矿车","status":"ai"}
+{"id":"plo2WELN","en":"Intelligent Progression","zh_draft":"","zh_ai":"智能进步","zh_human":"","zh":"智能进步","status":"ai"}
+{"id":"2LSgTB9n","en":"Slugplush","zh_draft":"","zh_ai":"蜗牛软","zh_human":"","zh":"蜗牛软","status":"ai"}
+{"id":"ZcLPAh8X","en":"CBubblechat","zh_draft":"","zh_ai":"泡泡聊天","zh_human":"","zh":"泡泡聊天","status":"ai"}
+{"id":"cb8rhQd9","en":"Mebahel's RPG - Villager Quests and Companions: Lang Repairer","zh_draft":"","zh_ai":"Mebahel的RPG - 村民任务和同伴：语言修复者","zh_human":"","zh":"Mebahel的RPG - 村民任务和同伴：语言修复者","status":"ai"}
+{"id":"g5qj1I6L","en":"CopyPic","zh_draft":"","zh_ai":"复制图片","zh_human":"","zh":"复制图片","status":"ai"}
+{"id":"nW0IMZGb","en":"Solix","zh_draft":"","zh_ai":"索利克斯","zh_human":"","zh":"索利克斯","status":"ai"}
+{"id":"tV9L4NSC","en":"Ill(age) Intent","zh_draft":"","zh_ai":"意图","zh_human":"","zh":"意图","status":"ai"}
+{"id":"9zWs1x9y","en":"Forging Legends","zh_draft":"","zh_ai":"锻造传说","zh_human":"","zh":"锻造传说","status":"ai"}
+{"id":"ZjCdNjoj","en":"The Awakening: Glycokenisis (Sugar Manipulation)","zh_draft":"","zh_ai":"觉醒：糖化（糖操纵）","zh_human":"","zh":"觉醒：糖化（糖操纵）","status":"ai"}
+{"id":"aJcE2qk2","en":"Async-Catcher-Fabric","zh_draft":"","zh_ai":"异步捕获器-Fabric","zh_human":"","zh":"异步捕获器-Fabric","status":"ai"}
+{"id":"bRpf51nC","en":"Dynamic Dash","zh_draft":"","zh_ai":"动态冲刺","zh_human":"","zh":"动态冲刺","status":"ai"}
+{"id":"1xIuEWeQ","en":"Vanilla²","zh_draft":"","zh_ai":"香草²","zh_human":"","zh":"香草²","status":"ai"}
+{"id":"aj5eovX1","en":"Ill-equipped","zh_draft":"","zh_ai":"装备不足","zh_human":"","zh":"装备不足","status":"ai"}
+{"id":"8GOsZoxD","en":"Vanilla Shaders for Sodium","zh_draft":"","zh_ai":"钠的香草着色器","zh_human":"","zh":"钠的香草着色器","status":"ai"}
+{"id":"HbAfdUdF","en":"Throwing Discs Replica","zh_draft":"","zh_ai":"投掷盘复制品","zh_human":"","zh":"投掷盘复制品","status":"ai"}
