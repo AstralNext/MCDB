@@ -457695,6 +457695,11 @@
       "zh": "刷怪笼限制器",
       "slug": "ssaspawnerlimiter"
     },
+    "JMv2cGTl": {
+      "en": "Cubed Mod",
+      "zh": "立方模组",
+      "slug": "cubedmod"
+    },
     "MDAuKgP6": {
       "en": "VN Translation",
       "zh": "越南语翻译",
@@ -672285,6 +672290,11 @@
       "zh": "生机MC",
       "slug": "lifelymc"
     },
+    "MAdWstuu": {
+      "en": "LibLibLib",
+      "zh": "LibLibLib",
+      "slug": "libliblib"
+    },
     "MC7jvcpp": {
       "en": "kyoyami",
       "zh": "九尾",
@@ -739309,6 +739319,11 @@
       "en": "Single Heart",
       "zh": "单颗红心",
       "slug": "single-heart"
+    },
+    "iwfDT7FE": {
+      "en": "Teyvat Cartographia",
+      "zh": "提瓦特地图册",
+      "slug": "teyvat-cartographia"
     },
     "jQbDKdqS": {
       "en": "Mega Green Pack",
@@ -833110,6 +833125,11 @@
       "zh": "Foxx的苹果",
       "slug": "foxxs-apples"
     },
+    "FOg0Vrk1": {
+      "en": "ikealib",
+      "zh": "ikealib",
+      "slug": "ikealib"
+    },
     "FTxiKF3H": {
       "en": "PvP Siphon",
       "zh": "PvP 吸血怪",
@@ -852770,6 +852790,11 @@
       "zh": "更好的钻石矿石",
       "slug": "better-diamond-ores"
     },
+    "rA5pQJy4": {
+      "en": "Small Changes",
+      "zh": "小改动",
+      "slug": "smallchanges"
+    },
     "rCKXBXII": {
       "en": "SRV-Benchmark",
       "zh": "SRV-基准测试",
@@ -855655,6 +855680,11 @@
       "zh": "1.3更新主题全景",
       "slug": "themed-panorama-1.3"
     },
+    "XGQ8Ievx": {
+      "en": "Bloody Hell!",
+      "zh": "血腥地狱！",
+      "slug": "bloody-hell"
+    },
     "XLkmjQcp": {
       "en": "[BUB] Gender Pack (Addon)",
       "zh": "[BUB] 性别包（插件）",
@@ -856689,6 +856719,11 @@
       "en": "Consistant Spruce Doors",
       "zh": "一致云杉门",
       "slug": "consistant-spruce-doors"
+    },
+    "iMgtn6DU": {
+      "en": "The Titan Mod",
+      "zh": "泰坦模组",
+      "slug": "thetitans"
     },
     "jXDjNyFW": {
       "en": "Sweet Boy (Deluxe)",
@@ -863230,6 +863265,11 @@
       "zh": "Wixidium",
       "slug": "wixidium"
     },
+    "mGGc77kp": {
+      "en": "SkySettings",
+      "zh": "天空设置",
+      "slug": "skysettings"
+    },
     "mO4dXAif": {
       "en": "Golden Waffle :D",
       "zh": "金色华夫饼",
@@ -868040,6 +868080,11 @@
       "zh": "达芬奇图腾",
       "slug": "leonardo-totem"
     },
+    "iRM42cfv": {
+      "en": "Maple's Faded Mobs",
+      "zh": "枫叶褪色生物",
+      "slug": "maples-faded-mobs"
+    },
     "j1jnQB6F": {
       "en": "Pride Pearls: Gay (Left, Inverted)",
       "zh": "骄傲珍珠：同性恋（左，颠倒）",
@@ -868314,6 +868359,11 @@
       "en": "🐶 DOG DID DOG",
       "zh": "🐶 DOG DID DOG",
       "slug": "dogdiddog"
+    },
+    "2UbOLAvc": {
+      "en": "Have A Smoke",
+      "zh": "抽根烟",
+      "slug": "have-a-smoke"
     },
     "2cZko0tK": {
       "en": "Holograpic Displays Reimagined",
@@ -869625,6 +869675,11 @@
       "zh": "可爆炸稻草床",
       "slug": "explodable-straw-bed"
     },
+    "K3VNGFUc": {
+      "en": "BC Optimization",
+      "zh": "BC优化",
+      "slug": "bc-optimization"
+    },
     "L9TQp9qE": {
       "en": "Luboss Texture pack",
       "zh": "鲁博斯纹理包",
@@ -869824,6 +869879,11 @@
       "en": "Pride Pearls: 6 color rainbow (Up, Inverted)",
       "zh": "彩虹珍珠：6色彩虹（上，反转）",
       "slug": "pride-pearls-6-color-rainbow-up-inverted"
+    },
+    "YXKtZCua": {
+      "en": "Frosted Christmas",
+      "zh": "霜冻圣诞节",
+      "slug": "frosted-christmas"
     },
     "YZ4PYPLf": {
       "en": "TcsServerlinks",
@@ -872185,6 +872245,11 @@
       "zh": "更强铁砧",
       "slug": "strongeranvils"
     },
+    "F2lXivy8": {
+      "en": "EMC's Ragdolls: Lasso",
+      "zh": "EMC的拉索玩偶",
+      "slug": "lasso-ragdolls"
+    },
     "FAVNNqUd": {
       "en": "Food give effect",
       "zh": "食物效果",
@@ -873554,6 +873619,11 @@
       "en": "Mini Vault",
       "zh": "迷你保险库",
       "slug": "mini-vault"
+    },
+    "gfLHzcCf": {
+      "en": "Create: Cheaper Recipes",
+      "zh": "Create：更便宜的食谱",
+      "slug": "create-cheaper-recipes"
     },
     "gzFHVGLE": {
       "en": "Velocity-WoL",
@@ -875220,6 +875290,11 @@
       "zh": "索洛的镀金下界合金",
       "slug": "solos-gilded-netherite"
     },
+    "TGg5SOH8": {
+      "en": "Maple's Foxes | Seasonal Variants",
+      "zh": "枫叶狐狸 | 季节变体",
+      "slug": "maples-foxes-seasonal-variants"
+    },
     "TX1HKuo2": {
       "en": "funny spawn eggs",
       "zh": "有趣的刷怪蛋",
@@ -875359,6 +875434,11 @@
       "en": "Ghost Trace",
       "zh": "幽灵痕迹",
       "slug": "ghost-trace"
+    },
+    "gThg4eir": {
+      "en": "胧影剑录 · Oborokage",
+      "zh": "胧影剑录 · Oborokage",
+      "slug": "oborokage"
     },
     "hIOWVLBQ": {
       "en": "TipsTuff",
@@ -876944,6 +877024,11 @@
       "en": "Scotty",
       "zh": "斯科蒂",
       "slug": "scotty-tp"
+    },
+    "iu5uG304": {
+      "en": "mace essentials",
+      "zh": "战锤必备",
+      "slug": "mace-essentials-draxion"
     },
     "kHMM3hng": {
       "en": "Makita - Texture",
@@ -878630,6 +878715,11 @@
       "zh": "手电筒：逼真手电筒",
       "slug": "handbeam-realistic-flashlight"
     },
+    "Jro9F9UU": {
+      "en": "Create: Trackwright",
+      "zh": "Create：轨道工",
+      "slug": "trackwright"
+    },
     "Js1pVKNd": {
       "en": "Barkuracy",
       "zh": "树皮精确化",
@@ -878759,6 +878849,11 @@
       "en": "Invisible Item Frame with Potion",
       "zh": "隐形物品栏（含药水）",
       "slug": "invisible-item-frame-with-potion"
+    },
+    "V1o4m103": {
+      "en": "White Spearmace pack",
+      "zh": "白色长矛包",
+      "slug": "white-spearmace-pack"
     },
     "V3dp7KVT": {
       "en": "JodelleKeepInventoryTweaks",
@@ -879305,6 +879400,11 @@
       "zh": "唯一键全部",
       "slug": "uniquekeyall"
     },
+    "sSwIIL6n": {
+      "en": "Create: Lightnautics",
+      "zh": "机械动力：光子学",
+      "slug": "create-lightnautics"
+    },
     "uJ78bjde": {
       "en": "HashyBrown",
       "zh": "薯饼",
@@ -879590,6 +879690,11 @@
       "zh": "不可获得物品",
       "slug": "unobtainableitems"
     },
+    "OHDgHVTc": {
+      "en": "Improved Advancements Screen",
+      "zh": "改进的成就屏幕",
+      "slug": "improved-advancements-screen"
+    },
     "OeJXvUTa": {
       "en": "HMM's Armory",
       "zh": "HMM 的军械库",
@@ -879695,10 +879800,20 @@
       "zh": "漩涡风车球",
       "slug": "naruto-windcharge-rasengan"
     },
+    "eMCkSwFa": {
+      "en": "Titan's Gauntlet and Armor",
+      "zh": "泰坦的拳套和盔甲",
+      "slug": "titans-gauntlet"
+    },
     "fE4rGcj8": {
       "en": "Warden: Village Protector",
       "zh": "守卫：村庄守护者",
       "slug": "warden-village-protector"
+    },
+    "fO7YpGbp": {
+      "en": "Story Mode – Witch's Hut",
+      "zh": "故事模式 – 女巫小屋",
+      "slug": "story-mode-witchs-hut"
     },
     "fRwN24Cz": {
       "en": "Better Magenta Glazed Terracota",
@@ -879860,6 +879975,11 @@
       "zh": "涂鸦标题",
       "slug": "doodle-title"
     },
+    "6jeZQjQ1": {
+      "en": "Bloom & Doom [Plants & Zombies]",
+      "zh": "盛开与末日 [植物大战僵尸]",
+      "slug": "bdapz"
+    },
     "7DsDRvFG": {
       "en": "Create: Vibrant Vaults Ru pack",
       "zh": "Create：鲜艳的宝库Ru包",
@@ -879945,6 +880065,11 @@
       "zh": "“青色”和“浅蓝色”网络颜色均衡修复",
       "slug": "calbwcpf"
     },
+    "G49gRlMM": {
+      "en": "Cobblemon: TCG",
+      "zh": "圆石兽：TCG",
+      "slug": "cobblemontcg"
+    },
     "G5yGLybO": {
       "en": "[ST] Mute Mobs",
       "zh": "[ST] 静音怪物",
@@ -880025,6 +880150,11 @@
       "zh": "控制交换",
       "slug": "controlswap"
     },
+    "Mvw1sgmu": {
+      "en": "Easier Netherite Upgrades",
+      "zh": "简化下界合金升级",
+      "slug": "easier-netherite-upgrades"
+    },
     "Op0jsrEq": {
       "en": "InvvEssentials",
       "zh": "Invv基本要素",
@@ -880065,6 +880195,11 @@
       "zh": "可重新制作的附魔金苹果",
       "slug": "recraftable-enchanted-golden-apples"
     },
+    "Rj3DXDfc": {
+      "en": "exclusive fullscreen mouse window unlock",
+      "zh": "独家全屏鼠标窗口解锁",
+      "slug": "umigw"
+    },
     "TODKo5px": {
       "en": "CBC Military Supplement - Easy Survival Recipes",
       "zh": "CBC 军事补充 - 简易生存食谱",
@@ -880089,6 +880224,11 @@
       "en": "Clear Cpvp by Gatti357",
       "zh": "Gatti357清除CPVP",
       "slug": "clear-cpvp-by-gatti357"
+    },
+    "cS7NoTsV": {
+      "en": "mcMMO GUI",
+      "zh": "mcMMO界面",
+      "slug": "mcmmo-gui"
     },
     "cxACtW8i": {
       "en": "Squid's Staff bundle",
@@ -880705,6 +880845,11 @@
       "zh": "所有树叶掉苹果",
       "slug": "all-leaves-drop-apples"
     },
+    "7mINxGqM": {
+      "en": "Potential Mod",
+      "zh": "潜力模组",
+      "slug": "potential-mod"
+    },
     "8GLOKTHy": {
       "en": "CrossRegionBridge",
       "zh": "跨区域桥梁",
@@ -880790,6 +880935,11 @@
       "zh": "霜冻",
       "slug": "frostbite-polr"
     },
+    "GnK5LJ0i": {
+      "en": "Christmas Hearthlight",
+      "zh": "圣诞壁炉灯",
+      "slug": "christmas-hearthlight"
+    },
     "GpbwEusn": {
       "en": "Outbound",
       "zh": "输出",
@@ -880844,6 +880994,11 @@
       "en": "Minegenics - Wolves to Cats",
       "zh": "Minegenics - 狼变猫",
       "slug": "minegenics-wolves-to-cats"
+    },
+    "McdmOGjT": {
+      "en": "AnvilCraft: NekoPLUS!",
+      "zh": "铁砧工艺：猫娘PLUS！",
+      "slug": "nekoplus"
     },
     "MeuQ0lWN": {
       "en": "Clumsy Hands",
@@ -881034,6 +881189,11 @@
       "en": "Twelve Hours",
       "zh": "十二小时",
       "slug": "twelve-hours-1.3"
+    },
+    "qTVSUSzk": {
+      "en": "AnimalX: Christmas Hats",
+      "zh": "AnimalX：圣诞帽",
+      "slug": "animalx-christmas-hats"
     },
     "r0gHkaBV": {
       "en": "Oasis SMP Pack",
@@ -881310,6 +881470,11 @@
       "zh": "巨型网络",
       "slug": "meganetwork"
     },
+    "U8xJ1u15": {
+      "en": "PolyPlusPatcher",
+      "zh": "PolyPlusPatcher",
+      "slug": "polypluspatcher"
+    },
     "UEPmABGZ": {
       "en": "Finger Pointer",
       "zh": "手指指向器",
@@ -881415,6 +881580,11 @@
       "zh": "薰衣草的排字剩余物",
       "slug": "lavender-typecast-leftovers"
     },
+    "u5Fsy89U": {
+      "en": "rroots' better pvp modpack",
+      "zh": "rroots'更好的PVP模组包",
+      "slug": "rroots-better-pvp"
+    },
     "vVgyujFV": {
       "en": "Box cat totem",
       "zh": "箱猫图腾",
@@ -881449,6 +881619,11 @@
       "en": "MCScreenShare (MCSS)",
       "zh": "MCScreenShare",
       "slug": "mcscreenshare-mcss"
+    },
+    "26HnLqaN": {
+      "en": "Crown Steal",
+      "zh": "王冠偷窃",
+      "slug": "crown-steal"
     },
     "2A7NhFTC": {
       "en": "Japanese_HD_ResourcePack",
@@ -881509,6 +881684,11 @@
       "en": "HubPilot Core",
       "zh": "枢纽核心",
       "slug": "hubpilot-core"
+    },
+    "DEp1PvKn": {
+      "en": "pvpack-by-timelord23",
+      "zh": "timelord23的pvpack",
+      "slug": "pvpackbytimelord23"
     },
     "DuxGhCCj": {
       "en": "Axolotl Fish Breeding",
@@ -881620,6 +881800,11 @@
       "zh": "共生1",
       "slug": "symbiosis-hseisirs"
     },
+    "Xj9oT5G4": {
+      "en": "Eternal MC Lite",
+      "zh": "永恒MC轻量版",
+      "slug": "eternal-mc-lite"
+    },
     "YOEFgTXd": {
       "en": "Empyrium MC",
       "zh": "艾普里乌姆MC",
@@ -881629,6 +881814,11 @@
       "en": "Nit's Spears",
       "zh": "Nit 的矛",
       "slug": "nits-spears"
+    },
+    "ZisltgEe": {
+      "en": "车万女仆：掌上女仆[Touhou Little Maid: Pocket Maid]",
+      "zh": "车万女仆：掌上女仆",
+      "slug": "pocketmaid"
     },
     "aDuVhuP5": {
       "en": "Monulite Datapack",
@@ -881720,6 +881910,11 @@
       "zh": "企鹅16桥梁叠加",
       "slug": "pengu16-bridge-overlay"
     },
+    "ryfKE9uu": {
+      "en": "Small Pvp pack i think",
+      "zh": "小型PvP包",
+      "slug": "small-pvp-pack-i-think"
+    },
     "sQk7cljW": {
       "en": "Big Eyes Mobs",
       "zh": "大眼睛怪物",
@@ -881739,6 +881934,11 @@
       "en": "Old C418 Music for Minecraft",
       "zh": "Minecraft旧C418音乐",
       "slug": "oldmusic-1.21.11"
+    },
+    "vq2dvQrV": {
+      "en": "Voxel Tools",
+      "zh": "体素工具",
+      "slug": "voxel-tools-3d"
     },
     "wBu05B3K": {
       "en": "SummitRealms",
@@ -881815,6 +882015,11 @@
       "zh": "爆炸方块",
       "slug": "explosiveblock"
     },
+    "55D2FtYF": {
+      "en": "magic mod",
+      "zh": "魔法模组",
+      "slug": "magic-mod-simoncat123445"
+    },
     "5jNqlzVe": {
       "en": "VOIDREALM ASHFALL",
       "zh": "虚空领域：灰烬坠落",
@@ -881890,6 +882095,11 @@
       "zh": "禁止飞行的萤火虫灌木丛",
       "slug": "no-fly-firefly-bushes"
     },
+    "EHGK2aVg": {
+      "en": "Optimal Waypoints",
+      "zh": "最佳航点",
+      "slug": "optimal-waypoints"
+    },
     "F0W7PgRz": {
       "en": "Breeze Revamped x Fresh Animations",
       "zh": "微风翻新 x 新动画",
@@ -881915,6 +882125,11 @@
       "zh": "迫击炮 | 随机地牢",
       "slug": "landminehq.mortar"
     },
+    "HdAWbXcj": {
+      "en": "OneChance — Один шанс",
+      "zh": "OneChance — Один шанс",
+      "slug": "one-chance"
+    },
     "IBuvN5iX": {
       "en": "SCP: Site-86 [ALPHA]",
       "zh": "SCP：86号站点",
@@ -881929,6 +882144,11 @@
       "en": "Plugdeck",
       "zh": "插件平台",
       "slug": "plugdeck"
+    },
+    "L0acDN53": {
+      "en": "Shazu Winter",
+      "zh": "沙祖之冬",
+      "slug": "shazu-winter"
     },
     "MZFTbhXe": {
       "en": "VulcanPinata",
@@ -881975,6 +882195,11 @@
       "zh": "书架转书籍",
       "slug": "bookshelf-to-books"
     },
+    "Rt9tszQe": {
+      "en": "Glump Infection",
+      "zh": "Glump感染",
+      "slug": "glump-infection"
+    },
     "Sg3THYtZ": {
       "en": "Enchantment Effect Particle",
       "zh": "附魔效果粒子",
@@ -881994,6 +882219,11 @@
       "en": "PermaFrost; Frozen Caves",
       "zh": "永久霜冻；冰冻洞穴",
       "slug": "permafrost-frozen-caves"
+    },
+    "Tl06XUKb": {
+      "en": "Iron Core Utilities",
+      "zh": "铁核工具",
+      "slug": "iron-core-utilities"
     },
     "U0VYBBCm": {
       "en": "Restored old tall grass textures",
@@ -882085,6 +882315,11 @@
       "zh": "身份别名",
       "slug": "identity-alias"
     },
+    "j5SHjA1Z": {
+      "en": "fakesneaking",
+      "zh": "假潜行",
+      "slug": "fakesneaking"
+    },
     "jOCDPWgU": {
       "en": "Water Drop HUD",
       "zh": "水滴 HUD",
@@ -882099,6 +882334,11 @@
       "en": "Potisarn Totem",
       "zh": "Potisarn图腾",
       "slug": "potisarn-totem"
+    },
+    "lcyLvjfq": {
+      "en": "Project: Mando'a: Language Pack",
+      "zh": "曼多亚语言包",
+      "slug": "project-mandoa-language-pack"
     },
     "mRLysCnb": {
       "en": "Diamond Colored Smithing Templates",
@@ -882220,6 +882460,11 @@
       "zh": "BoD粒子重制",
       "slug": "bod-particle-remakes"
     },
+    "ARjsKAhy": {
+      "en": "Hide Ground Items",
+      "zh": "隐藏地面物品",
+      "slug": "hide-ground-items"
+    },
     "C2lbtWXy": {
       "en": "Rounder Trees",
       "zh": "圆润的树",
@@ -882284,6 +882529,11 @@
       "en": "Rotating Turquiose Crosshair",
       "zh": "旋转绿松石准星",
       "slug": "rotating-turquiose-crosshair"
+    },
+    "NXNA4fEu": {
+      "en": "MintyRadar",
+      "zh": "薄荷雷达",
+      "slug": "mintyradar"
     },
     "P26o8ENF": {
       "en": "Saturation Tweaks",
@@ -882365,6 +882615,11 @@
       "zh": "纯黑背景",
       "slug": "justblackbackground"
     },
+    "ctLfD7b8": {
+      "en": "FusionCraft",
+      "zh": "融合工坊",
+      "slug": "fusioncraft-network"
+    },
     "dYw4oNCG": {
       "en": "xBuild",
       "zh": "xBuild",
@@ -882379,6 +882634,11 @@
       "en": "CobbleHub",
       "zh": "圆石中心",
       "slug": "cobblehub"
+    },
+    "eUIAkaNO": {
+      "en": "Mine FM",
+      "zh": "矿FM",
+      "slug": "mine-fm"
     },
     "fq03ctJO": {
       "en": "Colorblind-Friendly Ores (addon for Alexa's ClassicCraft)",
@@ -882450,6 +882710,11 @@
       "zh": "地缘MC",
       "slug": "geomc"
     },
+    "pVp2YOGA": {
+      "en": "bonker's Snowball Fight",
+      "zh": "疯狂雪球战",
+      "slug": "bonkers-snowball-fight"
+    },
     "rGriCVjO": {
       "en": "InventoryExchange32x",
       "zh": "库存交换 32x",
@@ -882510,6 +882775,11 @@
       "zh": "NexNPC",
       "slug": "nexnpc"
     },
+    "yID8mRHl": {
+      "en": "CeilingWalk (Reversed Gravity)",
+      "zh": "反向重力天花板行走",
+      "slug": "ceilingwalk"
+    },
     "zZWXrh2z": {
       "en": "MLPCraft (My Little Pony)",
       "zh": "MLPCraft（我的小马）",
@@ -882539,6 +882809,11 @@
       "en": "RealmiPlus",
       "zh": "RealmiPlus",
       "slug": "realmiplus"
+    },
+    "7xxPmMqN": {
+      "en": "Overlooked Optimizations",
+      "zh": "被忽视的优化",
+      "slug": "overlooked-optimizations"
     },
     "9FFCE6Ja": {
       "en": "dragsim-mining",
@@ -882630,6 +882905,11 @@
       "zh": "无采集弹出音效",
       "slug": "no-foraging-pop-sound"
     },
+    "KqEcEoxs": {
+      "en": "koisafish's Underworld",
+      "zh": "koisafish的地下世界",
+      "slug": "koisafishs-underworld"
+    },
     "MAKeKzHy": {
       "en": "Stylized PBR",
       "zh": "风格化 PBR",
@@ -882715,6 +882995,11 @@
       "zh": "现代MC",
       "slug": "modernmc-moderntown"
     },
+    "cOS8pVgp": {
+      "en": "Leah's Rail Pack",
+      "zh": "莉亚的铁路包",
+      "slug": "leahs-rail-pack"
+    },
     "dg6JbPXE": {
       "en": "Vantas-Overlay",
       "zh": "Vantas-覆盖层",
@@ -882724,6 +883009,11 @@
       "en": "CamoGuns!",
       "zh": "迷彩枪械",
       "slug": "camoguns"
+    },
+    "dyU0ZeKc": {
+      "en": "Java Unbound",
+      "zh": "Java无界",
+      "slug": "java-unbound"
     },
     "eK5UBJER": {
       "en": "Thyrsian Pack",
@@ -882765,10 +883055,30 @@
       "zh": "航空协作生存服",
       "slug": "aero-together-smp"
     },
+    "uN4h5cwU": {
+      "en": "Lonely Grave",
+      "zh": "孤独的坟墓",
+      "slug": "lonely-grave"
+    },
+    "v5Ti3z0S": {
+      "en": "MacCraft+",
+      "zh": "MacCraft+",
+      "slug": "maccraft-plus"
+    },
     "yu0xXiJQ": {
       "en": "DontSleep",
       "zh": "禁止睡觉",
       "slug": "dontsleep-radishsprouts"
+    },
+    "2309903Y": {
+      "en": "Kitsune for You",
+      "zh": "狐狸为你",
+      "slug": "kfy"
+    },
+    "3Z2QPcSt": {
+      "en": "Christmas CPVP Sound pack",
+      "zh": "圣诞节CPVP音效包",
+      "slug": "christmas-cpvp-sound-pack"
     },
     "3hWOcD1J": {
       "en": "MUSA'S ULTIMATE SERVER!",
@@ -882800,10 +883110,20 @@
       "zh": "绿苹果",
       "slug": "green-apples-leonardodias"
     },
+    "92mrrbhh": {
+      "en": "frostfall",
+      "zh": "霜降",
+      "slug": "frostfall-by.infinix.vibe"
+    },
     "9y1d8PVq": {
       "en": "[Creative]Staxhes (Xinghe)",
       "zh": "创造服Staxhes(星河)",
       "slug": "c-91x"
+    },
+    "AI7n1kVM": {
+      "en": "Be a snowman",
+      "zh": "变成雪人",
+      "slug": "be-a-snowman"
     },
     "E4ukr53N": {
       "en": "Better Ore Textures",
@@ -882880,6 +883200,11 @@
       "zh": "文明联盟",
       "slug": "civallianceplugin"
     },
+    "NiTHan5N": {
+      "en": "leo's apocalyptic buildings",
+      "zh": "leo的末日建筑",
+      "slug": "leos-apocalyptic-buildings"
+    },
     "O3nPCGUm": {
       "en": "Craftable Music Discs",
       "zh": "可制作音乐唱片",
@@ -882889,6 +883214,11 @@
       "en": "Unlit Candles Visibility",
       "zh": "未点蜡烛可见性",
       "slug": "unlit-candles-visibility"
+    },
+    "SONHRJf0": {
+      "en": "christmas mod",
+      "zh": "圣诞模组",
+      "slug": "christmasmod"
     },
     "TIDshFhx": {
       "en": "Milk Everything",
@@ -882910,6 +883240,11 @@
       "zh": "额外灯笼x骨架",
       "slug": "additional-lanterns-x-bare-bones"
     },
+    "V0BxanLH": {
+      "en": "Tom's Candy Cane Handles!",
+      "zh": "汤姆的糖果拐杖手柄！",
+      "slug": "toms-candy-cane-handles"
+    },
     "V8mxVrf7": {
       "en": "zack_bounty",
       "zh": "zack赏金",
@@ -882919,6 +883254,11 @@
       "en": "AimbotAuth",
       "zh": "自动瞄准认证",
       "slug": "aimbotauth"
+    },
+    "Z7A47xFB": {
+      "en": "KR Studio (Resourcepacks)",
+      "zh": "KR工作室（资源包）",
+      "slug": "kr-studio-resourcepacks"
     },
     "aVShu3hQ": {
       "en": "deerfoxes",
@@ -882970,6 +883310,11 @@
       "zh": "更多 SMP",
       "slug": "smores-smp"
     },
+    "mr8DKRiG": {
+      "en": "Nora Lib",
+      "zh": "Nora库",
+      "slug": "nora-lib"
+    },
     "n70xpfhm": {
       "en": "The Crew – Funny Skeletons",
       "zh": "队伍 – 搞笑骷髅",
@@ -882995,20 +883340,45 @@
       "zh": "BnW 飞行员重制",
       "slug": "bnw-pilots-remodeled"
     },
+    "rQmZ5TVh": {
+      "en": "Icy foes",
+      "zh": "冰冷的敌人",
+      "slug": "icy-foes"
+    },
     "rcz18JwG": {
       "en": "Ingotcraft",
       "zh": "锭工艺",
       "slug": "ingotcraft_server"
+    },
+    "roBBVDwK": {
+      "en": "Dyeable Torches",
+      "zh": "可染火炬",
+      "slug": "dyeable-torches"
     },
     "s73NlMyI": {
       "en": "Phantom Familiars",
       "zh": "幻影伙伴",
       "slug": "phantom-familiars"
     },
+    "sfs9wsol": {
+      "en": "Slavic Food",
+      "zh": "斯拉夫食物",
+      "slug": "slavic-food"
+    },
     "tYthXCtw": {
       "en": "Revamped illusioner",
       "zh": "重制幻术师",
       "slug": "revamped-illusioner"
+    },
+    "tkpp8D5x": {
+      "en": "Armor Progression Controller",
+      "zh": "护甲进阶控制器",
+      "slug": "armor-progression-controller"
+    },
+    "v5L1sk0R": {
+      "en": "Quick Belt",
+      "zh": "快速腰带",
+      "slug": "quick-belt"
     },
     "vZbgKHG8": {
       "en": "Cave Update",
@@ -883025,6 +883395,11 @@
       "zh": "冲刺调整",
       "slug": "lunge-tweaks-weetus"
     },
+    "zY1yelAN": {
+      "en": "Vinacraft",
+      "zh": "Vinacraft",
+      "slug": "vinacraft"
+    },
     "zisGh6hW": {
       "en": "PlayerModelMobs",
       "zh": "玩家模型怪物",
@@ -883035,20 +883410,45 @@
       "zh": "k奖励",
       "slug": "kreward"
     },
+    "3fANCCP5": {
+      "en": "Ashen Realm RPG",
+      "zh": "灰烬领域RPG",
+      "slug": "ashen-realm-rpg"
+    },
     "5E6QTmVJ": {
       "en": "Tyrant Dragon Queen",
       "zh": "暴君龙后",
       "slug": "tyrant-dragon-queen"
+    },
+    "5HxZGbCE": {
+      "en": "Cozy Winter Foods",
+      "zh": "舒适的冬季食物",
+      "slug": "cozywinterfoods"
     },
     "6bZQva7N": {
       "en": "Fairmon",
       "zh": "Fairmon",
       "slug": "fairmon"
     },
+    "8CD3Qnwt": {
+      "en": "Lock End",
+      "zh": "锁定末地",
+      "slug": "lockend"
+    },
+    "AEX6XoZT": {
+      "en": "EnderRang",
+      "zh": "末影射程",
+      "slug": "enderrang"
+    },
     "ALfu9EEj": {
       "en": "LUNARIS COBBLEMON",
       "zh": "月之圆石兽",
       "slug": "lunaris-cobblemon"
+    },
+    "AdAsJvxH": {
+      "en": "Hide Name Client",
+      "zh": "隐藏名称客户端",
+      "slug": "hidenameclient"
     },
     "AjmzIvMq": {
       "en": "Flat Packed",
@@ -883085,6 +883485,21 @@
       "zh": "Bobmcbob王国",
       "slug": "bobmcbobs-kingdom"
     },
+    "EjzqkZoc": {
+      "en": "re zero structures",
+      "zh": "零之轨迹结构",
+      "slug": "re-zero-structures"
+    },
+    "Eo7wk5MA": {
+      "en": "Eternal Orbit",
+      "zh": "永恒轨道",
+      "slug": "eternal-orbit"
+    },
+    "HRrGZYaJ": {
+      "en": "EnchantMenu",
+      "zh": "附魔菜单",
+      "slug": "enchantmenu-xeroxx__"
+    },
     "I8pv697K": {
       "en": "Murch SMP",
       "zh": "Murch生存模式",
@@ -883094,6 +883509,11 @@
       "en": "Merfolk Forms",
       "zh": "海民形态",
       "slug": "merfolk-forms"
+    },
+    "IuVCj8uk": {
+      "en": "Meadows to Plains Playlist",
+      "zh": "草地到平原播放列表",
+      "slug": "meadows-to-plains-playlist"
     },
     "Ju1Hl0ed": {
       "en": "RoyxZea MC",
@@ -883105,15 +883525,35 @@
       "zh": "更多心落主题事物！",
       "slug": "more-heartfall-themed-things"
     },
+    "Kw3TSq3O": {
+      "en": "CpvpMagmaKit",
+      "zh": "PvP岩浆套装",
+      "slug": "cpvpmagmakit"
+    },
     "OlDekKme": {
       "en": "Goety End Overhaul",
       "zh": "哥提末地重制",
       "slug": "goety-end-overhaul"
     },
+    "QPYPGWVU": {
+      "en": "PlayerSimulator",
+      "zh": "玩家模拟器",
+      "slug": "playersimulator"
+    },
+    "RBz4MdGH": {
+      "en": "Snowball",
+      "zh": "雪球",
+      "slug": "snowball"
+    },
     "RcV9QvMZ": {
       "en": "Connected Glass x Bare Bones",
       "zh": "连接玻璃x基础包",
       "slug": "connected-glass-x-bare-bones"
+    },
+    "TXXDuynx": {
+      "en": "Tea's Colorful GUI",
+      "zh": "茶的色彩GUI",
+      "slug": "teas-colorful-gui"
     },
     "WCIakLSS": {
       "en": "Smelt Raw Blocks! (SRB)",
@@ -883150,6 +883590,16 @@
       "zh": "Zack与TPA界面",
       "slug": "zack-x-tpagui"
     },
+    "bcvvAvUI": {
+      "en": "EnderAdmin",
+      "zh": "末影管理员",
+      "slug": "enderadmin"
+    },
+    "beBgWbqH": {
+      "en": "AgePED",
+      "zh": "AgePED",
+      "slug": "ageped"
+    },
     "bnJPt2mQ": {
       "en": "War Contry",
       "zh": "战争国家",
@@ -883174,6 +883624,11 @@
       "en": "DexLeaderboard",
       "zh": "Dex排行榜",
       "slug": "dexleaderboard"
+    },
+    "htFusmVy": {
+      "en": "Tinsel & Pine",
+      "zh": "金箔与松树",
+      "slug": "tinsel-pine"
     },
     "ijsx2CyE": {
       "en": "Rubikraft",
@@ -883230,6 +883685,11 @@
       "zh": "锡材质包（基础武器）",
       "slug": "tin-1.21.1-material-pack-for-basic-weapons"
     },
+    "sNhcyc6J": {
+      "en": "EinsPack",
+      "zh": "Eins包",
+      "slug": "einspack"
+    },
     "tg3V0cUp": {
       "en": "Kinetic Horizon",
       "zh": "动能地平线",
@@ -883249,6 +883709,21 @@
       "en": "Need More Recipes!!!",
       "zh": "需要更多配方！！！",
       "slug": "need-more-recipes"
+    },
+    "xmQXPIIu": {
+      "en": "Fox Mask",
+      "zh": "狐狸面具",
+      "slug": "fox-mask"
+    },
+    "yjmYgYQH": {
+      "en": "Reyn's Christmas mod",
+      "zh": "Reyn的圣诞模组",
+      "slug": "reyns-christmas-mod"
+    },
+    "ywk3C7vK": {
+      "en": "kv^2 falloff",
+      "zh": "kv^2衰减",
+      "slug": "kv2falloff"
     },
     "z6wiq2ft": {
       "en": "Reworked Biomes",
@@ -883290,10 +883765,20 @@
       "zh": "神道",
       "slug": "sinto"
     },
+    "4Pyg5oqI": {
+      "en": "Wither Storm Christmas Tree",
+      "zh": "凋零风暴圣诞树",
+      "slug": "wither-storm-christmas-tree"
+    },
     "4sfBOVfL": {
       "en": "ExtraLifeMMT_QuickAddOn",
       "zh": "额外生命MMT快速插件",
       "slug": "mmt_quickaddon"
+    },
+    "56ITFFLf": {
+      "en": "NYE 2027 Fireworks",
+      "zh": "2027年新年烟花",
+      "slug": "nye2027-fireworks"
     },
     "64PDMgFN": {
       "en": "Create Live 7",
@@ -883320,20 +883805,50 @@
       "zh": "可制作诅咒巨斧",
       "slug": "craftable-cursed-cleaver"
     },
+    "7kQa7gjk": {
+      "en": "DhurbinXHeadsteal",
+      "zh": "DhurbinX头部偷窃",
+      "slug": "dhurbinxheadsteal"
+    },
     "8YU4g68j": {
       "en": "CobbleSky",
       "zh": "圆石天空",
       "slug": "cobblesky-unknownusername"
+    },
+    "9ReNRdIN": {
+      "en": "Winter Workers",
+      "zh": "冬季工人",
+      "slug": "winter-workers"
+    },
+    "9lKorkg7": {
+      "en": "We Have The Meats",
+      "zh": "我们有肉",
+      "slug": "we-have-the-meats"
     },
     "BdpKP7T8": {
       "en": "Cobblemon Mystery Dungeon Music Pack",
       "zh": "圆石兽神秘地牢音乐包",
       "slug": "cobblemon-mystery-dungeon-music-pack"
     },
+    "BsfBN7KU": {
+      "en": "koisafish's Altar SMP",
+      "zh": "koisafish的祭坛SMP",
+      "slug": "koisafishs-altar-smp"
+    },
     "CIURaweV": {
       "en": "Icy's Better Horses Ukrainian Localization",
       "zh": "冰之良驹乌克兰本地化",
       "slug": "icys-better-horses-ukrainian-localization"
+    },
+    "CPITZiOZ": {
+      "en": "tfmg oil replacement structure",
+      "zh": "tfmg油替代结构",
+      "slug": "tfmg-oil-replacement-structure"
+    },
+    "CjsKPjGo": {
+      "en": "leo's apocalyptic ambience",
+      "zh": "leo的末日氛围",
+      "slug": "leos-apocalyptic-ambience"
     },
     "DCjmKJY9": {
       "en": "No Flint Drop",
@@ -883345,10 +883860,35 @@
       "zh": "无限进化",
       "slug": "infinitrix-evolution"
     },
+    "F2ZmOF1K": {
+      "en": "Ravengard Enhanced (For Hypixel)",
+      "zh": "Ravengard增强（适用于Hypixel）",
+      "slug": "ravengard-enhanced-for-hypixel"
+    },
+    "FD6OsA24": {
+      "en": "New Year Hats",
+      "zh": "新年帽",
+      "slug": "new-year-hats"
+    },
+    "G4Jnqn61": {
+      "en": "The Familiar,But Updated",
+      "zh": "熟悉的但更新了",
+      "slug": "the-familiar-but-updated"
+    },
+    "GCA13CFa": {
+      "en": "More goat horns",
+      "zh": "更多山羊角",
+      "slug": "more-goat-horns"
+    },
     "HkWheIuz": {
       "en": "Brawl smp",
       "zh": "混战SMP",
       "slug": "brawl-sm0"
+    },
+    "HzzAjLbw": {
+      "en": "Edible Moss",
+      "zh": "可食用苔藓",
+      "slug": "ediblemoss"
     },
     "I4KhiLZN": {
       "en": "Imperium SMP",
@@ -883365,6 +883905,31 @@
       "zh": "莫提乌姆僵尸末日",
       "slug": "mortium-zombie-apocalypse"
     },
+    "IhlRQnGe": {
+      "en": "Toggle Sprint Display",
+      "zh": "切换冲刺显示",
+      "slug": "tsd"
+    },
+    "ItIAPi3M": {
+      "en": "Snowbeat Jukebox",
+      "zh": "雪音点唱机",
+      "slug": "snowbeat-jukebox"
+    },
+    "J2cFaHGL": {
+      "en": "Hollow Winter",
+      "zh": "空洞之冬",
+      "slug": "hollow-winter"
+    },
+    "LBzmwLvx": {
+      "en": "Понасенков",
+      "zh": "Понасенков",
+      "slug": "ponasenkov"
+    },
+    "MMiDr42P": {
+      "en": "Animations & Immersion",
+      "zh": "动画与沉浸",
+      "slug": "animations-and-immersion"
+    },
     "O9TRDPhd": {
       "en": "Player Attacks Always Deal Damage",
       "zh": "玩家攻击总是造成伤害",
@@ -883374,6 +883939,11 @@
       "en": "Birb SMP",
       "zh": "鸟SMP",
       "slug": "birb-smp"
+    },
+    "OrJR35Ro": {
+      "en": "White and Clean enchantment glint",
+      "zh": "白色清洁附魔闪光",
+      "slug": "white-and-clean-enchantment-glint"
     },
     "OxbZG8ed": {
       "en": "Christmas Lights Totem",
@@ -883385,10 +883955,20 @@
       "zh": "空间操控",
       "slug": "spatial-manipulation"
     },
+    "SOuu2pVP": {
+      "en": "WinterVibes",
+      "zh": "冬日氛围",
+      "slug": "wintervibes"
+    },
     "UVitewm4": {
       "en": "Class 345 Realistic Legacy Sounds",
       "zh": "345型真实旧版音效",
       "slug": "class-345-realistic-legacy-sounds"
+    },
+    "VIt99aZK": {
+      "en": "CrouchQuake",
+      "zh": "蹲跳",
+      "slug": "crouchquake"
     },
     "W49sJFcI": {
       "en": "Shardlight - Purple Flame",
@@ -883410,10 +883990,20 @@
       "zh": "方块混乱SMP",
       "slug": "cobblechaos_smp"
     },
+    "Zo12EEfl": {
+      "en": "Easier Armor trims",
+      "zh": "简化护甲裁剪",
+      "slug": "easier-armor-trims"
+    },
     "aAkVfl0c": {
       "en": "BridgeAPI Core",
       "zh": "BridgeAPI 核心",
       "slug": "bridgeapi-core"
+    },
+    "aYqMR4cM": {
+      "en": "Leo's Medieval Structures",
+      "zh": "利奥的中世纪建筑",
+      "slug": "leos-medieval-structures"
     },
     "asXxtVAY": {
       "en": "Ultimate Chat",
@@ -883455,6 +884045,11 @@
       "zh": "生命灵气",
       "slug": "life-spirits"
     },
+    "gvscSNdM": {
+      "en": "DyedBackpacks",
+      "zh": "染色背包",
+      "slug": "dyedbackpacks"
+    },
     "hIgiacrh": {
       "en": "Keep On Death",
       "zh": "死亡继续",
@@ -883464,6 +884059,16 @@
       "en": "Just Enough Enoughs",
       "zh": "足够足够",
       "slug": "just-enough-enoughs"
+    },
+    "hRLIMQqu": {
+      "en": "ChristmasHats",
+      "zh": "圣诞帽",
+      "slug": "christmashats"
+    },
+    "hUbyDfsE": {
+      "en": "leo's abandoned cars",
+      "zh": "利奥的废弃汽车",
+      "slug": "leos-abandoned-cars"
     },
     "huhDn5Nr": {
       "en": "Fix Block Interaction Desync",
@@ -883475,6 +884080,11 @@
       "zh": "方块猎手",
       "slug": "blockhunt-ahmedthecoder"
     },
+    "iskiweg7": {
+      "en": "leo's abandoned skyscrapers",
+      "zh": "利奥的废弃摩天大楼",
+      "slug": "leos-abandoned-skyscrapers"
+    },
     "itVZEtKU": {
       "en": "Better Music Disks",
       "zh": "更好的音乐唱片",
@@ -883484,6 +884094,16 @@
       "en": "ViaBackwards Visuals - Resource Pack",
       "zh": "ViaBackwards 视觉-资源包",
       "slug": "viabackwards-visuals"
+    },
+    "jcGodTDy": {
+      "en": "Wemmaced",
+      "zh": "Wemmaced",
+      "slug": "wemmaced"
+    },
+    "jj1Hh80t": {
+      "en": "FnaF management wanted animatronic reskins",
+      "zh": "FnaF管理寻求动画重涂",
+      "slug": "fnaf-management-wanted-animatronic-reskins"
     },
     "kMi1gfde": {
       "en": "McGround HiTech #1",
@@ -883495,6 +884115,11 @@
       "zh": "石质生存",
       "slug": "stonedsmp-theghettobird"
     },
+    "lwSFf8dN": {
+      "en": "Festive Skies",
+      "zh": "节日天空",
+      "slug": "festive-skies"
+    },
     "mPQujkSL": {
       "en": "explosive-bow",
       "zh": "爆炸弓",
@@ -883505,10 +884130,25 @@
       "zh": "篝火",
       "slug": "ukons-bonfires"
     },
+    "oEiXEwNg": {
+      "en": "More Chest Variants - Nature's Spirit",
+      "zh": "更多箱子变体 - 自然之灵",
+      "slug": "moremcv-ns"
+    },
     "oVjI62Kk": {
       "en": "Diplocraft",
       "zh": "双生Craft",
       "slug": "diplocraft"
+    },
+    "oXvHSUwr": {
+      "en": "Simplistic Origin",
+      "zh": "简约起源",
+      "slug": "simplistic-origin"
+    },
+    "qF9zAyaf": {
+      "en": "leo's safezones",
+      "zh": "利奥的安全区",
+      "slug": "leos-safezones"
     },
     "r4fApzTT": {
       "en": "7DaysSerwer",
@@ -883530,20 +884170,55 @@
       "zh": "最后的建造者",
       "slug": "benders"
     },
+    "uXhV9Z36": {
+      "en": "Hamburger And Fries",
+      "zh": "汉堡和薯条",
+      "slug": "hamburger-and-fries"
+    },
+    "uxG1uopH": {
+      "en": "WildContracts",
+      "zh": "野生合同",
+      "slug": "wildcontracts"
+    },
     "vAd2GNxa": {
       "en": "SlimeSMP",
       "zh": "粘液生存模式",
       "slug": "slimesmp"
+    },
+    "vaZ6tzid": {
+      "en": "Christmas Paintings",
+      "zh": "圣诞画作",
+      "slug": "christmas-paintings"
     },
     "vjEtIutE": {
       "en": "Nether Update",
       "zh": "下界更新",
       "slug": "nether-update"
     },
+    "wItGS8Ya": {
+      "en": "koisafish's The Zone",
+      "zh": "koi的领域",
+      "slug": "koisafishs-the-zone"
+    },
+    "yrpRsOgt": {
+      "en": "NpcDj",
+      "zh": "NPCDJ",
+      "slug": "npcdj"
+    },
+    "1VLZFzud": {
+      "en": "DarkNightlyCore",
+      "zh": "暗夜核心",
+      "slug": "darknightlycore"
+    },
     "1eH72xaa": {
       "en": "La Patate Joueuse",
       "zh": "玩家土豆",
       "slug": "la-patate-joueuse"
+    },
+    "4cSmmuGb": {
+      "en": "P 3",
+      "zh": "P 3",
+      "slug": "p-3"
     },
     "5rqYtBya": {
       "en": "Wolfrespublic Create",
@@ -883565,20 +884240,70 @@
       "zh": "JARP",
       "slug": "jarp"
     },
+    "7E7kZ068": {
+      "en": "sisechkitut",
+      "zh": "sisechkitut",
+      "slug": "sisechkitut-yawsvitere"
+    },
+    "7Mv3o64U": {
+      "en": "Create Galosphere Fix",
+      "zh": "Create球体修复",
+      "slug": "create-galosphere-fix"
+    },
+    "8N79jst7": {
+      "en": "Randomizer Ultimate",
+      "zh": "随机化终极版",
+      "slug": "randomizer-ultimate"
+    },
+    "8waq3hpz": {
+      "en": "Vanilla Plus",
+      "zh": "原版增强",
+      "slug": "vanillaplus-1.21.11"
+    },
     "9xNiXAJ0": {
       "en": "筑梦之旅",
       "zh": "筑梦之旅",
       "slug": "zhumengzhilv"
+    },
+    "AG8Lznfw": {
+      "en": "NeoNether",
+      "zh": "新下界",
+      "slug": "neonether"
+    },
+    "BJTRR2uG": {
+      "en": "3D Ultimate",
+      "zh": "3D终极版",
+      "slug": "3d-ultimate"
+    },
+    "DxWO9HiT": {
+      "en": "Xmas Decor",
+      "zh": "圣诞装饰",
+      "slug": "xmas-decor"
+    },
+    "Fa2nFvtg": {
+      "en": "Vuzj's Christmas Hotbar",
+      "zh": "Vuzj的圣诞热键栏",
+      "slug": "vuzjs-christmas-hotbar"
     },
     "G0OGv1mx": {
       "en": "Mob Crafting",
       "zh": "怪物合成",
       "slug": "mob-crafting"
     },
+    "G40lsJDD": {
+      "en": "Vanilla Reborn",
+      "zh": "原版重生",
+      "slug": "mmpvannilareborn"
+    },
     "GtYBMtjb": {
       "en": "Cobble Isles",
       "zh": "圆石群岛",
       "slug": "cobbleisles"
+    },
+    "H2dKwWpB": {
+      "en": "Create Aviate Survival Crafts",
+      "zh": "Create飞行生存工具",
+      "slug": "create-aviate-survival-crafts"
     },
     "IchFvxNM": {
       "en": "FireSMP",
@@ -883595,10 +884320,30 @@
       "zh": "创造中",
       "slug": "creatingg"
     },
+    "JwwTwF9Q": {
+      "en": "Fresh Focus-清新原版",
+      "zh": "清新焦点-原版",
+      "slug": "fresh-focus"
+    },
+    "L1p4wsue": {
+      "en": "Water Floods",
+      "zh": "水灾",
+      "slug": "water-floods"
+    },
     "LZXMcgEl": {
       "en": "Better Diminishing Tool",
       "zh": "更好的递减工具",
       "slug": "better-diminishing-tool"
+    },
+    "MYq0vZlK": {
+      "en": "Snowy Sweets",
+      "zh": "雪甜",
+      "slug": "snowy-sweets"
+    },
+    "MvfXwIis": {
+      "en": "Christmas PvP",
+      "zh": "圣诞PvP",
+      "slug": "christmas-pvp-tenbeee"
     },
     "NWkmcbKk": {
       "en": "FoxMC",
@@ -883609,6 +884354,11 @@
       "en": "TFTH FORSAKEN",
       "zh": "TFTH 遗弃之地",
       "slug": "tfth-forsaken"
+    },
+    "NfGhrSrF": {
+      "en": "retro-hd-lite",
+      "zh": "复古高清轻量版",
+      "slug": "retro-hd-lite"
     },
     "OMXUy3pP": {
       "en": "Gatestation",
@@ -883625,15 +884375,40 @@
       "zh": "海平面世界生成",
       "slug": "sea-level-world-generation"
     },
+    "Qo25P3PU": {
+      "en": "Trailer Edition",
+      "zh": "预告版",
+      "slug": "no-fake-adverti-sement"
+    },
+    "QrvKN9In": {
+      "en": "Hakks Decor: Christmas",
+      "zh": "Hakks装饰：圣诞",
+      "slug": "hakks-decor-christmas"
+    },
+    "SZ9n4nll": {
+      "en": "Throwing Disc Not Official",
+      "zh": "投掷盘非官方",
+      "slug": "throwing-disc-notofficial"
+    },
     "TvUo3Bwf": {
       "en": "WarCats",
       "zh": "战争猫猫",
       "slug": "warcats"
     },
+    "UHoB9nh7": {
+      "en": "Orm's Friendly Fracas",
+      "zh": "Orm的友好混战",
+      "slug": "orms-friendly-fracas"
+    },
     "URsvkwlx": {
       "en": "Cobblemon2026.",
       "zh": "圆石龙2026.",
       "slug": "cobblemon2026."
+    },
+    "UUTh8Dn3": {
+      "en": "One durability",
+      "zh": "单耐久度",
+      "slug": "onedurability"
     },
     "UgFxnidu": {
       "en": "Untlited Punchy: Reimagined",
@@ -883645,10 +884420,45 @@
       "zh": "WG 区域",
       "slug": "wglocale"
     },
+    "XzrogsUs": {
+      "en": "Ambergris",
+      "zh": "琥珀",
+      "slug": "ambergris"
+    },
     "ZAW49VNS": {
       "en": "Iron to Empire",
       "zh": "铁到帝国",
       "slug": "iron-to-empire"
+    },
+    "ZNNTtq5i": {
+      "en": "Beyond Vanilla",
+      "zh": "超越原版",
+      "slug": "beyond-vanilla-batzxd"
+    },
+    "anJI7bEe": {
+      "en": "mir",
+      "zh": "mir",
+      "slug": "mir"
+    },
+    "bVjFApoz": {
+      "en": "Player Christmas Hat",
+      "zh": "玩家圣诞帽",
+      "slug": "player-christmas-hat"
+    },
+    "d88gMTV1": {
+      "en": "Stardust Dragon [cobblemon]",
+      "zh": "星尘龙[cobblemon]",
+      "slug": "stardust-dragon-cobblemon"
+    },
+    "e2nVl6Tw": {
+      "en": "PhaseBuild",
+      "zh": "阶段建造",
+      "slug": "phasebuild"
+    },
+    "f6syVZWz": {
+      "en": "WynnReskinned - Snowman Gather Totem",
+      "zh": "Wynn重涂 - 雪人收集图腾",
+      "slug": "wynnreskinned-snowman-gather-totem"
     },
     "fmU9HFng": {
       "en": "Quality Of Life Enchants",
@@ -883660,15 +884470,35 @@
       "zh": "创造你的梦想",
       "slug": "create-your-dreams."
     },
+    "glDef873": {
+      "en": "QAHotbarButtons",
+      "zh": "QA热键栏按钮",
+      "slug": "qahotbarbuttons"
+    },
     "hP9Exe4y": {
       "en": "Royaume Empire",
       "zh": "罗亚尔帝国",
       "slug": "royaume-empire"
     },
+    "jBfiwDTj": {
+      "en": "ukon's Horse Improvements",
+      "zh": "ukon的马改进",
+      "slug": "ukons-horse-improvements"
+    },
     "jWqVMXH6": {
       "en": "Sensible Shears DP",
       "zh": "明智的剪刀 DP",
       "slug": "sensible-shears"
+    },
+    "ka2QxmWm": {
+      "en": "Makstien Modpack",
+      "zh": "Makstien模组包",
+      "slug": "makstien-modpack"
+    },
+    "nKCS2Myj": {
+      "en": "momo's top 100",
+      "zh": "momo的Top 100",
+      "slug": "momos-top-100"
     },
     "o8pdB4zd": {
       "en": "Shinobi Realms Reborn",
@@ -883690,6 +884520,11 @@
       "zh": "MVDP",
       "slug": "mvdp"
     },
+    "qJMc5EWb": {
+      "en": "Cheap Netherite Ingot",
+      "zh": "便宜的下界合金锭",
+      "slug": "cheap-netherite-ingot"
+    },
     "tBd8SlBc": {
       "en": "Underwater breathing skill",
       "zh": "水下呼吸技能",
@@ -883700,10 +884535,45 @@
       "zh": "感染创造模式",
       "slug": "inxects-create"
     },
+    "tUe6nzge": {
+      "en": "Boat's Emissive Christmas Leaves - Red and Green",
+      "zh": "船的发光圣诞树叶 - 红色和绿色",
+      "slug": "boats-emissive-christmas-leaves-red-and-green"
+    },
+    "uJvyJPcW": {
+      "en": "The Facility - Hardcore Escape Room",
+      "zh": "设施 - 极限逃脱室",
+      "slug": "the-facility-hardcore-escape-room"
+    },
+    "ucvwFI1X": {
+      "en": "Candy Spear",
+      "zh": "糖果矛",
+      "slug": "candy-spear"
+    },
     "vO4xoLqK": {
       "en": "McGround TechnoMagicRPG #1",
       "zh": "麦格罗恩科技魔法RPG #1",
       "slug": "mcground_tmrpg_1"
+    },
+    "vjcc9vCP": {
+      "en": "Yadi's Official Hypixel Skyblock",
+      "zh": "Yadi官方Hypixel天空岛",
+      "slug": "yadis-official-hypixel-skyblock"
+    },
+    "xBmM1n7P": {
+      "en": "Deck the Fir",
+      "zh": "装饰松树",
+      "slug": "deck-the-fir"
+    },
+    "xdCTqm1R": {
+      "en": "Endblock",
+      "zh": "末地方块",
+      "slug": "endblock"
+    },
+    "zFzoRVRx": {
+      "en": "Let’s go make a snow angel!",
+      "zh": "让我们去堆雪人！",
+      "slug": "let-s-go-make-a-snow-angel"
     },
     "13x3LkjS": {
       "en": "JHHE",
@@ -884860,10 +885730,20 @@
       "zh": "编程区域",
       "slug": "coding-area"
     },
+    "6atUkI85": {
+      "en": "Better Tornadoes",
+      "zh": "更好的龙卷风",
+      "slug": "better-tornadoes"
+    },
     "6b7cjZnV": {
       "en": "AscendSMPS1",
       "zh": "登峰生存S1",
       "slug": "ascendsmps1"
+    },
+    "6cBkUebj": {
+      "en": "Better Christmas",
+      "zh": "更好的圣诞",
+      "slug": "better-christmas"
     },
     "6cKIkJ0f": {
       "en": "Alttari",
@@ -885169,6 +886049,11 @@
       "en": "Kaizen Network (Minecraft Server Indonesia)",
       "zh": "Kaizen网络（印度尼西亚Minecraft服务器）",
       "slug": "kaizen-network"
+    },
+    "8CIB04Kr": {
+      "en": "ChrisMasCraftia",
+      "zh": "圣诞Craftia",
+      "slug": "chrismascraftia"
     },
     "8D6KvLIl": {
       "en": "Minemist",
@@ -885640,6 +886525,11 @@
       "zh": "新星维度生存模式",
       "slug": "nova-dimensions-smp"
     },
+    "AFDOz7Bs": {
+      "en": "Leonardo´s Christmas",
+      "zh": "莱昂纳多的圣诞",
+      "slug": "leonardo-s-christmas"
+    },
     "AJfQPN0f": {
       "en": "Averion",
       "zh": "Averion",
@@ -886065,6 +886955,11 @@
       "zh": "Minestria.com",
       "slug": "minestria.com"
     },
+    "CozudIR9": {
+      "en": "Snow Golem Cape Elytra Item",
+      "zh": "雪傀儡斗篷翼物品",
+      "slug": "snow-golem-cape-elytra-item"
+    },
     "CvcqoUWZ": {
       "en": "FrogPvP",
       "zh": "青蛙PVP",
@@ -886349,6 +887244,11 @@
       "en": "Red Sadness Survival",
       "zh": "红色悲伤生存",
       "slug": "red-sadness"
+    },
+    "EJS0h1Ql": {
+      "en": "Create: Mischief",
+      "zh": "机械动力：恶作剧",
+      "slug": "create-mischief"
     },
     "EJUHQwOw": {
       "en": "Rickos SMP",
@@ -887480,6 +888380,11 @@
       "zh": "木板道",
       "slug": "the-boardwalk"
     },
+    "JkUAumt0": {
+      "en": "Dris_mods",
+      "zh": "Dris_mods",
+      "slug": "dris_mods"
+    },
     "JkZKWuhZ": {
       "en": "The Creative Group",
       "zh": "创造组",
@@ -888290,6 +889195,11 @@
       "zh": "像素工艺",
       "slug": "pixel-craft-ru"
     },
+    "NA62qs2p": {
+      "en": "Its Like Its C:U",
+      "zh": "就像它的C:U",
+      "slug": "itslikeitscu"
+    },
     "NAIxMd84": {
       "en": "ChamoSMP",
       "zh": "Chamo生存服",
@@ -888755,6 +889665,11 @@
       "zh": "瓦尔基里网络",
       "slug": "valkyren-factions"
     },
+    "PHSagWvy": {
+      "en": "Rumpelstiltskin‘s Gold Loom",
+      "zh": "罗密欧的黄金织机",
+      "slug": "rumpelstiltskin-sgoldloom"
+    },
     "PJt0bwfi": {
       "en": "Elyndor OpenLore SMP",
       "zh": "艾琳多开放传说",
@@ -888844,6 +889759,11 @@
       "en": "TofeMC",
       "zh": "TofeMC",
       "slug": "tofemc"
+    },
+    "PhpwyOOK": {
+      "en": "IWANTMYSNOW!",
+      "zh": "我想要我的雪！",
+      "slug": "iwantmysnow"
     },
     "Pi6LXT4G": {
       "en": "GlowSMP",
@@ -889910,6 +890830,11 @@
       "zh": "种子MC",
       "slug": "seed-mc"
     },
+    "VFY1a8K0": {
+      "en": "FestiveControl",
+      "zh": "节日控制",
+      "slug": "festivecontrol"
+    },
     "VFcIeOVy": {
       "en": "LurialCraft",
       "zh": "卢里亚工艺",
@@ -890039,6 +890964,11 @@
       "en": "BeeSMP",
       "zh": "蜜蜂生存服",
       "slug": "beesmp"
+    },
+    "VpUm8c32": {
+      "en": "Reversed Dimensions",
+      "zh": "反转维度",
+      "slug": "reversed-minecraft"
     },
     "VpyGr3Ug": {
       "en": "Arda Anarchy",
@@ -891960,6 +892890,11 @@
       "zh": "午夜网络",
       "slug": "midnight-network"
     },
+    "ez5zANAM": {
+      "en": "StoneChests",
+      "zh": "石制箱子",
+      "slug": "stonechests"
+    },
     "ez7rRd1k": {
       "en": "FabiCraft",
       "zh": "法比工艺",
@@ -892444,6 +893379,11 @@
       "en": "VortexSMP",
       "zh": "漩涡生存模式",
       "slug": "vortexsmp-itsvanyy"
+    },
+    "h5588sh8": {
+      "en": "Amorfati MC",
+      "zh": "Amorfati MC",
+      "slug": "amorfati-mc"
     },
     "h5hHLmcK": {
       "en": "Vanilla Realms",
@@ -893280,6 +894220,11 @@
       "zh": "不稳定总部",
       "slug": "unstablehq"
     },
+    "ldzESpEJ": {
+      "en": "Christmas Jolly 2026",
+      "zh": "2026圣诞快乐",
+      "slug": "xmasjolly26"
+    },
     "le2ERAIZ": {
       "en": "The Empire",
       "zh": "帝国",
@@ -894100,6 +895045,11 @@
       "zh": "Ducky SMP Java",
       "slug": "revenantsmp-java"
     },
+    "qCiJUV8T": {
+      "en": "Elementum: Freezery",
+      "zh": "元素：冷冻室",
+      "slug": "elementum-freezery"
+    },
     "qCo84EdO": {
       "en": "FoxCraft SMP",
       "zh": "狐狸工艺生存模式",
@@ -894119,6 +895069,11 @@
       "en": "MCA SMP",
       "zh": "MCA生存模式",
       "slug": "mca-smp"
+    },
+    "qHPOLq2R": {
+      "en": "Endpak",
+      "zh": "末地包",
+      "slug": "endpak"
     },
     "qI5XnnVV": {
       "en": "4i eSports",
@@ -894280,6 +895235,11 @@
       "zh": "CoreCraft.cc",
       "slug": "corecraft.cc"
     },
+    "r7ysjgr2": {
+      "en": "Boat's Christmas Foliage",
+      "zh": "船的圣诞树叶",
+      "slug": "boats-christmas-foliage"
+    },
     "r8Tb44rD": {
       "en": "Dominion",
       "zh": "领地",
@@ -894299,6 +895259,11 @@
       "en": "EzWorld",
       "zh": "EzWorld",
       "slug": "ezworld"
+    },
+    "rBlRn6zo": {
+      "en": "Color Vanish",
+      "zh": "彩绘消失",
+      "slug": "color-vanish"
     },
     "rCVB4ZSE": {
       "en": "NyxMc",
@@ -894394,6 +895359,11 @@
       "en": "小游戏服务器",
       "zh": "小游戏服务器",
       "slug": "game-lobby"
+    },
+    "rcMLReP3": {
+      "en": "PAPIStore",
+      "zh": "PAPI商店",
+      "slug": "papistore"
     },
     "rcVt4PE6": {
       "en": "Matrix Network",
@@ -894574,6 +895544,11 @@
       "en": "CraftPublic",
       "zh": "CraftPublic",
       "slug": "craftpublic"
+    },
+    "sE6Nm5sZ": {
+      "en": "Thin Ice",
+      "zh": "薄冰",
+      "slug": "thin-ice"
     },
     "sEzuA2px": {
       "en": "SourceSMP",
@@ -894900,6 +895875,11 @@
       "zh": "两爪一职",
       "slug": "2p1j"
     },
+    "tdaoKfdf": {
+      "en": "Eternal Winter",
+      "zh": "永恒之冬",
+      "slug": "eternal-winter-alfredosina"
+    },
     "teGlN7pq": {
       "en": "Oddballs Survival",
       "zh": "怪咖生存",
@@ -895200,6 +896180,11 @@
       "zh": "永恒避风港",
       "slug": "everhaven"
     },
+    "v04riZDQ": {
+      "en": "CHRISTMAS TOTEM",
+      "zh": "圣诞图腾",
+      "slug": "flixflax-christmas-totem"
+    },
     "v0zPzNiI": {
       "en": "Pulse mc",
       "zh": "脉冲",
@@ -895460,6 +896445,11 @@
       "zh": "辉煌服务器",
       "slug": "brilliantw.net"
     },
+    "w9UThcHm": {
+      "en": "Survival SMP",
+      "zh": "生存模式SMP",
+      "slug": "survival-smp-bouzaouitmohamed344"
+    },
     "wD1gKRWK": {
       "en": "MascaCraft",
       "zh": "面具工艺",
@@ -895519,6 +896509,11 @@
       "en": "JupiterCraft",
       "zh": "木星工坊",
       "slug": "jupitercraft"
+    },
+    "wT3wFKE1": {
+      "en": "Crystal Optimizations",
+      "zh": "水晶优化",
+      "slug": "crystaloptimizations"
     },
     "wTr7VFnZ": {
       "en": "えすGamesサーバー",
@@ -985833,6 +986828,7 @@
     "Swin's Horse Stats": "马匹属性",
     "Without UI Furnace": "无界面熔炉",
     "SSAddon SpawnerLimiter": "刷怪笼限制器",
+    "Cubed Mod": "立方模组",
     "VN Translation": "越南语翻译",
     "Extra Steps": "额外步骤",
     "Trailer Feel": "拖车感觉包",
@@ -1027326,6 +1028322,7 @@
     "SocialCommands": "社交命令",
     "T13's Timer": "T13计时器",
     "LifelyMC": "生机MC",
+    "LibLibLib": "LibLibLib",
     "kyoyami": "九尾",
     "Little-Tools": "小工具",
     "RecipeBookBlocker": "配方书拦截",
@@ -1040314,6 +1041311,7 @@
     "Scenes": "场景",
     "Sulfur Cube - Simplified fix": "硫磺方块 - 简化修复",
     "Single Heart": "单颗红心",
+    "Teyvat Cartographia": "提瓦特地图册",
     "Mega Green Pack": "超级绿色包",
     "RNGHearts": "随机心跳",
     "SimpleSpawner": "简单刷怪器",
@@ -1058408,6 +1059406,7 @@
     "Ellis2602’s GoldPouch": "Ellis2602的金囊",
     "Mossy Oak": "苔藓橡树",
     "Foxx's Apples": "Foxx的苹果",
+    "ikealib": "ikealib",
     "PvP Siphon": "PvP 吸血怪",
     "Set Specific Player Rotation: LookLock": "设置特定玩家旋转：锁定视角",
     "chur bum tnt": "垃圾TNT",
@@ -1062162,6 +1063161,7 @@
     "Generous Wood Recipes": "慷慨的木制食谱",
     "NexoriaCore": "Nexoria核心",
     "Better Diamond Ores": "更好的钻石矿石",
+    "Small Changes": "小改动",
     "SRV-Benchmark": "SRV-基准测试",
     "New Color for Blaze Rod": "烈焰棒新颜色",
     "EnyoMod": "EnyoMod",
@@ -1062705,6 +1063705,7 @@
     "Highland Cow - Updated": "高地牛 - 更新",
     "ChestHelper": "箱子助手",
     "Themed panorama for 1.3 update": "1.3更新主题全景",
+    "Bloody Hell!": "血腥地狱！",
     "[BUB] Gender Pack (Addon)": "[BUB] 性别包（插件）",
     "ChargedCreeperHeads": "充能爬行者头",
     "wiccowboys": "牛仔",
@@ -1062904,6 +1063905,7 @@
     "PokeGrass": "戳草",
     "NobodyItemRain": "无人物品雨",
     "Consistant Spruce Doors": "一致云杉门",
+    "The Titan Mod": "泰坦模组",
     "Sweet Boy (Deluxe)": "甜蜜男孩（豪华版）",
     "Neymar Totem": "内马尔图腾",
     "Harpoon Launcher": "鱼叉发射器",
@@ -1064150,6 +1065152,7 @@
     "SoulSMP plug-in Season 1": "灵魂SMP插件第一季",
     "ForestEcho": "森林回声",
     "Wixidium": "Wixidium",
+    "SkySettings": "天空设置",
     "Golden Waffle :D": "金色华夫饼",
     "BlzdEchoHush": "暴风回声静音",
     "nitnys smaller shield": "nitnys小盾牌",
@@ -1065075,6 +1066078,7 @@
     "SkyTrash": "天空垃圾",
     "Glass Display Case Pedestals": "玻璃展示柜底座",
     "Leonardo totem": "达芬奇图腾",
+    "Maple's Faded Mobs": "枫叶褪色生物",
     "Pride Pearls: Gay (Left, Inverted)": "骄傲珍珠：同性恋（左，颠倒）",
     "RéttóSMP": "雷特托极限生存",
     "panorama-HarshitX": "全景 - 哈希特X",
@@ -1065129,6 +1066133,7 @@
     "Fresh Animations Patch - Ecos Dire Wolf": "新鲜动画补丁 - Ecos狂暴狼",
     "clientsync": "客户端同步",
     "🐶 DOG DID DOG": "🐶 DOG DID DOG",
+    "Have A Smoke": "抽根烟",
     "Holograpic Displays Reimagined": "全息显示屏重塑",
     "Pride Pearls: 6 color rainbow (Right, Dark)": "彩虹珍珠：6色彩虹（右，暗）",
     "Amethyst Tools Pack": "紫水晶工具包",
@@ -1065380,6 +1066385,7 @@
     "TideEconomy": "潮汐经济",
     "PvP Effects": "PvP 效果",
     "Explodable Straw Bed": "可爆炸稻草床",
+    "BC Optimization": "BC优化",
     "Luboss Texture pack": "鲁博斯纹理包",
     "CR-Puffins": "CR-海鹦",
     "MurderMystery": "谋杀之谜",
@@ -1065419,6 +1066425,7 @@
     "Generationless Shrines": "无世代神殿",
     "Better something": "更好的某物",
     "Pride Pearls: 6 color rainbow (Up, Inverted)": "彩虹珍珠：6色彩虹（上，反转）",
+    "Frosted Christmas": "霜冻圣诞节",
     "TcsServerlinks": "Tcs服务器链接",
     "Beyond The Canvas:Overworld": "超越画布：主世界",
     "Shulker to Crate": "潜影盒转木箱",
@@ -1065874,6 +1066881,7 @@
     "LevireTextures": "Levire 纹理包",
     "Minecraft Revmaped Next Updates": "Minecraft重制版下一个更新",
     "StrongerAnvils": "更强铁砧",
+    "EMC's Ragdolls: Lasso": "EMC的拉索玩偶",
     "Food give effect": "食物效果",
     "reloadable_totem[RP]": "可重装图腾",
     "MONEY ITEMS": "金钱物品",
@@ -1066134,6 +1067142,7 @@
     "PulseTeams": "脉冲队伍",
     "LooeeDee's more realistic explosions hyper realistic+classic mix": "LooeeDee更逼真的爆炸超真实+经典混合",
     "Mini Vault": "迷你保险库",
+    "Create: Cheaper Recipes": "Create：更便宜的食谱",
     "Velocity-WoL": "速度-WoL",
     "Playerless Phantom Membrane": "无玩家幻翼膜",
     "Lime Flavoured 3D Ores": "青柠味 3D 矿石",
@@ -1066447,6 +1067456,7 @@
     "Oritech Wide Mining": "Oritech宽范围挖掘",
     "Flakezy's Rooster Audio": "Flakezy的公鸡音频",
     "Solo's Gilded Netherite": "索洛的镀金下界合金",
+    "Maple's Foxes | Seasonal Variants": "枫叶狐狸 | 季节变体",
     "funny spawn eggs": "有趣的刷怪蛋",
     "CreatIF - Create: IngredientFilter": "CreatIF - Create:成分过滤器",
     "pvp minca pack": "PVP Minca包",
@@ -1066472,6 +1067482,7 @@
     "E's Diffuculty Changer": "E的难度更改器",
     "Rust is stone Edition": "锈石版",
     "Ghost Trace": "幽灵痕迹",
+    "胧影剑录 · Oborokage": "胧影剑录 · Oborokage",
     "TipsTuff": "尖刺石块",
     "ArchiveGuard": "存档守护者",
     "Reversed Endermen": "反转末影人",
@@ -1066775,6 +1067786,7 @@
     "Siberia Simulator Helper Datapack": "西伯利亚模拟器助手数据包",
     "Balanced Random Mob Drops": "平衡随机怪物掉落",
     "Scotty": "斯科蒂",
+    "mace essentials": "战锤必备",
     "Makita - Texture": "牧田 - 文理",
     "Ore Fossilmon Addon Complete Collection": "矿石化石怪扩展完整收藏",
     "Meow: Create": "喵：机械动力",
@@ -1067099,6 +1068111,7 @@
     "The law": "法律",
     "Thermite-Reignited": "热熔剂-重燃",
     "Handbeam: Realistic Flashlight": "手电筒：逼真手电筒",
+    "Create: Trackwright": "Create：轨道工",
     "Barkuracy": "树皮精确化",
     "Coinshop": "币店",
     "Bhupaw's Simple Hearts": "Bhupaw的简约生命值",
@@ -1067125,6 +1068138,7 @@
     "Astral Strike 16x": "星陨冲击16倍",
     "Remove Mutual Exclusivity and Too Expensive": "移除互斥性和过于昂贵",
     "Invisible Item Frame with Potion": "隐形物品栏（含药水）",
+    "White Spearmace pack": "白色长矛包",
     "JodelleKeepInventoryTweaks": "Jodelle保持库存调整",
     "better mineral display": "更好的矿物显示",
     "Simplistic PVP": "简约PVP",
@@ -1067224,6 +1068238,7 @@
     "Lincoln's Enchantment Overhaul": "林肯的附魔重铸",
     "Pokerface King Pack": "扑克脸国王包",
     "UniqueKeyAll": "唯一键全部",
+    "Create: Lightnautics": "机械动力：光子学",
     "HashyBrown": "薯饼",
     "OpenSignals Fading-Lights": "开放信号-渐隐灯光",
     "Grindstone Pulley": "磨石滑轮",
@@ -1067277,6 +1068292,7 @@
     "OVERSEER: The Mind in the Machine": "监督者：机器中的心智",
     "FlyingMode": "飞行模式",
     "Laughing Cat Totem": "笑猫图腾",
+    "Improved Advancements Screen": "改进的成就屏幕",
     "HMM's Armory": "HMM 的军械库",
     "GloreApi": "GloreAPI",
     "Heretic's Pack": "异端者包",
@@ -1067295,7 +1068311,9 @@
     "SMP Fundamentals": "SMP 基础",
     "Apexs Pink PvP Pack": "Apexs粉色PvP包",
     "Naruto Windcharge Rasengan": "漩涡风车球",
+    "Titan's Gauntlet and Armor": "泰坦的拳套和盔甲",
     "Warden: Village Protector": "守卫：村庄守护者",
+    "Story Mode – Witch's Hut": "故事模式 – 女巫小屋",
     "Better Magenta Glazed Terracota": "更好的洋红色釉面陶土",
     "Ultimate Item Management": "终极物品管理",
     "SkyRyn for Hypixel Skyblock": "SkyRyn for Hypixel 天空之岛",
@@ -1067326,6 +1068344,7 @@
     "ReignMC": "ReignMC",
     "Deadlock RP": "死锁RP",
     "Doodle Title": "涂鸦标题",
+    "Bloom & Doom [Plants & Zombies]": "盛开与末日 [植物大战僵尸]",
     "Create: Vibrant Vaults Ru pack": "Create：鲜艳的宝库Ru包",
     "Orer's overlay": "Orer的叠加层",
     "FlakeAntiLeak": "碎片防泄露",
@@ -1067342,6 +1068361,7 @@
     "Mike and Zephyr the snake ores": "迈克和泽菲尔蛇矿石",
     "Jaku JJK Pack": "Jaku JJK 包",
     "Fast Brewing": "快速酿造",
+    "Cobblemon: TCG": "圆石兽：TCG",
     "[ST] Mute Mobs": "[ST] 静音怪物",
     "RyCraft": "RyCraft",
     "WorldEdit Palette Generator": "世界编辑调色板生成器",
@@ -1067356,6 +1068376,7 @@
     "Roman's Durability+ Overlay": "罗马的耐久度+覆盖",
     "Shockwave's Tools": "冲击波的工具",
     "HyperBench": "超级基准",
+    "Easier Netherite Upgrades": "简化下界合金升级",
     "InvvEssentials": "Invv基本要素",
     "UnknownCommandHandler": "未知命令处理器",
     "Hoe Evoker Fangs Enchantment": "镐召唤师之牙附魔",
@@ -1067363,11 +1068384,13 @@
     "color gun datapack  russian version": "彩色枪数据包俄语版",
     "SpearNotTired": "矛不疲倦",
     "Recraftable Enchanted Golden Apples": "可重新制作的附魔金苹果",
+    "exclusive fullscreen mouse window unlock": "独家全屏鼠标窗口解锁",
     "CBC Military Supplement - Easy Survival Recipes": "CBC 军事补充 - 简易生存食谱",
     "Meme nova Paintings": "梗图新绘画",
     "Glass Material Pack for Basic weapons": "基础武器玻璃材质包",
     "Random block place": "随机方块放置器",
     "Clear Cpvp by Gatti357": "Gatti357清除CPVP",
+    "mcMMO GUI": "mcMMO界面",
     "Squid's Staff bundle": "乌贼法杖包",
     "Backported Languages": "向后移植的语言",
     "Simple Coords Copy": "简单坐标复制",
@@ -1067483,6 +1068506,7 @@
     "adminwarps": "管理员传送",
     "Uneffected": "未受影响",
     "All Leaves Drop Apples": "所有树叶掉苹果",
+    "Potential Mod": "潜力模组",
     "CrossRegionBridge": "跨区域桥梁",
     "Razemki": "拉泽姆基",
     "[HMI] Item Sounds": "[HMI] 项目声音",
@@ -1067499,6 +1068523,7 @@
     "DrownedEquipmentDrop": "溺死者装备掉落",
     "Simple Hexagon 128x LabPBR": "简单六边形128x LabPBR",
     "AutoTune Core": "自动调音核心",
+    "Christmas Hearthlight": "圣诞壁炉灯",
     "Outbound": "输出",
     "Wind jack hammer": "风镐锤",
     "Create: Dye Duplication": "创造：染料复制",
@@ -1067510,6 +1068535,7 @@
     "Green hud and hearts": "绿色HUD和心",
     "The galery of Lily": "莉莉画廊",
     "Minegenics - Wolves to Cats": "Minegenics - 狼变猫",
+    "AnvilCraft: NekoPLUS!": "铁砧工艺：猫娘PLUS！",
     "Clumsy Hands": "笨拙之手",
     "Ghost-Blocks": "幽灵方块",
     "Manhunt in an Eg": "在鸡蛋中狩猎",
@@ -1067547,6 +1068573,7 @@
     "Sulfur tags": "硫磺标签",
     "XonTP+": "XonTP+",
     "Twelve Hours": "十二小时",
+    "AnimalX: Christmas Hats": "AnimalX：圣诞帽",
     "Oasis SMP Pack": "绿洲SMP包",
     "AnimationZ": "动画Z",
     "Create: Amethyst to Lapis": "机械动力：紫水晶到青金石",
@@ -1067598,6 +1068625,7 @@
     "Green Aliens": "绿色外星人",
     "SlimeSMP": "粘液SMP",
     "MegaNetwork": "巨型网络",
+    "PolyPlusPatcher": "PolyPlusPatcher",
     "NoStars": "无星",
     "ArmorTrade": "护甲交易",
     "DiamondTrade": "钻石交易",
@@ -1067617,6 +1068645,7 @@
     "BambooCharcoal": "竹炭",
     "Dumb Estonia cat totem": "笨蛋爱沙尼亚猫图腾",
     "Lavender's Typecast Leftovers": "薰衣草的排字剩余物",
+    "rroots' better pvp modpack": "rroots'更好的PVP模组包",
     "Box cat totem": "箱猫图腾",
     "PyreHaven": "火堆避风港",
     "Return to Story Mode": "回归故事模式",
@@ -1067624,6 +1068653,7 @@
     "3D Gloom Arcane tools": "3D 暗影魔导工具",
     "Santa Hats for Mobs": "怪物圣诞帽",
     "MCScreenShare (MCSS)": "MCScreenShare",
+    "Crown Steal": "王冠偷窃",
     "Japanese_HD_ResourcePack": "日本高清资源包",
     "HubPilot Hub": "中心导航器",
     "Cool and Fancy": "酷炫",
@@ -1067635,6 +1068665,7 @@
     "GrayGripes - Creaky N' Freaky": "灰色抓痕 - 嘶嘶声 & 疯狂",
     "Sword In Stone": "石中之剑",
     "HubPilot Core": "枢纽核心",
+    "pvpack-by-timelord23": "timelord23的pvpack",
     "Axolotl Fish Breeding": "蝾螈鱼繁殖",
     "SSSN SuperDatapack": "SSSN超级数据包",
     "Adi's Cobblemon Server": "Adi的方块龙服务器",
@@ -1067657,8 +1068688,10 @@
     "Twisted Shovel (Twisted Spoon)": "扭曲镐（扭曲勺）",
     "Creeper Swords": "爬行者剑",
     "Symbiosis1": "共生1",
+    "Eternal MC Lite": "永恒MC轻量版",
     "Empyrium MC": "艾普里乌姆MC",
     "Nit's Spears": "Nit 的矛",
+    "车万女仆：掌上女仆[Touhou Little Maid: Pocket Maid]": "车万女仆：掌上女仆",
     "Monulite Datapack": "Monulite数据包",
     "Кто пчёлок уважает": "谁尊重蜜蜂",
     "COAL": "煤炭",
@@ -1067677,10 +1068710,12 @@
     "CreeperElectrico-Xasun": "爬行者电-Xasun",
     "Specular!": "镜面！",
     "Pengu16 Bridge Overlay": "企鹅16桥梁叠加",
+    "Small Pvp pack i think": "小型PvP包",
     "Big Eyes Mobs": "大眼睛怪物",
     "PETABLOCKS: Create 2": "PETABLOCKS: 创建2",
     "Modern Vanilla Transit Project": "现代原版交通项目",
     "Old C418 Music for Minecraft": "Minecraft旧C418音乐",
+    "Voxel Tools": "体素工具",
     "SummitRealms": "高峰领域",
     "Wolf Anatomy": "狼解剖学",
     "AlyaTotemSmug": "Alya图腾自满",
@@ -1067694,6 +1068729,7 @@
     "Discord Link": "Discord 链接",
     "MouckiTV": "MouckiTV",
     "ExplosiveBlock": "爆炸方块",
+    "magic mod": "魔法模组",
     "VOIDREALM ASHFALL": "虚空领域：灰烬坠落",
     "BotPlugin": "机器人插件",
     "Crazyblox 1x1 Music Disc": "疯狂方块 1x1 音乐唱片",
@@ -1067708,14 +1068744,17 @@
     "Natural Alternative Dyes": "自然替代染料",
     "Netherite Amethyst": "下界合金紫水晶",
     "No-fly Firefly Bushes": "禁止飞行的萤火虫灌木丛",
+    "Optimal Waypoints": "最佳航点",
     "Breeze Revamped x Fresh Animations": "微风翻新 x 新动画",
     "NoInflation": "无膨胀",
     "Leading SMP Classic": "领先生存模式",
     "RPMFood": "RPM食物",
     "Mortar | 随机地牢": "迫击炮 | 随机地牢",
+    "OneChance — Один шанс": "OneChance — Один шанс",
     "SCP: Site-86 [ALPHA]": "SCP：86号站点",
     "Xiang'anMod": "香安模组",
     "Plugdeck": "插件平台",
+    "Shazu Winter": "沙祖之冬",
     "VulcanPinata": "火神彩蛋",
     "good pack": "优质包",
     "Vultrixx CPvP": "Vultrixx CPvP",
@@ -1067724,10 +1068763,12 @@
     "Cobblemon Ascent": "石兽上升",
     "Head Mess": "头部混乱",
     "Bookshelf to Books": "书架转书籍",
+    "Glump Infection": "Glump感染",
     "Enchantment Effect Particle": "附魔效果粒子",
     "Medieval Type Shield": "中世纪类型盾牌",
     "Better Custom Leaves": "更好自定义树叶",
     "PermaFrost; Frozen Caves": "永久霜冻；冰冻洞穴",
+    "Iron Core Utilities": "铁核工具",
     "Restored old tall grass textures": "恢复旧高草纹理",
     "Sifters": "筛选器",
     "Samurai Hat": "武士帽",
@@ -1067745,9 +1068786,11 @@
     "Santa Hats for Mobs (FA)": "怪物圣诞帽（FA）",
     "Vaayne Fullbright": "Vaayne全亮",
     "Identity Alias": "身份别名",
+    "fakesneaking": "假潜行",
     "Water Drop HUD": "水滴 HUD",
     "burmalMusic": "缅甸音乐",
     "Potisarn Totem": "Potisarn图腾",
+    "Project: Mando'a: Language Pack": "曼多亚语言包",
     "Diamond Colored Smithing Templates": "钻石色锻造模板",
     "NoSpace's Verity Faces Toast5": "NoSpace的真实面孔吐司5",
     "No pebbles": "无砾石",
@@ -1067771,6 +1068814,7 @@
     "Readable Signs": "可读标志",
     "Tech Server": "科技服务器",
     "BoD Particle Remakes": "BoD粒子重制",
+    "Hide Ground Items": "隐藏地面物品",
     "Rounder Trees": "圆润的树",
     "CH Network": "CH 网络",
     "SkyPvP": "天空PvP",
@@ -1067782,6 +1068826,7 @@
     "Utility Craft": "实用工艺",
     "Cobblemoon": "圆石月",
     "Rotating Turquiose Crosshair": "旋转绿松石准星",
+    "MintyRadar": "薄荷雷达",
     "Saturation Tweaks": "饱和度调整",
     "XPS Nations": "XPS 国家",
     "Bibi BANK": "Bibi银行",
@@ -1067801,6 +1068846,7 @@
     "xBuild": "xBuild",
     "Big Con Gaming Lab Panorama": "大型游戏实验室全景",
     "CobbleHub": "圆石中心",
+    "Mine FM": "矿FM",
     "Colorblind-Friendly Ores (addon for Alexa's ClassicCraft)": "色盲友好矿石（Alexa's ClassicCraft插件）",
     "Wilson": "威尔逊",
     "ShadedMisakiGothic2ndFont": "阴影美作哥特体第二版字体",
@@ -1067815,6 +1068861,7 @@
     "Clean Chaos Cube": "清洁混沌方块",
     "Валюта ООН": "联合国货币",
     "GeoMC": "地缘MC",
+    "bonker's Snowball Fight": "疯狂雪球战",
     "InventoryExchange32x": "库存交换 32x",
     "Korean Snapshot": "韩国快照",
     "Mace of Cherpack": "彻帕克战锤",
@@ -1067827,12 +1068874,14 @@
     "Simply Bedwars": "简单床战",
     "Nice Crosshair": "好的十字准",
     "NexNPC": "NexNPC",
+    "CeilingWalk (Reversed Gravity)": "反向重力天花板行走",
     "MLPCraft (My Little Pony)": "MLPCraft（我的小马）",
     "No More Alex": "不再有亚历克斯",
     "TPS Viewer Datapack": "TPS查看器数据包",
     "Techno": "科技",
     "Vanilla Backport and Farmer's Delight Compat": "原版回调和农场之乐兼容",
     "RealmiPlus": "RealmiPlus",
+    "Overlooked Optimizations": "被忽视的优化",
     "dragsim-mining": "dragsim-mining",
     "Sheepified": "羊化",
     "Blue axiom icons": "蓝色公理图标",
@@ -1067848,6 +1068897,7 @@
     "Santa Hats for Mobs - Fresh Animations Extensions Patch": "怪物圣诞帽 - 新动画扩展补丁",
     "Survival Adventure PRK": "生存冒险PRK",
     "No Foraging Pop Sound": "无采集弹出音效",
+    "koisafish's Underworld": "koisafish的地下世界",
     "Stylized PBR": "风格化 PBR",
     "Autumn Mob resource pack": "秋季怪物资源包",
     "Create: Dragons Plus RU patch": "Create：龙+俄语补丁",
@@ -1067865,8 +1068915,10 @@
     "Unpacked Hay Block": "未打包干草方块",
     "Loading Screen": "加载屏幕",
     "ModernMC": "现代MC",
+    "Leah's Rail Pack": "莉亚的铁路包",
     "Vantas-Overlay": "Vantas-覆盖层",
     "CamoGuns!": "迷彩枪械",
+    "Java Unbound": "Java无界",
     "Thyrsian Pack": "狄俄倪索斯包",
     "Player Tracker": "玩家追踪器",
     "Omnibow": "全能弓",
@@ -1067875,12 +1068927,18 @@
     "CMH - Minimap Icons": "CMH - 小地图图标",
     "Cobblemon Prismarine": "圆石兽棱珊瑚",
     "Aero-Together-SMP": "航空协作生存服",
+    "Lonely Grave": "孤独的坟墓",
+    "MacCraft+": "MacCraft+",
     "DontSleep": "禁止睡觉",
+    "Kitsune for You": "狐狸为你",
+    "Christmas CPVP Sound pack": "圣诞节CPVP音效包",
     "MUSA'S ULTIMATE SERVER!": "MUSA终极服务器",
     "Stone to Diamond Ore Recipe": "石头到钻石矿石配方",
     "PreCreate": "预创建",
     "FmEventAPlus": "FmEventAPlus",
+    "frostfall": "霜降",
     "[Creative]Staxhes (Xinghe)": "创造服Staxhes(星河)",
+    "Be a snowman": "变成雪人",
     "Better Ore Textures": "更好的矿石纹理",
     "CE's MC Warfare/赛扬的冬季战场": "CE的MC战争/赛扬的冬季战场",
     "gunpvp": "枪战PVP",
@@ -1067896,12 +1068954,16 @@
     "Mossfall": "苔藓坠落",
     "Biome Isles": "生物群系岛屿",
     "Civ Alliance": "文明联盟",
+    "leo's apocalyptic buildings": "leo的末日建筑",
     "Unlit Candles Visibility": "未点蜡烛可见性",
+    "christmas mod": "圣诞模组",
     "Milk Everything": "一切挤奶",
     "WanderCraft Server Modpack": "流浪工艺服模组包",
     "CobblemonConquest": "方块兽征服",
+    "Tom's Candy Cane Handles!": "汤姆的糖果拐杖手柄！",
     "zack_bounty": "zack赏金",
     "AimbotAuth": "自动瞄准认证",
+    "KR Studio (Resourcepacks)": "KR工作室（资源包）",
     "deerfoxes": "鹿狐狸",
     "troll ores": "巨魔矿石",
     "ShadowStaff": "阴影法杖",
@@ -1067911,20 +1068973,31 @@
     "群峦传说与附属简体中文资源包": "群峦传说与附属简体中文资源包",
     "Unicode Shaded Font": "Unicode阴影字体",
     "S'MORES SMP": "更多 SMP",
+    "Nora Lib": "Nora库",
     "The Crew – Funny Skeletons": "队伍 – 搞笑骷髅",
     "Animal Hearts": "动物生命值",
     "Low on molten Fire": "熔岩火不足",
     "BnW Pilots Remodeled": "BnW 飞行员重制",
+    "Icy foes": "冰冷的敌人",
     "Ingotcraft": "锭工艺",
+    "Dyeable Torches": "可染火炬",
     "Phantom Familiars": "幻影伙伴",
+    "Slavic Food": "斯拉夫食物",
     "Revamped illusioner": "重制幻术师",
+    "Armor Progression Controller": "护甲进阶控制器",
+    "Quick Belt": "快速腰带",
     "Cave Update": "洞穴更新",
     "New_year_adventures_pack [RU]": "新年冒险包[俄]",
+    "Vinacraft": "Vinacraft",
     "PlayerModelMobs": "玩家模型怪物",
     "kReward": "k奖励",
+    "Ashen Realm RPG": "灰烬领域RPG",
     "Tyrant Dragon Queen": "暴君龙后",
+    "Cozy Winter Foods": "舒适的冬季食物",
     "Fairmon": "Fairmon",
+    "EnderRang": "末影射程",
     "LUNARIS COBBLEMON": "月之圆石兽",
+    "Hide Name Client": "隐藏名称客户端",
     "Flat Packed": "扁平包装",
     "ToxinSMP Server": "毒素生存服务器",
     "PingMe": "PingMe",
@@ -1067932,11 +1069005,18 @@
     "Globia": "Globia",
     "Golden Heads & Player Head Drops": "金色头颅与玩家头颅掉落",
     "Bobmcbob's Kingdom": "Bobmcbob王国",
+    "re zero structures": "零之轨迹结构",
+    "Eternal Orbit": "永恒轨道",
     "Murch SMP": "Murch生存模式",
     "Merfolk Forms": "海民形态",
+    "Meadows to Plains Playlist": "草地到平原播放列表",
     "RoyxZea MC": "RoyxZea MC",
     "More Heartfall Themed Things!": "更多心落主题事物！",
+    "CpvpMagmaKit": "PvP岩浆套装",
     "Goety End Overhaul": "哥提末地重制",
+    "PlayerSimulator": "玩家模拟器",
+    "Snowball": "雪球",
+    "Tea's Colorful GUI": "茶的色彩GUI",
     "Smelt Raw Blocks! (SRB)": "熔炼原始方块！ (SRB)",
     "Just Crawl!": "仅爬行！",
     "CursedFate Awakened": "诅咒命运觉醒",
@@ -1067944,11 +1069024,14 @@
     "Kyan's PVP Pack": "Kyan的PVP包",
     "juhaowan create server|据好玩机械动力服务器": "据好玩机械动力服务器",
     "zack x tpagui": "Zack与TPA界面",
+    "EnderAdmin": "末影管理员",
+    "AgePED": "AgePED",
     "War Contry": "战争国家",
     "Rarer Obsidian": "更稀有的黑曜石",
     "Pack & White: Faithful": "包与白：忠实",
     "Fluorescence": "荧光",
     "DexLeaderboard": "Dex排行榜",
+    "Tinsel & Pine": "金箔与松树",
     "Rubikraft": "鲁比克力场",
     "Cogweels+": "齿轮之翼+",
     "Deathful Eye": "死亡之眼",
@@ -1067959,10 +1069042,14 @@
     "PinkieBattleRoyale": "粉色大逃杀",
     "DeathCooldownTimer": "死亡冷却计时器",
     "Tin Material Pack for Basic Weapons": "锡材质包（基础武器）",
+    "EinsPack": "Eins包",
     "Kinetic Horizon": "动能地平线",
     "Anti-pumpkin": "反南瓜",
     "Kirby Pinky Pack": "Kirby粉红包",
     "Need More Recipes!!!": "需要更多配方！！！",
+    "Fox Mask": "狐狸面具",
+    "Reyn's Christmas mod": "Reyn的圣诞模组",
+    "kv^2 falloff": "kv^2衰减",
     "Reworked Biomes": "重做的生物群系",
     "Item catcher (hightly configurable)": "物品捕捉器（高度可配置）",
     "Debug stick craft": "调试棒制作",
@@ -1067971,28 +1069058,49 @@
     "Joey's Cobblemon League": "乔伊的方块龙联盟",
     "MobSMP": "怪物生存模式",
     "Sinto": "神道",
+    "Wither Storm Christmas Tree": "凋零风暴圣诞树",
     "ExtraLifeMMT_QuickAddOn": "额外生命MMT快速插件",
+    "NYE 2027 Fireworks": "2027年新年烟花",
     "Tiny Swords!": "迷你剑！",
     "Cobblemon Kanto": "方块龙 关东",
     "ExtraLifeMMT_PauseAddOn": "额外生命MMT暂停插件",
     "Craftable Cursed Cleaver": "可制作诅咒巨斧",
+    "DhurbinXHeadsteal": "DhurbinX头部偷窃",
     "CobbleSky": "圆石天空",
+    "Winter Workers": "冬季工人",
+    "We Have The Meats": "我们有肉",
     "Cobblemon Mystery Dungeon Music Pack": "圆石兽神秘地牢音乐包",
+    "koisafish's Altar SMP": "koisafish的祭坛SMP",
     "Icy's Better Horses Ukrainian Localization": "冰之良驹乌克兰本地化",
+    "tfmg oil replacement structure": "tfmg油替代结构",
+    "leo's apocalyptic ambience": "leo的末日氛围",
     "No Flint Drop": "无燧石掉落",
     "Infinitrix Evolution": "无限进化",
+    "Ravengard Enhanced (For Hypixel)": "Ravengard增强（适用于Hypixel）",
+    "New Year Hats": "新年帽",
+    "The Familiar,But Updated": "熟悉的但更新了",
+    "More goat horns": "更多山羊角",
     "Brawl smp": "混战SMP",
     "Imperium SMP": "帝国 SMP",
     "Mortium Zombie Apocalypse": "莫提乌姆僵尸末日",
+    "Snowbeat Jukebox": "雪音点唱机",
+    "Hollow Winter": "空洞之冬",
+    "Понасенков": "Понасенков",
+    "Animations & Immersion": "动画与沉浸",
     "Player Attacks Always Deal Damage": "玩家攻击总是造成伤害",
     "Birb SMP": "鸟SMP",
+    "White and Clean enchantment glint": "白色清洁附魔闪光",
     "Christmas Lights Totem": "圣诞灯饰图腾",
     "Spatial Manipulation": "空间操控",
+    "WinterVibes": "冬日氛围",
     "Class 345 Realistic Legacy Sounds": "345型真实旧版音效",
+    "CrouchQuake": "蹲跳",
     "Shardlight - Purple Flame": "碎片之光-紫色火焰",
     "Peschanic 10": "佩沙尼奇10",
     "CobbleChaos_SMP": "方块混乱SMP",
+    "Easier Armor trims": "简化护甲裁剪",
     "BridgeAPI Core": "BridgeAPI 核心",
+    "Leo's Medieval Structures": "利奥的中世纪建筑",
     "Ultimate Chat": "终极聊天",
     "Backported NameTag Crafting": "向后移植命名标签合成",
     "Feywild Higher Spawn Rates": "费野更高出生率",
@@ -1068001,53 +1069109,105 @@
     "Advanced Rocketry - Continuation": "高级火箭术 - 续集",
     "Shardlight - Soul Fire": "碎片之光-灵魂之火",
     "Life Spirits": "生命灵气",
+    "DyedBackpacks": "染色背包",
     "Keep On Death": "死亡继续",
     "Just Enough Enoughs": "足够足够",
+    "ChristmasHats": "圣诞帽",
+    "leo's abandoned cars": "利奥的废弃汽车",
     "Fix Block Interaction Desync": "修复方块交互不同步",
+    "leo's abandoned skyscrapers": "利奥的废弃摩天大楼",
     "Better Music Disks": "更好的音乐唱片",
     "ViaBackwards Visuals - Resource Pack": "ViaBackwards 视觉-资源包",
+    "Wemmaced": "Wemmaced",
+    "FnaF management wanted animatronic reskins": "FnaF管理寻求动画重涂",
     "McGround HiTech #1": "McGround 高科技 #1",
     "StonedSMP": "石质生存",
+    "Festive Skies": "节日天空",
     "explosive-bow": "爆炸弓",
+    "More Chest Variants - Nature's Spirit": "更多箱子变体 - 自然之灵",
     "Diplocraft": "双生Craft",
+    "Simplistic Origin": "简约起源",
+    "leo's safezones": "利奥的安全区",
     "7DaysSerwer": "7天服务器",
     "Mending STRONGHOLD only": "仅要塞修复",
     "Colourful fog": "彩色雾",
     "Avatar: The Last Buildbenders": "最后的建造者",
+    "Hamburger And Fries": "汉堡和薯条",
+    "WildContracts": "野生合同",
+    "Christmas Paintings": "圣诞画作",
     "Nether Update": "下界更新",
+    "koisafish's The Zone": "koi的领域",
+    "NpcDj": "NPCDJ",
+    "DarkNightlyCore": "暗夜核心",
     "La Patate Joueuse": "玩家土豆",
+    "P 3": "P 3",
     "Wolfrespublic Create": "狼人共和国机械动力",
     "Blackspace Fantasy": "黑空幻想",
     "Sun & Sand": "阳光与沙子",
     "JARP": "JARP",
+    "sisechkitut": "sisechkitut",
+    "Create Galosphere Fix": "Create球体修复",
+    "Randomizer Ultimate": "随机化终极版",
     "筑梦之旅": "筑梦之旅",
+    "NeoNether": "新下界",
+    "Xmas Decor": "圣诞装饰",
+    "Vuzj's Christmas Hotbar": "Vuzj的圣诞热键栏",
     "Mob Crafting": "怪物合成",
+    "Vanilla Reborn": "原版重生",
     "Cobble Isles": "圆石群岛",
+    "Create Aviate Survival Crafts": "Create飞行生存工具",
     "FireSMP": "火焰生存模式",
     "Cobblemon Eternals": "圆石兽永恒",
     "Creating": "创造中",
+    "Fresh Focus-清新原版": "清新焦点-原版",
+    "Water Floods": "水灾",
     "Better Diminishing Tool": "更好的递减工具",
+    "Snowy Sweets": "雪甜",
+    "Christmas PvP": "圣诞PvP",
     "FoxMC": "狐狸MC",
     "TFTH FORSAKEN": "TFTH 遗弃之地",
+    "retro-hd-lite": "复古高清轻量版",
     "Gatestation": "测试站",
     "Automate Create": "自动化机械动力",
     "Sea Level World Generation": "海平面世界生成",
+    "Hakks Decor: Christmas": "Hakks装饰：圣诞",
+    "Throwing Disc Not Official": "投掷盘非官方",
     "WarCats": "战争猫猫",
+    "Orm's Friendly Fracas": "Orm的友好混战",
     "Cobblemon2026.": "圆石龙2026.",
+    "One durability": "单耐久度",
     "Untlited Punchy: Reimagined": "重制版无题打击感",
     "WGLocale": "WG 区域",
+    "Ambergris": "琥珀",
     "Iron to Empire": "铁到帝国",
+    "mir": "mir",
+    "Player Christmas Hat": "玩家圣诞帽",
+    "Stardust Dragon [cobblemon]": "星尘龙[cobblemon]",
+    "PhaseBuild": "阶段建造",
+    "WynnReskinned - Snowman Gather Totem": "Wynn重涂 - 雪人收集图腾",
     "Quality Of Life Enchants": "生活便利附魔",
     "create: your dreams.": "创造你的梦想",
+    "QAHotbarButtons": "QA热键栏按钮",
     "Royaume Empire": "罗亚尔帝国",
+    "ukon's Horse Improvements": "ukon的马改进",
     "Sensible Shears DP": "明智的剪刀 DP",
+    "Makstien Modpack": "Makstien模组包",
+    "momo's top 100": "momo的Top 100",
     "Shinobi Realms Reborn": "忍界重生",
     "Cobble Hydra": "圆石海德拉",
     "Muddable Grass": "可泥泞草",
     "MVDP": "MVDP",
+    "Cheap Netherite Ingot": "便宜的下界合金锭",
     "Underwater breathing skill": "水下呼吸技能",
     "Inxects Create": "感染创造模式",
+    "Boat's Emissive Christmas Leaves - Red and Green": "船的发光圣诞树叶 - 红色和绿色",
+    "The Facility - Hardcore Escape Room": "设施 - 极限逃脱室",
+    "Candy Spear": "糖果矛",
     "McGround TechnoMagicRPG #1": "麦格罗恩科技魔法RPG #1",
+    "Yadi's Official Hypixel Skyblock": "Yadi官方Hypixel天空岛",
+    "Deck the Fir": "装饰松树",
+    "Endblock": "末地方块",
+    "Let’s go make a snow angel!": "让我们去堆雪人！",
     "JHHE": "JHHE",
     "HeXHub.net": "HeXHub.net",
     "The vital trade": "关键贸易",
@@ -1068262,7 +1069422,9 @@
     "Nolvacraft": "诺瓦克瑞夫特",
     "LastLife": "最后生命",
     "coding-area": "编程区域",
+    "Better Tornadoes": "更好的龙卷风",
     "AscendSMPS1": "登峰生存S1",
+    "Better Christmas": "更好的圣诞",
     "Alttari": "阿尔塔里",
     "Riftoria": "裂谷利亚",
     "MineBerry": "矿莓",
@@ -1068320,6 +1069482,7 @@
     "NotMC Network": "NotMC 网络",
     "fluffitex SMP": "fluffitex生存模式",
     "Kaizen Network (Minecraft Server Indonesia)": "Kaizen网络（印度尼西亚Minecraft服务器）",
+    "ChrisMasCraftia": "圣诞Craftia",
     "Minemist": "Minemist",
     "FreshSMP": "新鲜 SMP",
     "Cozy-Craft SMP": "舒适工艺 SMP",
@@ -1068409,6 +1069572,7 @@
     "Vanoria": "瓦诺里亚",
     "Herb Crew Network": "草药小队网络",
     "Nova Dimensions SMP": "新星维度生存模式",
+    "Leonardo´s Christmas": "莱昂纳多的圣诞",
     "Averion": "Averion",
     "HazeSMP.net": "薄雾SMP",
     "Majnin Slovakia": "Majnin 斯洛伐克",
@@ -1068493,6 +1069657,7 @@
     "MastacBreeze": "MastacBreeze",
     "ElementalMC": "元素MC",
     "Minestria.com": "Minestria.com",
+    "Snow Golem Cape Elytra Item": "雪傀儡斗篷翼物品",
     "FrogPvP": "青蛙PVP",
     "DaniRev SMP": "DaniRev SMP",
     "The Trading Post": "贸易站",
@@ -1068546,6 +1069711,7 @@
     "The Wardek SMP": "Wardek SMP",
     "Nihilium": "Nihilium",
     "Red Sadness Survival": "红色悲伤生存",
+    "Create: Mischief": "机械动力：恶作剧",
     "Rickos SMP": "Rickos SMP",
     "RC Gamers": "RC玩家",
     "resonate smp": "共鸣SMP",
@@ -1068758,6 +1069924,7 @@
     "CrazyCreative": "疯狂创造",
     "屯人服RE": "屯人服RE",
     "The Boardwalk": "木板道",
+    "Dris_mods": "Dris_mods",
     "The Creative Group": "创造组",
     "PatrickStarSMP": "派大星生存",
     "UnrealSMP": "虚幻生存模式",
@@ -1068906,6 +1070073,7 @@
     "Mainstay SMP": "支柱生存服",
     "Plunzi Network": "Plunzi网络",
     "Slime Throne Tensura Server": "粘液王座服务器",
+    "Its Like Its C:U": "就像它的C:U",
     "ChamoSMP": "Chamo生存服",
     "Evolis SMP": "Evolis生存服",
     "Vnland": "维恩兰",
@@ -1068991,6 +1070159,7 @@
     "OreCraft": "矿石工艺",
     "JpxSmp": "Jpx生存模式",
     "Valkyren Network": "瓦尔基里网络",
+    "Rumpelstiltskin‘s Gold Loom": "罗密欧的黄金织机",
     "Elyndor OpenLore SMP": "艾琳多开放传说",
     "JavaSMP": "Java生存",
     "Infinity craft": "无限工艺",
@@ -1069009,6 +1070178,7 @@
     "Neko Kingdom SMP": "猫咪王国生存",
     "Dominus SMP": "主宰生存",
     "TofeMC": "TofeMC",
+    "IWANTMYSNOW!": "我想要我的雪！",
     "GlowSMP": "发光生存",
     "TofuSMP": "豆腐生存",
     "Aetheria Cobblemon": "Aetheria 宝可梦",
@@ -1069211,6 +1070381,7 @@
     "苦力怕服务器(Creeper Server)": "苦力怕服务器",
     "Honey SMP": "蜂蜜生存服",
     "Seed MC": "种子MC",
+    "FestiveControl": "节日控制",
     "LurialCraft": "卢里亚工艺",
     "GradualMC": "渐进MC",
     "OwnVerse SMP": "我的宇宙生存服",
@@ -1069235,6 +1070406,7 @@
     "PoisonMC": "毒MC",
     "Venture SMP": "冒险生存服",
     "BeeSMP": "蜜蜂生存服",
+    "Reversed Dimensions": "反转维度",
     "Arda Anarchy": "阿尔达无政府",
     "Mayak": "马亚克",
     "Chegg MC": "Chegg MC",
@@ -1069591,6 +1070763,7 @@
     "Worst Server Ever": "史上最差服务器",
     "Usva": "Usva",
     "Midnight Network": "午夜网络",
+    "StoneChests": "石制箱子",
     "FabiCraft": "法比工艺",
     "XRayMC": "X射线MC",
     "MineShovel": "矿铲",
@@ -1069685,6 +1070858,7 @@
     "Blanktopia": "空白托皮亚",
     "RedishSMP": "红石极限生存",
     "VortexSMP": "漩涡生存模式",
+    "Amorfati MC": "Amorfati MC",
     "Vanilla Realms": "香草领域",
     "草原探险服-小筑憩": "草原探险服-小筑憩",
     "Whycraft": "Whycraft",
@@ -1069846,6 +1071020,7 @@
     "NaPVP": "NaPVP",
     "PedroSMP": "佩德罗生存模式",
     "UnstableHQ": "不稳定总部",
+    "Christmas Jolly 2026": "2026圣诞快乐",
     "The Empire": "帝国",
     "Vallorhold": "Vallorhold",
     "unstable remake": "不稳定重制版",
@@ -1070003,9 +1071178,11 @@
     "Underworld": "地下世界",
     "TokenSMP": "代币 SMP",
     "duckysmpjava": "Ducky SMP Java",
+    "Elementum: Freezery": "元素：冷冻室",
     "Pickscraft Network": "拾取工艺网络",
     "GeekMon Server": "GeekMon 服务器",
     "MCA SMP": "MCA生存模式",
+    "Endpak": "末地包",
     "4i eSports": "4i 电子竞技",
     "wuai play": "Wuai Play",
     "Paradoxmc": "Paradoxmc",
@@ -1070038,9 +1071215,11 @@
     "Odyssey Freedom": "奥德赛自由",
     "FoxCraft": "狐狸工艺",
     "CoreCraft.cc": "CoreCraft.cc",
+    "Boat's Christmas Foliage": "船的圣诞树叶",
     "CivMC": "CivMC",
     "Bulbacraft Official Cobblemon": "Bulbacraft 官方方块龙",
     "EzWorld": "EzWorld",
+    "Color Vanish": "彩绘消失",
     "NyxMc": "NyxMc",
     "ZapMC Network": "ZapMC 网络",
     "HamsterSMP-EU": "HamsterSMP-EU",
@@ -1070059,6 +1071238,7 @@
     "MGU (Minecraft Gamer Unite)": "MGU (Minecraft 游戏者联合)",
     "Pokecade": "Pokecade",
     "小游戏服务器": "小游戏服务器",
+    "PAPIStore": "PAPI商店",
     "Matrix Network": "矩阵网络",
     "zOnex-SMP": "zOnex-SMP",
     "dogo smp": "dogo SMP",
@@ -1070094,6 +1071274,7 @@
     "The Celestial Expanse": "天际",
     "ConcordMC": "ConcordMC",
     "CraftPublic": "CraftPublic",
+    "Thin Ice": "薄冰",
     "SourceSMP": "源生存模式",
     "СЧ — Сервер Чичи": "СЧ 服务器",
     "MCT Skyline": "MCT天际线",
@@ -1070216,6 +1071397,7 @@
     "NextFootball": "下一足球",
     "FeatherSMP": "羽毛生存模式",
     "EverHaven": "永恒避风港",
+    "CHRISTMAS TOTEM": "圣诞图腾",
     "Pulse mc": "脉冲",
     "BingshoCraft": "冰石工坊",
     "SkyHipe": "SkyHipe",
@@ -1070264,6 +1071446,7 @@
     "PlayHills": "欢乐山丘",
     "QuantumSMP": "量子极限生存",
     "輝煌伺服器｜brilliantw.net": "辉煌服务器",
+    "Survival SMP": "生存模式SMP",
     "MascaCraft": "面具工艺",
     "Tiger Network": "虎网",
     "SUNBOX": "SUNBOX",
@@ -1070275,6 +1071458,7 @@
     "armorstand.net": "盔甲人网站",
     "Lumix": "卢米克斯",
     "JupiterCraft": "木星工坊",
+    "Crystal Optimizations": "水晶优化",
     "えすGamesサーバー": "えす游戏服务器",
     "Melonya Network": "梅洛尼亚网络",
     "Hippo-Land": "河马之地",
@@ -1159564,6 +1160748,7 @@
     "swin's horse stats": "马匹属性",
     "without ui furnace": "无界面熔炉",
     "ssaddon spawnerlimiter": "刷怪笼限制器",
+    "cubed mod": "立方模组",
     "vn translation": "越南语翻译",
     "extra steps": "额外步骤",
     "trailer feel": "拖车感觉包",
@@ -1200737,6 +1201922,7 @@
     "socialcommands": "社交命令",
     "t13's timer": "T13计时器",
     "lifelymc": "生机MC",
+    "libliblib": "LibLibLib",
     "kyoyami": "九尾",
     "little-tools": "小工具",
     "recipebookblocker": "配方书拦截",
@@ -1213592,6 +1214778,7 @@
     "scenes": "场景",
     "sulfur cube - simplified fix": "硫磺方块 - 简化修复",
     "single heart": "单颗红心",
+    "teyvat cartographia": "提瓦特地图册",
     "mega green pack": "超级绿色包",
     "rnghearts": "随机心跳",
     "simplespawner": "简单刷怪器",
@@ -1231528,6 +1232715,7 @@
     "ellis2602’s goldpouch": "Ellis2602的金囊",
     "mossy oak": "苔藓橡树",
     "foxx's apples": "Foxx的苹果",
+    "ikealib": "ikealib",
     "pvp siphon": "PvP 吸血怪",
     "set specific player rotation: looklock": "设置特定玩家旋转：锁定视角",
     "chur bum tnt": "垃圾TNT",
@@ -1235228,6 +1236416,7 @@
     "generous wood recipes": "慷慨的木制食谱",
     "nexoriacore": "Nexoria核心",
     "better diamond ores": "更好的钻石矿石",
+    "small changes": "小改动",
     "srv-benchmark": "SRV-基准测试",
     "new color for blaze rod": "烈焰棒新颜色",
     "enyomod": "EnyoMod",
@@ -1235759,6 +1236948,7 @@
     "highland cow - updated": "高地牛 - 更新",
     "chesthelper": "箱子助手",
     "themed panorama for 1.3 update": "1.3更新主题全景",
+    "bloody hell!": "血腥地狱！",
     "[bub] gender pack (addon)": "[BUB] 性别包（插件）",
     "chargedcreeperheads": "充能爬行者头",
     "wiccowboys": "牛仔",
@@ -1235956,6 +1237146,7 @@
     "pokegrass": "戳草",
     "nobodyitemrain": "无人物品雨",
     "consistant spruce doors": "一致云杉门",
+    "the titan mod": "泰坦模组",
     "sweet boy (deluxe)": "甜蜜男孩（豪华版）",
     "neymar totem": "内马尔图腾",
     "harpoon launcher": "鱼叉发射器",
@@ -1237191,6 +1238382,7 @@
     "soulsmp plug-in season 1": "灵魂SMP插件第一季",
     "forestecho": "森林回声",
     "wixidium": "Wixidium",
+    "skysettings": "天空设置",
     "golden waffle :d": "金色华夫饼",
     "blzdechohush": "暴风回声静音",
     "nitnys smaller shield": "nitnys小盾牌",
@@ -1238102,6 +1239294,7 @@
     "skytrash": "天空垃圾",
     "glass display case pedestals": "玻璃展示柜底座",
     "leonardo totem": "达芬奇图腾",
+    "maple's faded mobs": "枫叶褪色生物",
     "pride pearls: gay (left, inverted)": "骄傲珍珠：同性恋（左，颠倒）",
     "réttósmp": "雷特托极限生存",
     "panorama-harshitx": "全景 - 哈希特X",
@@ -1238156,6 +1239349,7 @@
     "fresh animations patch - ecos dire wolf": "新鲜动画补丁 - Ecos狂暴狼",
     "clientsync": "客户端同步",
     "🐶 dog did dog": "🐶 DOG DID DOG",
+    "have a smoke": "抽根烟",
     "holograpic displays reimagined": "全息显示屏重塑",
     "pride pearls: 6 color rainbow (right, dark)": "彩虹珍珠：6色彩虹（右，暗）",
     "amethyst tools pack": "紫水晶工具包",
@@ -1238405,6 +1239599,7 @@
     "tideeconomy": "潮汐经济",
     "pvp effects": "PvP 效果",
     "explodable straw bed": "可爆炸稻草床",
+    "bc optimization": "BC优化",
     "luboss texture pack": "鲁博斯纹理包",
     "cr-puffins": "CR-海鹦",
     "murdermystery": "谋杀之谜",
@@ -1238444,6 +1239639,7 @@
     "generationless shrines": "无世代神殿",
     "better something": "更好的某物",
     "pride pearls: 6 color rainbow (up, inverted)": "彩虹珍珠：6色彩虹（上，反转）",
+    "frosted christmas": "霜冻圣诞节",
     "tcsserverlinks": "Tcs服务器链接",
     "beyond the canvas:overworld": "超越画布：主世界",
     "shulker to crate": "潜影盒转木箱",
@@ -1238897,6 +1240093,7 @@
     "leviretextures": "Levire 纹理包",
     "minecraft revmaped next updates": "Minecraft重制版下一个更新",
     "strongeranvils": "更强铁砧",
+    "emc's ragdolls: lasso": "EMC的拉索玩偶",
     "food give effect": "食物效果",
     "reloadable_totem[rp]": "可重装图腾",
     "nightcode - spawn": "夜码 - 出生点",
@@ -1239155,6 +1240352,7 @@
     "pulseteams": "脉冲队伍",
     "looeedee's more realistic explosions hyper realistic+classic mix": "LooeeDee更逼真的爆炸超真实+经典混合",
     "mini vault": "迷你保险库",
+    "create: cheaper recipes": "Create：更便宜的食谱",
     "velocity-wol": "速度-WoL",
     "playerless phantom membrane": "无玩家幻翼膜",
     "lime flavoured 3d ores": "青柠味 3D 矿石",
@@ -1239463,6 +1240661,7 @@
     "oritech wide mining": "Oritech宽范围挖掘",
     "flakezy's rooster audio": "Flakezy的公鸡音频",
     "solo's gilded netherite": "索洛的镀金下界合金",
+    "maple's foxes | seasonal variants": "枫叶狐狸 | 季节变体",
     "funny spawn eggs": "有趣的刷怪蛋",
     "creatif - create: ingredientfilter": "CreatIF - Create:成分过滤器",
     "pvp minca pack": "PVP Minca包",
@@ -1239487,6 +1240686,7 @@
     "e's diffuculty changer": "E的难度更改器",
     "rust is stone edition": "锈石版",
     "ghost trace": "幽灵痕迹",
+    "胧影剑录 · oborokage": "胧影剑录 · Oborokage",
     "tipstuff": "尖刺石块",
     "archiveguard": "存档守护者",
     "reversed endermen": "反转末影人",
@@ -1239786,6 +1240986,7 @@
     "siberia simulator helper datapack": "西伯利亚模拟器助手数据包",
     "balanced random mob drops": "平衡随机怪物掉落",
     "scotty": "斯科蒂",
+    "mace essentials": "战锤必备",
     "makita - texture": "牧田 - 文理",
     "ore fossilmon addon complete collection": "矿石化石怪扩展完整收藏",
     "meow: create": "喵：机械动力",
@@ -1240102,6 +1241303,7 @@
     "the law": "法律",
     "thermite-reignited": "热熔剂-重燃",
     "handbeam: realistic flashlight": "手电筒：逼真手电筒",
+    "create: trackwright": "Create：轨道工",
     "barkuracy": "树皮精确化",
     "coinshop": "币店",
     "bhupaw's simple hearts": "Bhupaw的简约生命值",
@@ -1240127,6 +1241329,7 @@
     "astral strike 16x": "星陨冲击16倍",
     "remove mutual exclusivity and too expensive": "移除互斥性和过于昂贵",
     "invisible item frame with potion": "隐形物品栏（含药水）",
+    "white spearmace pack": "白色长矛包",
     "jodellekeepinventorytweaks": "Jodelle保持库存调整",
     "better mineral display": "更好的矿物显示",
     "simplistic pvp": "简约PVP",
@@ -1240226,6 +1241429,7 @@
     "lincoln's enchantment overhaul": "林肯的附魔重铸",
     "pokerface king pack": "扑克脸国王包",
     "uniquekeyall": "唯一键全部",
+    "create: lightnautics": "机械动力：光子学",
     "hashybrown": "薯饼",
     "opensignals fading-lights": "开放信号-渐隐灯光",
     "grindstone pulley": "磨石滑轮",
@@ -1240278,6 +1241482,7 @@
     "overseer: the mind in the machine": "监督者：机器中的心智",
     "flyingmode": "飞行模式",
     "laughing cat totem": "笑猫图腾",
+    "improved advancements screen": "改进的成就屏幕",
     "hmm's armory": "HMM 的军械库",
     "gloreapi": "GloreAPI",
     "heretic's pack": "异端者包",
@@ -1240296,7 +1241501,9 @@
     "smp fundamentals": "SMP 基础",
     "apexs pink pvp pack": "Apexs粉色PvP包",
     "naruto windcharge rasengan": "漩涡风车球",
+    "titan's gauntlet and armor": "泰坦的拳套和盔甲",
     "warden: village protector": "守卫：村庄守护者",
+    "story mode – witch's hut": "故事模式 – 女巫小屋",
     "better magenta glazed terracota": "更好的洋红色釉面陶土",
     "ultimate item management": "终极物品管理",
     "skyryn for hypixel skyblock": "SkyRyn for Hypixel 天空之岛",
@@ -1240327,6 +1241534,7 @@
     "reignmc": "ReignMC",
     "deadlock rp": "死锁RP",
     "doodle title": "涂鸦标题",
+    "bloom & doom [plants & zombies]": "盛开与末日 [植物大战僵尸]",
     "create: vibrant vaults ru pack": "Create：鲜艳的宝库Ru包",
     "orer's overlay": "Orer的叠加层",
     "flakeantileak": "碎片防泄露",
@@ -1240343,6 +1241551,7 @@
     "mike and zephyr the snake ores": "迈克和泽菲尔蛇矿石",
     "jaku jjk pack": "Jaku JJK 包",
     "fast brewing": "快速酿造",
+    "cobblemon: tcg": "圆石兽：TCG",
     "[st] mute mobs": "[ST] 静音怪物",
     "rycraft": "RyCraft",
     "worldedit palette generator": "世界编辑调色板生成器",
@@ -1240357,6 +1241566,7 @@
     "roman's durability+ overlay": "罗马的耐久度+覆盖",
     "shockwave's tools": "冲击波的工具",
     "hyperbench": "超级基准",
+    "easier netherite upgrades": "简化下界合金升级",
     "invvessentials": "Invv基本要素",
     "unknowncommandhandler": "未知命令处理器",
     "hoe evoker fangs enchantment": "镐召唤师之牙附魔",
@@ -1240364,11 +1241574,13 @@
     "color gun datapack  russian version": "彩色枪数据包俄语版",
     "spearnottired": "矛不疲倦",
     "recraftable enchanted golden apples": "可重新制作的附魔金苹果",
+    "exclusive fullscreen mouse window unlock": "独家全屏鼠标窗口解锁",
     "cbc military supplement - easy survival recipes": "CBC 军事补充 - 简易生存食谱",
     "meme nova paintings": "梗图新绘画",
     "glass material pack for basic weapons": "基础武器玻璃材质包",
     "random block place": "随机方块放置器",
     "clear cpvp by gatti357": "Gatti357清除CPVP",
+    "mcmmo gui": "mcMMO界面",
     "squid's staff bundle": "乌贼法杖包",
     "backported languages": "向后移植的语言",
     "simple coords copy": "简单坐标复制",
@@ -1240480,6 +1241692,7 @@
     "adminwarps": "管理员传送",
     "uneffected": "未受影响",
     "all leaves drop apples": "所有树叶掉苹果",
+    "potential mod": "潜力模组",
     "crossregionbridge": "跨区域桥梁",
     "razemki": "拉泽姆基",
     "[hmi] item sounds": "[HMI] 项目声音",
@@ -1240495,6 +1241708,7 @@
     "drownedequipmentdrop": "溺死者装备掉落",
     "simple hexagon 128x labpbr": "简单六边形128x LabPBR",
     "autotune core": "自动调音核心",
+    "christmas hearthlight": "圣诞壁炉灯",
     "outbound": "输出",
     "wind jack hammer": "风镐锤",
     "create: dye duplication": "创造：染料复制",
@@ -1240506,6 +1241720,7 @@
     "green hud and hearts": "绿色HUD和心",
     "the galery of lily": "莉莉画廊",
     "minegenics - wolves to cats": "Minegenics - 狼变猫",
+    "anvilcraft: nekoplus!": "铁砧工艺：猫娘PLUS！",
     "clumsy hands": "笨拙之手",
     "ghost-blocks": "幽灵方块",
     "manhunt in an eg": "在鸡蛋中狩猎",
@@ -1240543,6 +1241758,7 @@
     "sulfur tags": "硫磺标签",
     "xontp+": "XonTP+",
     "twelve hours": "十二小时",
+    "animalx: christmas hats": "AnimalX：圣诞帽",
     "oasis smp pack": "绿洲SMP包",
     "animationz": "动画Z",
     "create: amethyst to lapis": "机械动力：紫水晶到青金石",
@@ -1240592,6 +1241808,7 @@
     "green aliens": "绿色外星人",
     "slimesmp": "粘液SMP",
     "meganetwork": "巨型网络",
+    "polypluspatcher": "PolyPlusPatcher",
     "nostars": "无星",
     "armortrade": "护甲交易",
     "diamondtrade": "钻石交易",
@@ -1240611,6 +1241828,7 @@
     "bamboocharcoal": "竹炭",
     "dumb estonia cat totem": "笨蛋爱沙尼亚猫图腾",
     "lavender's typecast leftovers": "薰衣草的排字剩余物",
+    "rroots' better pvp modpack": "rroots'更好的PVP模组包",
     "box cat totem": "箱猫图腾",
     "pyrehaven": "火堆避风港",
     "return to story mode": "回归故事模式",
@@ -1240618,6 +1241836,7 @@
     "3d gloom arcane tools": "3D 暗影魔导工具",
     "santa hats for mobs": "怪物圣诞帽",
     "mcscreenshare (mcss)": "MCScreenShare",
+    "crown steal": "王冠偷窃",
     "japanese_hd_resourcepack": "日本高清资源包",
     "hubpilot hub": "中心导航器",
     "cool and fancy": "酷炫",
@@ -1240629,6 +1241848,7 @@
     "graygripes - creaky n' freaky": "灰色抓痕 - 嘶嘶声 & 疯狂",
     "sword in stone": "石中之剑",
     "hubpilot core": "枢纽核心",
+    "pvpack-by-timelord23": "timelord23的pvpack",
     "axolotl fish breeding": "蝾螈鱼繁殖",
     "sssn superdatapack": "SSSN超级数据包",
     "adi's cobblemon server": "Adi的方块龙服务器",
@@ -1240651,8 +1241871,10 @@
     "twisted shovel (twisted spoon)": "扭曲镐（扭曲勺）",
     "creeper swords": "爬行者剑",
     "symbiosis1": "共生1",
+    "eternal mc lite": "永恒MC轻量版",
     "empyrium mc": "艾普里乌姆MC",
     "nit's spears": "Nit 的矛",
+    "车万女仆：掌上女仆[touhou little maid: pocket maid]": "车万女仆：掌上女仆",
     "monulite datapack": "Monulite数据包",
     "кто пчёлок уважает": "谁尊重蜜蜂",
     "[survival]staxhes(xinghe)": "生存服Staxhes(星河)",
@@ -1240670,10 +1241892,12 @@
     "creeperelectrico-xasun": "爬行者电-Xasun",
     "specular!": "镜面！",
     "pengu16 bridge overlay": "企鹅16桥梁叠加",
+    "small pvp pack i think": "小型PvP包",
     "big eyes mobs": "大眼睛怪物",
     "petablocks: create 2": "PETABLOCKS: 创建2",
     "modern vanilla transit project": "现代原版交通项目",
     "old c418 music for minecraft": "Minecraft旧C418音乐",
+    "voxel tools": "体素工具",
     "summitrealms": "高峰领域",
     "wolf anatomy": "狼解剖学",
     "alyatotemsmug": "Alya图腾自满",
@@ -1240700,14 +1241924,17 @@
     "natural alternative dyes": "自然替代染料",
     "netherite amethyst": "下界合金紫水晶",
     "no-fly firefly bushes": "禁止飞行的萤火虫灌木丛",
+    "optimal waypoints": "最佳航点",
     "breeze revamped x fresh animations": "微风翻新 x 新动画",
     "noinflation": "无膨胀",
     "leading smp classic": "领先生存模式",
     "rpmfood": "RPM食物",
     "mortar | 随机地牢": "迫击炮 | 随机地牢",
+    "onechance — один шанс": "OneChance — Один шанс",
     "scp: site-86 [alpha]": "SCP：86号站点",
     "xiang'anmod": "香安模组",
     "plugdeck": "插件平台",
+    "shazu winter": "沙祖之冬",
     "vulcanpinata": "火神彩蛋",
     "good pack": "优质包",
     "vultrixx cpvp": "Vultrixx CPvP",
@@ -1240716,10 +1241943,12 @@
     "cobblemon ascent": "石兽上升",
     "head mess": "头部混乱",
     "bookshelf to books": "书架转书籍",
+    "glump infection": "Glump感染",
     "enchantment effect particle": "附魔效果粒子",
     "medieval type shield": "中世纪类型盾牌",
     "better custom leaves": "更好自定义树叶",
     "permafrost; frozen caves": "永久霜冻；冰冻洞穴",
+    "iron core utilities": "铁核工具",
     "restored old tall grass textures": "恢复旧高草纹理",
     "sifters": "筛选器",
     "samurai hat": "武士帽",
@@ -1240737,9 +1241966,11 @@
     "santa hats for mobs (fa)": "怪物圣诞帽（FA）",
     "vaayne fullbright": "Vaayne全亮",
     "identity alias": "身份别名",
+    "fakesneaking": "假潜行",
     "water drop hud": "水滴 HUD",
     "burmalmusic": "缅甸音乐",
     "potisarn totem": "Potisarn图腾",
+    "project: mando'a: language pack": "曼多亚语言包",
     "diamond colored smithing templates": "钻石色锻造模板",
     "nospace's verity faces toast5": "NoSpace的真实面孔吐司5",
     "no pebbles": "无砾石",
@@ -1240763,6 +1241994,7 @@
     "readable signs": "可读标志",
     "tech server": "科技服务器",
     "bod particle remakes": "BoD粒子重制",
+    "hide ground items": "隐藏地面物品",
     "rounder trees": "圆润的树",
     "ch network": "CH 网络",
     "skypvp": "天空PvP",
@@ -1240774,6 +1242006,7 @@
     "utility craft": "实用工艺",
     "cobblemoon": "圆石月",
     "rotating turquiose crosshair": "旋转绿松石准星",
+    "mintyradar": "薄荷雷达",
     "saturation tweaks": "饱和度调整",
     "xps nations": "XPS 国家",
     "bibi bank": "Bibi银行",
@@ -1240793,6 +1242026,7 @@
     "xbuild": "xBuild",
     "big con gaming lab panorama": "大型游戏实验室全景",
     "cobblehub": "圆石中心",
+    "mine fm": "矿FM",
     "colorblind-friendly ores (addon for alexa's classiccraft)": "色盲友好矿石（Alexa's ClassicCraft插件）",
     "wilson": "威尔逊",
     "shadedmisakigothic2ndfont": "阴影美作哥特体第二版字体",
@@ -1240807,6 +1242041,7 @@
     "clean chaos cube": "清洁混沌方块",
     "валюта оон": "联合国货币",
     "geomc": "地缘MC",
+    "bonker's snowball fight": "疯狂雪球战",
     "inventoryexchange32x": "库存交换 32x",
     "korean snapshot": "韩国快照",
     "mace of cherpack": "彻帕克战锤",
@@ -1240817,12 +1242052,14 @@
     "levelplugin": "等级插件",
     "nice crosshair": "好的十字准",
     "nexnpc": "NexNPC",
+    "ceilingwalk (reversed gravity)": "反向重力天花板行走",
     "mlpcraft (my little pony)": "MLPCraft（我的小马）",
     "no more alex": "不再有亚历克斯",
     "tps viewer datapack": "TPS查看器数据包",
     "techno": "科技",
     "vanilla backport and farmer's delight compat": "原版回调和农场之乐兼容",
     "realmiplus": "RealmiPlus",
+    "overlooked optimizations": "被忽视的优化",
     "dragsim-mining": "dragsim-mining",
     "sheepified": "羊化",
     "blue axiom icons": "蓝色公理图标",
@@ -1240838,6 +1242075,7 @@
     "santa hats for mobs - fresh animations extensions patch": "怪物圣诞帽 - 新动画扩展补丁",
     "survival adventure prk": "生存冒险PRK",
     "no foraging pop sound": "无采集弹出音效",
+    "koisafish's underworld": "koisafish的地下世界",
     "stylized pbr": "风格化 PBR",
     "autumn mob resource pack": "秋季怪物资源包",
     "create: dragons plus ru patch": "Create：龙+俄语补丁",
@@ -1240853,8 +1242091,10 @@
     "unpacked hay block": "未打包干草方块",
     "loading screen": "加载屏幕",
     "modernmc": "现代MC",
+    "leah's rail pack": "莉亚的铁路包",
     "vantas-overlay": "Vantas-覆盖层",
     "camoguns!": "迷彩枪械",
+    "java unbound": "Java无界",
     "thyrsian pack": "狄俄倪索斯包",
     "omnibow": "全能弓",
     "pixel posteffect": "像素后处理效果",
@@ -1240862,12 +1242102,18 @@
     "cmh - minimap icons": "CMH - 小地图图标",
     "cobblemon prismarine": "圆石兽棱珊瑚",
     "aero-together-smp": "航空协作生存服",
+    "lonely grave": "孤独的坟墓",
+    "maccraft+": "MacCraft+",
     "dontsleep": "禁止睡觉",
+    "kitsune for you": "狐狸为你",
+    "christmas cpvp sound pack": "圣诞节CPVP音效包",
     "musa's ultimate server!": "MUSA终极服务器",
     "stone to diamond ore recipe": "石头到钻石矿石配方",
     "precreate": "预创建",
     "fmeventaplus": "FmEventAPlus",
+    "frostfall": "霜降",
     "[creative]staxhes (xinghe)": "创造服Staxhes(星河)",
+    "be a snowman": "变成雪人",
     "ce's mc warfare/赛扬的冬季战场": "CE的MC战争/赛扬的冬季战场",
     "gunpvp": "枪战PVP",
     "chunky redpaper": "粗粒红纸",
@@ -1240882,12 +1242128,16 @@
     "mossfall": "苔藓坠落",
     "biome isles": "生物群系岛屿",
     "civ alliance": "文明联盟",
+    "leo's apocalyptic buildings": "leo的末日建筑",
     "unlit candles visibility": "未点蜡烛可见性",
+    "christmas mod": "圣诞模组",
     "milk everything": "一切挤奶",
     "wandercraft server modpack": "流浪工艺服模组包",
     "cobblemonconquest": "方块兽征服",
+    "tom's candy cane handles!": "汤姆的糖果拐杖手柄！",
     "zack_bounty": "zack赏金",
     "aimbotauth": "自动瞄准认证",
+    "kr studio (resourcepacks)": "KR工作室（资源包）",
     "deerfoxes": "鹿狐狸",
     "troll ores": "巨魔矿石",
     "shadowstaff": "阴影法杖",
@@ -1240897,19 +1242147,30 @@
     "群峦传说与附属简体中文资源包": "群峦传说与附属简体中文资源包",
     "unicode shaded font": "Unicode阴影字体",
     "s'mores smp": "更多 SMP",
+    "nora lib": "Nora库",
     "the crew – funny skeletons": "队伍 – 搞笑骷髅",
     "animal hearts": "动物生命值",
     "low on molten fire": "熔岩火不足",
     "bnw pilots remodeled": "BnW 飞行员重制",
+    "icy foes": "冰冷的敌人",
+    "dyeable torches": "可染火炬",
     "phantom familiars": "幻影伙伴",
+    "slavic food": "斯拉夫食物",
     "revamped illusioner": "重制幻术师",
+    "armor progression controller": "护甲进阶控制器",
+    "quick belt": "快速腰带",
     "cave update": "洞穴更新",
     "new_year_adventures_pack [ru]": "新年冒险包[俄]",
+    "vinacraft": "Vinacraft",
     "playermodelmobs": "玩家模型怪物",
     "kreward": "k奖励",
+    "ashen realm rpg": "灰烬领域RPG",
     "tyrant dragon queen": "暴君龙后",
+    "cozy winter foods": "舒适的冬季食物",
     "fairmon": "Fairmon",
+    "enderrang": "末影射程",
     "lunaris cobblemon": "月之圆石兽",
+    "hide name client": "隐藏名称客户端",
     "flat packed": "扁平包装",
     "toxinsmp server": "毒素生存服务器",
     "pingme": "PingMe",
@@ -1240917,11 +1242178,18 @@
     "globia": "Globia",
     "golden heads & player head drops": "金色头颅与玩家头颅掉落",
     "bobmcbob's kingdom": "Bobmcbob王国",
+    "re zero structures": "零之轨迹结构",
+    "eternal orbit": "永恒轨道",
     "murch smp": "Murch生存模式",
     "merfolk forms": "海民形态",
+    "meadows to plains playlist": "草地到平原播放列表",
     "royxzea mc": "RoyxZea MC",
     "more heartfall themed things!": "更多心落主题事物！",
+    "cpvpmagmakit": "PvP岩浆套装",
     "goety end overhaul": "哥提末地重制",
+    "playersimulator": "玩家模拟器",
+    "snowball": "雪球",
+    "tea's colorful gui": "茶的色彩GUI",
     "smelt raw blocks! (srb)": "熔炼原始方块！ (SRB)",
     "just crawl!": "仅爬行！",
     "cursedfate awakened": "诅咒命运觉醒",
@@ -1240929,10 +1242197,13 @@
     "kyan's pvp pack": "Kyan的PVP包",
     "juhaowan create server|据好玩机械动力服务器": "据好玩机械动力服务器",
     "zack x tpagui": "Zack与TPA界面",
+    "enderadmin": "末影管理员",
+    "ageped": "AgePED",
     "war contry": "战争国家",
     "rarer obsidian": "更稀有的黑曜石",
     "pack & white: faithful": "包与白：忠实",
     "dexleaderboard": "Dex排行榜",
+    "tinsel & pine": "金箔与松树",
     "rubikraft": "鲁比克力场",
     "cogweels+": "齿轮之翼+",
     "deathful eye": "死亡之眼",
@@ -1240943,10 +1242214,14 @@
     "pinkiebattleroyale": "粉色大逃杀",
     "deathcooldowntimer": "死亡冷却计时器",
     "tin material pack for basic weapons": "锡材质包（基础武器）",
+    "einspack": "Eins包",
     "kinetic horizon": "动能地平线",
     "anti-pumpkin": "反南瓜",
     "kirby pinky pack": "Kirby粉红包",
     "need more recipes!!!": "需要更多配方！！！",
+    "fox mask": "狐狸面具",
+    "reyn's christmas mod": "Reyn的圣诞模组",
+    "kv^2 falloff": "kv^2衰减",
     "reworked biomes": "重做的生物群系",
     "item catcher (hightly configurable)": "物品捕捉器（高度可配置）",
     "enchantment tossing": "附魔投掷",
@@ -1240954,27 +1242229,48 @@
     "joey's cobblemon league": "乔伊的方块龙联盟",
     "mobsmp": "怪物生存模式",
     "sinto": "神道",
+    "wither storm christmas tree": "凋零风暴圣诞树",
     "extralifemmt_quickaddon": "额外生命MMT快速插件",
+    "nye 2027 fireworks": "2027年新年烟花",
     "tiny swords!": "迷你剑！",
     "cobblemon kanto": "方块龙 关东",
     "extralifemmt_pauseaddon": "额外生命MMT暂停插件",
     "craftable cursed cleaver": "可制作诅咒巨斧",
+    "dhurbinxheadsteal": "DhurbinX头部偷窃",
     "cobblesky": "圆石天空",
+    "winter workers": "冬季工人",
+    "we have the meats": "我们有肉",
     "cobblemon mystery dungeon music pack": "圆石兽神秘地牢音乐包",
+    "koisafish's altar smp": "koisafish的祭坛SMP",
     "icy's better horses ukrainian localization": "冰之良驹乌克兰本地化",
+    "tfmg oil replacement structure": "tfmg油替代结构",
+    "leo's apocalyptic ambience": "leo的末日氛围",
     "no flint drop": "无燧石掉落",
     "infinitrix evolution": "无限进化",
+    "ravengard enhanced (for hypixel)": "Ravengard增强（适用于Hypixel）",
+    "new year hats": "新年帽",
+    "the familiar,but updated": "熟悉的但更新了",
+    "more goat horns": "更多山羊角",
     "imperium smp": "帝国 SMP",
     "mortium zombie apocalypse": "莫提乌姆僵尸末日",
+    "snowbeat jukebox": "雪音点唱机",
+    "hollow winter": "空洞之冬",
+    "понасенков": "Понасенков",
+    "animations & immersion": "动画与沉浸",
     "player attacks always deal damage": "玩家攻击总是造成伤害",
     "birb smp": "鸟SMP",
+    "white and clean enchantment glint": "白色清洁附魔闪光",
     "christmas lights totem": "圣诞灯饰图腾",
     "spatial manipulation": "空间操控",
+    "wintervibes": "冬日氛围",
     "class 345 realistic legacy sounds": "345型真实旧版音效",
+    "crouchquake": "蹲跳",
     "shardlight - purple flame": "碎片之光-紫色火焰",
     "peschanic 10": "佩沙尼奇10",
     "cobblechaos_smp": "方块混乱SMP",
+    "easier armor trims": "简化护甲裁剪",
     "bridgeapi core": "BridgeAPI 核心",
+    "leo's medieval structures": "利奥的中世纪建筑",
     "ultimate chat": "终极聊天",
     "backported nametag crafting": "向后移植命名标签合成",
     "feywild higher spawn rates": "费野更高出生率",
@@ -1240983,53 +1242279,104 @@
     "advanced rocketry - continuation": "高级火箭术 - 续集",
     "shardlight - soul fire": "碎片之光-灵魂之火",
     "life spirits": "生命灵气",
+    "dyedbackpacks": "染色背包",
     "keep on death": "死亡继续",
     "just enough enoughs": "足够足够",
+    "christmashats": "圣诞帽",
+    "leo's abandoned cars": "利奥的废弃汽车",
     "fix block interaction desync": "修复方块交互不同步",
+    "leo's abandoned skyscrapers": "利奥的废弃摩天大楼",
     "better music disks": "更好的音乐唱片",
     "viabackwards visuals - resource pack": "ViaBackwards 视觉-资源包",
+    "wemmaced": "Wemmaced",
+    "fnaf management wanted animatronic reskins": "FnaF管理寻求动画重涂",
     "mcground hitech #1": "McGround 高科技 #1",
     "stonedsmp": "石质生存",
+    "festive skies": "节日天空",
     "explosive-bow": "爆炸弓",
+    "more chest variants - nature's spirit": "更多箱子变体 - 自然之灵",
     "diplocraft": "双生Craft",
+    "simplistic origin": "简约起源",
+    "leo's safezones": "利奥的安全区",
     "7daysserwer": "7天服务器",
     "mending stronghold only": "仅要塞修复",
     "colourful fog": "彩色雾",
     "avatar: the last buildbenders": "最后的建造者",
+    "hamburger and fries": "汉堡和薯条",
+    "wildcontracts": "野生合同",
+    "christmas paintings": "圣诞画作",
     "nether update": "下界更新",
+    "koisafish's the zone": "koi的领域",
+    "npcdj": "NPCDJ",
+    "darknightlycore": "暗夜核心",
     "la patate joueuse": "玩家土豆",
+    "p 3": "P 3",
     "wolfrespublic create": "狼人共和国机械动力",
     "blackspace fantasy": "黑空幻想",
     "sun & sand": "阳光与沙子",
     "jarp": "JARP",
+    "sisechkitut": "sisechkitut",
+    "create galosphere fix": "Create球体修复",
+    "randomizer ultimate": "随机化终极版",
     "筑梦之旅": "筑梦之旅",
+    "neonether": "新下界",
+    "xmas decor": "圣诞装饰",
+    "vuzj's christmas hotbar": "Vuzj的圣诞热键栏",
     "mob crafting": "怪物合成",
+    "vanilla reborn": "原版重生",
     "cobble isles": "圆石群岛",
+    "create aviate survival crafts": "Create飞行生存工具",
     "firesmp": "火焰生存模式",
     "cobblemon eternals": "圆石兽永恒",
     "creating": "创造中",
+    "fresh focus-清新原版": "清新焦点-原版",
+    "water floods": "水灾",
     "better diminishing tool": "更好的递减工具",
+    "snowy sweets": "雪甜",
     "foxmc": "狐狸MC",
     "tfth forsaken": "TFTH 遗弃之地",
+    "retro-hd-lite": "复古高清轻量版",
     "gatestation": "测试站",
     "automate create": "自动化机械动力",
     "sea level world generation": "海平面世界生成",
+    "hakks decor: christmas": "Hakks装饰：圣诞",
+    "throwing disc not official": "投掷盘非官方",
     "warcats": "战争猫猫",
+    "orm's friendly fracas": "Orm的友好混战",
     "cobblemon2026.": "圆石龙2026.",
+    "one durability": "单耐久度",
     "untlited punchy: reimagined": "重制版无题打击感",
     "wglocale": "WG 区域",
+    "ambergris": "琥珀",
     "iron to empire": "铁到帝国",
+    "mir": "mir",
+    "player christmas hat": "玩家圣诞帽",
+    "stardust dragon [cobblemon]": "星尘龙[cobblemon]",
+    "phasebuild": "阶段建造",
+    "wynnreskinned - snowman gather totem": "Wynn重涂 - 雪人收集图腾",
     "quality of life enchants": "生活便利附魔",
     "create: your dreams.": "创造你的梦想",
+    "qahotbarbuttons": "QA热键栏按钮",
     "royaume empire": "罗亚尔帝国",
+    "ukon's horse improvements": "ukon的马改进",
     "sensible shears dp": "明智的剪刀 DP",
+    "makstien modpack": "Makstien模组包",
+    "momo's top 100": "momo的Top 100",
     "shinobi realms reborn": "忍界重生",
     "cobble hydra": "圆石海德拉",
     "muddable grass": "可泥泞草",
     "mvdp": "MVDP",
+    "cheap netherite ingot": "便宜的下界合金锭",
     "underwater breathing skill": "水下呼吸技能",
     "inxects create": "感染创造模式",
+    "boat's emissive christmas leaves - red and green": "船的发光圣诞树叶 - 红色和绿色",
+    "the facility - hardcore escape room": "设施 - 极限逃脱室",
+    "candy spear": "糖果矛",
     "mcground technomagicrpg #1": "麦格罗恩科技魔法RPG #1",
+    "yadi's official hypixel skyblock": "Yadi官方Hypixel天空岛",
+    "deck the fir": "装饰松树",
+    "endblock": "末地方块",
+    "let’s go make a snow angel!": "让我们去堆雪人！",
     "jhhe": "JHHE",
     "hexhub.net": "HeXHub.net",
     "the vital trade": "关键贸易",
@@ -1241240,6 +1242587,7 @@
     "nolvacraft": "诺瓦克瑞夫特",
     "lastlife": "最后生命",
     "coding-area": "编程区域",
+    "better tornadoes": "更好的龙卷风",
     "ascendsmps1": "登峰生存S1",
     "alttari": "阿尔塔里",
     "riftoria": "裂谷利亚",
@@ -1241298,6 +1242646,7 @@
     "notmc network": "NotMC 网络",
     "fluffitex smp": "fluffitex生存模式",
     "kaizen network (minecraft server indonesia)": "Kaizen网络（印度尼西亚Minecraft服务器）",
+    "chrismascraftia": "圣诞Craftia",
     "minemist": "Minemist",
     "freshsmp": "新鲜 SMP",
     "cozy-craft smp": "舒适工艺 SMP",
@@ -1241385,6 +1242734,7 @@
     "vanoria": "瓦诺里亚",
     "herb crew network": "草药小队网络",
     "nova dimensions smp": "新星维度生存模式",
+    "leonardo´s christmas": "莱昂纳多的圣诞",
     "averion": "Averion",
     "hazesmp.net": "薄雾SMP",
     "majnin slovakia": "Majnin 斯洛伐克",
@@ -1241468,6 +1242818,7 @@
     "mastacbreeze": "MastacBreeze",
     "elementalmc": "元素MC",
     "minestria.com": "Minestria.com",
+    "snow golem cape elytra item": "雪傀儡斗篷翼物品",
     "frogpvp": "青蛙PVP",
     "danirev smp": "DaniRev SMP",
     "the trading post": "贸易站",
@@ -1241520,6 +1242871,7 @@
     "the wardek smp": "Wardek SMP",
     "nihilium": "Nihilium",
     "red sadness survival": "红色悲伤生存",
+    "create: mischief": "机械动力：恶作剧",
     "rickos smp": "Rickos SMP",
     "rc gamers": "RC玩家",
     "resonate smp": "共鸣SMP",
@@ -1241731,6 +1243083,7 @@
     "crazycreative": "疯狂创造",
     "屯人服re": "屯人服RE",
     "the boardwalk": "木板道",
+    "dris_mods": "Dris_mods",
     "the creative group": "创造组",
     "patrickstarsmp": "派大星生存",
     "unrealsmp": "虚幻生存模式",
@@ -1241879,6 +1243232,7 @@
     "mainstay smp": "支柱生存服",
     "plunzi network": "Plunzi网络",
     "slime throne tensura server": "粘液王座服务器",
+    "its like its c:u": "就像它的C:U",
     "chamosmp": "Chamo生存服",
     "evolis smp": "Evolis生存服",
     "vnland": "维恩兰",
@@ -1241961,6 +1243315,7 @@
     "\"hope kingdom rpg survival server\"": "希望王国RPG生存",
     "jpxsmp": "Jpx生存模式",
     "valkyren network": "瓦尔基里网络",
+    "rumpelstiltskin‘s gold loom": "罗密欧的黄金织机",
     "elyndor openlore smp": "艾琳多开放传说",
     "javasmp": "Java生存",
     "infinity craft": "无限工艺",
@@ -1241979,6 +1243334,7 @@
     "neko kingdom smp": "猫咪王国生存",
     "dominus smp": "主宰生存",
     "tofemc": "TofeMC",
+    "iwantmysnow!": "我想要我的雪！",
     "glowsmp": "发光生存",
     "tofusmp": "豆腐生存",
     "aetheria cobblemon": "Aetheria 宝可梦",
@@ -1242180,6 +1243536,7 @@
     "苦力怕服务器(creeper server)": "苦力怕服务器",
     "honey smp": "蜂蜜生存服",
     "seed mc": "种子MC",
+    "festivecontrol": "节日控制",
     "lurialcraft": "卢里亚工艺",
     "gradualmc": "渐进MC",
     "ownverse smp": "我的宇宙生存服",
@@ -1242204,6 +1243561,7 @@
     "poisonmc": "毒MC",
     "venture smp": "冒险生存服",
     "beesmp": "蜜蜂生存服",
+    "reversed dimensions": "反转维度",
     "arda anarchy": "阿尔达无政府",
     "mayak": "马亚克",
     "chegg mc": "Chegg MC",
@@ -1242555,6 +1243913,7 @@
     "worst server ever": "史上最差服务器",
     "usva": "Usva",
     "midnight network": "午夜网络",
+    "stonechests": "石制箱子",
     "fabicraft": "法比工艺",
     "xraymc": "X射线MC",
     "mineshovel": "矿铲",
@@ -1242647,6 +1244006,7 @@
     "blanktopia": "空白托皮亚",
     "redishsmp": "红石极限生存",
     "vortexsmp": "漩涡生存模式",
+    "amorfati mc": "Amorfati MC",
     "vanilla realms": "香草领域",
     "草原探险服-小筑憩": "草原探险服-小筑憩",
     "whycraft": "Whycraft",
@@ -1242807,6 +1244167,7 @@
     "napvp": "NaPVP",
     "pedrosmp": "佩德罗生存模式",
     "unstablehq": "不稳定总部",
+    "christmas jolly 2026": "2026圣诞快乐",
     "the empire": "帝国",
     "vallorhold": "Vallorhold",
     "abyxcraft.net": "abyxcraft.net",
@@ -1242963,9 +1244324,11 @@
     "underworld": "地下世界",
     "tokensmp": "代币 SMP",
     "duckysmpjava": "Ducky SMP Java",
+    "elementum: freezery": "元素：冷冻室",
     "pickscraft network": "拾取工艺网络",
     "geekmon server": "GeekMon 服务器",
     "mca smp": "MCA生存模式",
+    "endpak": "末地包",
     "4i esports": "4i 电子竞技",
     "wuai play": "Wuai Play",
     "paradoxmc": "Paradoxmc",
@@ -1242998,9 +1244361,11 @@
     "odyssey freedom": "奥德赛自由",
     "foxcraft": "狐狸工艺",
     "corecraft.cc": "CoreCraft.cc",
+    "boat's christmas foliage": "船的圣诞树叶",
     "civmc": "CivMC",
     "bulbacraft official cobblemon": "Bulbacraft 官方方块龙",
     "ezworld": "EzWorld",
+    "color vanish": "彩绘消失",
     "nyxmc": "NyxMc",
     "zapmc network": "ZapMC 网络",
     "hamstersmp-eu": "HamsterSMP-EU",
@@ -1243019,6 +1244384,7 @@
     "mgu (minecraft gamer unite)": "MGU (Minecraft 游戏者联合)",
     "pokecade": "Pokecade",
     "小游戏服务器": "小游戏服务器",
+    "papistore": "PAPI商店",
     "matrix network": "矩阵网络",
     "zonex-smp": "zOnex-SMP",
     "dogo smp": "dogo SMP",
@@ -1243054,6 +1244420,7 @@
     "the celestial expanse": "天际",
     "concordmc": "ConcordMC",
     "craftpublic": "CraftPublic",
+    "thin ice": "薄冰",
     "sourcesmp": "源生存模式",
     "сч — сервер чичи": "СЧ 服务器",
     "mct skyline": "MCT天际线",
@@ -1243223,6 +1244590,7 @@
     "playhills": "欢乐山丘",
     "quantumsmp": "量子极限生存",
     "輝煌伺服器｜brilliantw.net": "辉煌服务器",
+    "survival smp": "生存模式SMP",
     "mascacraft": "面具工艺",
     "tiger network": "虎网",
     "sunbox": "SUNBOX",
@@ -1243233,6 +1244601,7 @@
     "dominion towny smp": "领主城邦生存",
     "armorstand.net": "盔甲人网站",
     "jupitercraft": "木星工坊",
+    "crystal optimizations": "水晶优化",
     "えすgamesサーバー": "えす游戏服务器",
     "melonya network": "梅洛尼亚网络",
     "hippo-land": "河马之地",
@@ -1243387,6 +1244756,6 @@
     "mastrisa smpr": "Mastrisa 生存模式R",
     "kelcorp's survival anarchy server": "Kelcorp生存无政府服务器"
   },
-  "count": 179267,
-  "en_collisions": 2513
+  "count": 179466,
+  "en_collisions": 2517
 }
