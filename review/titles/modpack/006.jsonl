@@ -2118,42 +2118,42 @@
 {"id":"PAXoSzWi","en":"ZábrKraft: MinePlay Edition","zh_draft":"","zh_ai":"ZábrKraft：MinePlay版","zh_human":"","zh":"ZábrKraft：MinePlay版","status":"ai"}
 {"id":"faYX65Wa","en":"HeyVanilla","zh_draft":"","zh_ai":"嘿香草","zh_human":"","zh":"嘿香草","status":"ai"}
 {"id":"KEn4PLJk","en":"Season Craft 2","zh_draft":"","zh_ai":"季节工艺2","zh_human":"","zh":"季节工艺2","status":"ai"}
-{"id":"K3VNGFUc","en":"BC Optimization","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"sSwIIL6n","en":"Create: Lightnautics","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"u5Fsy89U","en":"rroots' better pvp modpack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Xj9oT5G4","en":"Eternal MC Lite","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ctLfD7b8","en":"FusionCraft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"v5Ti3z0S","en":"MacCraft+","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Z7A47xFB","en":"KR Studio (Resourcepacks)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zY1yelAN","en":"Vinacraft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3fANCCP5","en":"Ashen Realm RPG","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Eo7wk5MA","en":"Eternal Orbit","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"beBgWbqH","en":"AgePED","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"F2ZmOF1K","en":"Ravengard Enhanced (For Hypixel)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"G4Jnqn61","en":"The Familiar,But Updated","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"J2cFaHGL","en":"Hollow Winter","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"MMiDr42P","en":"Animations & Immersion","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4cSmmuGb","en":"P 3","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7E7kZ068","en":"sisechkitut","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8N79jst7","en":"Randomizer Ultimate","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8waq3hpz","en":"Vanilla Plus","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AG8Lznfw","en":"NeoNether","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BJTRR2uG","en":"3D Ultimate","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"G40lsJDD","en":"Vanilla Reborn","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"JwwTwF9Q","en":"Fresh Focus-清新原版","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Qo25P3PU","en":"Trailer Edition","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UHoB9nh7","en":"Orm's Friendly Fracas","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"XzrogsUs","en":"Ambergris","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZNNTtq5i","en":"Beyond Vanilla","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"anJI7bEe","en":"mir","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"e2nVl6Tw","en":"PhaseBuild","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ka2QxmWm","en":"Makstien Modpack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nKCS2Myj","en":"momo's top 100","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"vjcc9vCP","en":"Yadi's Official Hypixel Skyblock","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6atUkI85","en":"Better Tornadoes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"EJS0h1Ql","en":"Create: Mischief","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"JkUAumt0","en":"Dris_mods","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"NA62qs2p","en":"Its Like Its C:U","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qHPOLq2R","en":"Endpak","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"w9UThcHm","en":"Survival SMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wT3wFKE1","en":"Crystal Optimizations","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"K3VNGFUc","en":"BC Optimization","zh_draft":"","zh_ai":"BC优化","zh_human":"","zh":"BC优化","status":"ai"}
+{"id":"sSwIIL6n","en":"Create: Lightnautics","zh_draft":"","zh_ai":"机械动力：光子学","zh_human":"","zh":"机械动力：光子学","status":"ai"}
+{"id":"u5Fsy89U","en":"rroots' better pvp modpack","zh_draft":"","zh_ai":"rroots'更好的PVP模组包","zh_human":"","zh":"rroots'更好的PVP模组包","status":"ai"}
+{"id":"Xj9oT5G4","en":"Eternal MC Lite","zh_draft":"","zh_ai":"永恒MC轻量版","zh_human":"","zh":"永恒MC轻量版","status":"ai"}
+{"id":"ctLfD7b8","en":"FusionCraft","zh_draft":"","zh_ai":"融合工坊","zh_human":"","zh":"融合工坊","status":"ai"}
+{"id":"v5Ti3z0S","en":"MacCraft+","zh_draft":"","zh_ai":"MacCraft+","zh_human":"","zh":"MacCraft+","status":"ai"}
+{"id":"Z7A47xFB","en":"KR Studio (Resourcepacks)","zh_draft":"","zh_ai":"KR工作室（资源包）","zh_human":"","zh":"KR工作室（资源包）","status":"ai"}
+{"id":"zY1yelAN","en":"Vinacraft","zh_draft":"","zh_ai":"Vinacraft","zh_human":"","zh":"Vinacraft","status":"ai"}
+{"id":"3fANCCP5","en":"Ashen Realm RPG","zh_draft":"","zh_ai":"灰烬领域RPG","zh_human":"","zh":"灰烬领域RPG","status":"ai"}
+{"id":"Eo7wk5MA","en":"Eternal Orbit","zh_draft":"","zh_ai":"永恒轨道","zh_human":"","zh":"永恒轨道","status":"ai"}
+{"id":"beBgWbqH","en":"AgePED","zh_draft":"","zh_ai":"AgePED","zh_human":"","zh":"AgePED","status":"ai"}
+{"id":"F2ZmOF1K","en":"Ravengard Enhanced (For Hypixel)","zh_draft":"","zh_ai":"Ravengard增强（适用于Hypixel）","zh_human":"","zh":"Ravengard增强（适用于Hypixel）","status":"ai"}
+{"id":"G4Jnqn61","en":"The Familiar,But Updated","zh_draft":"","zh_ai":"熟悉的但更新了","zh_human":"","zh":"熟悉的但更新了","status":"ai"}
+{"id":"J2cFaHGL","en":"Hollow Winter","zh_draft":"","zh_ai":"空洞之冬","zh_human":"","zh":"空洞之冬","status":"ai"}
+{"id":"MMiDr42P","en":"Animations & Immersion","zh_draft":"","zh_ai":"动画与沉浸","zh_human":"","zh":"动画与沉浸","status":"ai"}
+{"id":"4cSmmuGb","en":"P 3","zh_draft":"","zh_ai":"P 3","zh_human":"","zh":"P 3","status":"ai"}
+{"id":"7E7kZ068","en":"sisechkitut","zh_draft":"","zh_ai":"sisechkitut","zh_human":"","zh":"sisechkitut","status":"ai"}
+{"id":"8N79jst7","en":"Randomizer Ultimate","zh_draft":"","zh_ai":"随机化终极版","zh_human":"","zh":"随机化终极版","status":"ai"}
+{"id":"8waq3hpz","en":"Vanilla Plus","zh_draft":"","zh_ai":"原版增强","zh_human":"","zh":"原版增强","status":"ai"}
+{"id":"AG8Lznfw","en":"NeoNether","zh_draft":"","zh_ai":"新下界","zh_human":"","zh":"新下界","status":"ai"}
+{"id":"BJTRR2uG","en":"3D Ultimate","zh_draft":"","zh_ai":"3D终极版","zh_human":"","zh":"3D终极版","status":"ai"}
+{"id":"G40lsJDD","en":"Vanilla Reborn","zh_draft":"","zh_ai":"原版重生","zh_human":"","zh":"原版重生","status":"ai"}
+{"id":"JwwTwF9Q","en":"Fresh Focus-清新原版","zh_draft":"","zh_ai":"清新焦点-原版","zh_human":"","zh":"清新焦点-原版","status":"ai"}
+{"id":"Qo25P3PU","en":"Trailer Edition","zh_draft":"","zh_ai":"预告版","zh_human":"","zh":"预告版","status":"ai"}
+{"id":"UHoB9nh7","en":"Orm's Friendly Fracas","zh_draft":"","zh_ai":"Orm的友好混战","zh_human":"","zh":"Orm的友好混战","status":"ai"}
+{"id":"XzrogsUs","en":"Ambergris","zh_draft":"","zh_ai":"琥珀","zh_human":"","zh":"琥珀","status":"ai"}
+{"id":"ZNNTtq5i","en":"Beyond Vanilla","zh_draft":"","zh_ai":"超越原版","zh_human":"","zh":"超越原版","status":"ai"}
+{"id":"anJI7bEe","en":"mir","zh_draft":"","zh_ai":"mir","zh_human":"","zh":"mir","status":"ai"}
+{"id":"e2nVl6Tw","en":"PhaseBuild","zh_draft":"","zh_ai":"阶段建造","zh_human":"","zh":"阶段建造","status":"ai"}
+{"id":"ka2QxmWm","en":"Makstien Modpack","zh_draft":"","zh_ai":"Makstien模组包","zh_human":"","zh":"Makstien模组包","status":"ai"}
+{"id":"nKCS2Myj","en":"momo's top 100","zh_draft":"","zh_ai":"momo的Top 100","zh_human":"","zh":"momo的Top 100","status":"ai"}
+{"id":"vjcc9vCP","en":"Yadi's Official Hypixel Skyblock","zh_draft":"","zh_ai":"Yadi官方Hypixel天空岛","zh_human":"","zh":"Yadi官方Hypixel天空岛","status":"ai"}
+{"id":"6atUkI85","en":"Better Tornadoes","zh_draft":"","zh_ai":"更好的龙卷风","zh_human":"","zh":"更好的龙卷风","status":"ai"}
+{"id":"EJS0h1Ql","en":"Create: Mischief","zh_draft":"","zh_ai":"机械动力：恶作剧","zh_human":"","zh":"机械动力：恶作剧","status":"ai"}
+{"id":"JkUAumt0","en":"Dris_mods","zh_draft":"","zh_ai":"Dris_mods","zh_human":"","zh":"Dris_mods","status":"ai"}
+{"id":"NA62qs2p","en":"Its Like Its C:U","zh_draft":"","zh_ai":"就像它的C:U","zh_human":"","zh":"就像它的C:U","status":"ai"}
+{"id":"qHPOLq2R","en":"Endpak","zh_draft":"","zh_ai":"末地包","zh_human":"","zh":"末地包","status":"ai"}
+{"id":"w9UThcHm","en":"Survival SMP","zh_draft":"","zh_ai":"生存模式SMP","zh_human":"","zh":"生存模式SMP","status":"ai"}
+{"id":"wT3wFKE1","en":"Crystal Optimizations","zh_draft":"","zh_ai":"水晶优化","zh_human":"","zh":"水晶优化","status":"ai"}
