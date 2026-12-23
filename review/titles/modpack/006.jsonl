@@ -2157,6 +2157,6 @@
 {"id":"qHPOLq2R","en":"Endpak","zh_draft":"","zh_ai":"末地包","zh_human":"","zh":"末地包","status":"ai"}
 {"id":"w9UThcHm","en":"Survival SMP","zh_draft":"","zh_ai":"生存模式SMP","zh_human":"","zh":"生存模式SMP","status":"ai"}
 {"id":"wT3wFKE1","en":"Crystal Optimizations","zh_draft":"","zh_ai":"水晶优化","zh_human":"","zh":"水晶优化","status":"ai"}
-{"id":"6rtUa72Z","en":"Geocentric","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"NQ2GWH34","en":"Magic Flavoured","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9Elmkr7B","en":"Flare","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"6rtUa72Z","en":"Geocentric","zh_draft":"","zh_ai":"地心说","zh_human":"","zh":"地心说","status":"ai"}
+{"id":"NQ2GWH34","en":"Magic Flavoured","zh_draft":"","zh_ai":"魔法风味","zh_human":"","zh":"魔法风味","status":"ai"}
+{"id":"9Elmkr7B","en":"Flare","zh_draft":"","zh_ai":"闪光","zh_human":"","zh":"闪光","status":"ai"}
