@@ -36,26 +36,26 @@
 {"id":"zIOnFxP9","en":"Project Apocalypse","zh_draft":"","zh_ai":"末日计划","zh_human":"","zh":"末日计划","status":"ai"}
 {"id":"zgNIoL2S","en":"RusWorld","zh_draft":"","zh_ai":"俄罗斯世界","zh_human":"","zh":"俄罗斯世界","status":"ai"}
 {"id":"ziQ0MKZd","en":"Happy-HG","zh_draft":"","zh_ai":"快乐-HG","zh_human":"","zh":"快乐-HG","status":"ai"}
-{"id":"CmWrcTOH","en":"Soulbound Server","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2BmckQ8J","en":"Daot Ranked","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"i0uzZ9xc","en":"El Loutre Create","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"26TAeLUY","en":"DOORS","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AyxfdoDO","en":"Самосбор","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BglJHzVS","en":"SiuuuHD REBORN","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IfQaANrJ","en":"RookMC","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IoCgKuwL","en":"IridiumSMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"KV7WfYz9","en":"huangdi","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Qh1MocE2","en":"Vanilla Haven","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"VDhi5fRK","en":"The Isles Server","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"VSwtyPv6","en":"Cobbleton","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WNgEOmC5","en":"WildWood","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"X7t9C8Ic","en":"CubeVanilla","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"aFGZYT9P","en":"Parkour Masters","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ceNSfHmz","en":"ElysiumSMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eoRIVYHW","en":"Icenepp","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"fDToyNi9","en":"TCH Creative","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hFwZyGs5","en":"BaseSMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ovle7OE4","en":"LisoSMP Network","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ra87JFav","en":"Dallas","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xTuPeIyw","en":"SpideyzMC","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"y4Uy5SmO","en":"NanoPixel - Minigames Network","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"CmWrcTOH","en":"Soulbound Server","zh_draft":"","zh_ai":"灵魂绑定服务器","zh_human":"","zh":"灵魂绑定服务器","status":"ai"}
+{"id":"2BmckQ8J","en":"Daot Ranked","zh_draft":"","zh_ai":"道塔排位赛","zh_human":"","zh":"道塔排位赛","status":"ai"}
+{"id":"i0uzZ9xc","en":"El Loutre Create","zh_draft":"","zh_ai":"海狸创造者","zh_human":"","zh":"海狸创造者","status":"ai"}
+{"id":"26TAeLUY","en":"DOORS","zh_draft":"","zh_ai":"门系统","zh_human":"","zh":"门系统","status":"ai"}
+{"id":"AyxfdoDO","en":"Самосбор","zh_draft":"","zh_ai":"自组模组包","zh_human":"","zh":"自组模组包","status":"ai"}
+{"id":"BglJHzVS","en":"SiuuuHD REBORN","zh_draft":"","zh_ai":"SiuuuHD 重生","zh_human":"","zh":"SiuuuHD 重生","status":"ai"}
+{"id":"IfQaANrJ","en":"RookMC","zh_draft":"","zh_ai":"RookMC 模组包","zh_human":"","zh":"RookMC 模组包","status":"ai"}
+{"id":"IoCgKuwL","en":"IridiumSMP","zh_draft":"","zh_ai":"锆石生存模式","zh_human":"","zh":"锆石生存模式","status":"ai"}
+{"id":"KV7WfYz9","en":"huangdi","zh_draft":"","zh_ai":"黄帝服务器","zh_human":"","zh":"黄帝服务器","status":"ai"}
+{"id":"Qh1MocE2","en":"Vanilla Haven","zh_draft":"","zh_ai":"纯净避风港","zh_human":"","zh":"纯净避风港","status":"ai"}
+{"id":"VDhi5fRK","en":"The Isles Server","zh_draft":"","zh_ai":"岛屿服务器","zh_human":"","zh":"岛屿服务器","status":"ai"}
+{"id":"VSwtyPv6","en":"Cobbleton","zh_draft":"","zh_ai":"圆石镇","zh_human":"","zh":"圆石镇","status":"ai"}
+{"id":"WNgEOmC5","en":"WildWood","zh_draft":"","zh_ai":"荒野森林","zh_human":"","zh":"荒野森林","status":"ai"}
+{"id":"X7t9C8Ic","en":"CubeVanilla","zh_draft":"","zh_ai":"方块纯净版","zh_human":"","zh":"方块纯净版","status":"ai"}
+{"id":"aFGZYT9P","en":"Parkour Masters","zh_draft":"","zh_ai":"跑酷大师","zh_human":"","zh":"跑酷大师","status":"ai"}
+{"id":"ceNSfHmz","en":"ElysiumSMP","zh_draft":"","zh_ai":"伊甸园生存模式","zh_human":"","zh":"伊甸园生存模式","status":"ai"}
+{"id":"eoRIVYHW","en":"Icenepp","zh_draft":"","zh_ai":"Icenepp 模组包","zh_human":"","zh":"Icenepp 模组包","status":"ai"}
+{"id":"fDToyNi9","en":"TCH Creative","zh_draft":"","zh_ai":"TCH 创意模组包","zh_human":"","zh":"TCH 创意模组包","status":"ai"}
+{"id":"hFwZyGs5","en":"BaseSMP","zh_draft":"","zh_ai":"基础生存模式","zh_human":"","zh":"基础生存模式","status":"ai"}
+{"id":"ovle7OE4","en":"LisoSMP Network","zh_draft":"","zh_ai":"LisoSMP 网络模组包","zh_human":"","zh":"LisoSMP 网络模组包","status":"ai"}
+{"id":"ra87JFav","en":"Dallas","zh_draft":"","zh_ai":"达拉斯服务器","zh_human":"","zh":"达拉斯服务器","status":"ai"}
+{"id":"xTuPeIyw","en":"SpideyzMC","zh_draft":"","zh_ai":"蜘蛛MC 模组包","zh_human":"","zh":"蜘蛛MC 模组包","status":"ai"}
+{"id":"y4Uy5SmO","en":"NanoPixel - Minigames Network","zh_draft":"","zh_ai":"纳米像素 - 小游戏网络","zh_human":"","zh":"纳米像素 - 小游戏网络","status":"ai"}
