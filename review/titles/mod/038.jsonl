@@ -1108,43 +1108,43 @@
 {"id":"mA40Umtx","en":"Backcountry & Bushcraft","zh_draft":"","zh_ai":"荒野与野外求生","zh_human":"","zh":"荒野与野外求生","status":"ai"}
 {"id":"rIH0GzJz","en":"Reliquified Christmas","zh_draft":"","zh_ai":"遗物圣诞","zh_human":"","zh":"遗物圣诞","status":"ai"}
 {"id":"w6O8DrW3","en":"THE GOD DIAMOND APPLE","zh_draft":"","zh_ai":"神之钻石苹果","zh_human":"","zh":"神之钻石苹果","status":"ai"}
-{"id":"IsXrdhkA","en":"ZStaffChatPro","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"q9hZRo4d","en":"Incendium: Reignited","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UnBJqxsC","en":"ZEN's Better Jungle Temples","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GJyGEcwz","en":"ZEN's Better Ocean Monuments","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Sa1ZT0LK","en":"Pilot's Modern Military Armor","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IR4ZQziX","en":"Ovomorphosis","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LI2TOumb","en":"BettaCraft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4krpaGt1","en":"Atmos: Weather","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"m8DuIuVj","en":"InfiniteVersus","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HssuLed1","en":"MTC Craft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eEFd7PQ7","en":"RealtimeSeasons","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"g98jH8gA","en":"Fantasy/RPG Style Armory | Weapons","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"JYy54i1T","en":"Region Packs","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"c58qwKaN","en":"Ultimate Nations API","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cIwLmMD2","en":"Vampirism x Witchery x MCA Compat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zWCli6TN","en":"PMWeather: Mega Storms addon","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"TY79oqZo","en":"Boss Rifts — Compat+","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"OKxUBbbG","en":"Ice Age Survival","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6v5F5Qfh","en":"PrYuan's The Sift","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"f6kmIbOg","en":"Innate Legacy (Legado Inato)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4p2MKW45","en":"Wayfarer's Wagons","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZOueucJU","en":"Cozy CIT: Furniture Comes Alive","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kGXRVfnh","en":"Inclement Emerald Changes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8vH3adcq","en":"Heliosphere","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Kt6yCnLq","en":"Light","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Xn6plMRk","en":"Four Season","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZVKbrNd3","en":"Atmosphere Overhaul","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eqxaliXy","en":"FrostBound","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"exnBakFH","en":"Night Frost","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ieskqwMk","en":"The White Silence","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jS6pXT5u","en":"Immersive Seasons: Create Compat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jXa0ZgiO","en":"ShabYalda","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lrZxe4Z0","en":"Astrocraft: Reborn","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mXRg3s7Y","en":"Real Seasons","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4djHPwOf","en":"Saxoltl's Tweaks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"5A4rI1IT","en":"Permafrosted","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Q9eEwv6s","en":"space sandbox","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"d7zQCp5s","en":"BackMove","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mBfA2Mya","en":"frostbound","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"yQT8lrg9","en":"EGB Discs","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"IsXrdhkA","en":"ZStaffChatPro","zh_draft":"","zh_ai":"ZStaffChatPro","zh_human":"","zh":"ZStaffChatPro","status":"ai"}
+{"id":"q9hZRo4d","en":"Incendium: Reignited","zh_draft":"","zh_ai":"Incendium: 重燃","zh_human":"","zh":"Incendium: 重燃","status":"ai"}
+{"id":"UnBJqxsC","en":"ZEN's Better Jungle Temples","zh_draft":"","zh_ai":"ZEN的更好丛林神殿","zh_human":"","zh":"ZEN的更好丛林神殿","status":"ai"}
+{"id":"GJyGEcwz","en":"ZEN's Better Ocean Monuments","zh_draft":"","zh_ai":"ZEN的更好海洋纪念碑","zh_human":"","zh":"ZEN的更好海洋纪念碑","status":"ai"}
+{"id":"Sa1ZT0LK","en":"Pilot's Modern Military Armor","zh_draft":"","zh_ai":"飞行员现代军装","zh_human":"","zh":"飞行员现代军装","status":"ai"}
+{"id":"IR4ZQziX","en":"Ovomorphosis","zh_draft":"","zh_ai":"变形","zh_human":"","zh":"变形","status":"ai"}
+{"id":"LI2TOumb","en":"BettaCraft","zh_draft":"","zh_ai":"BettaCraft","zh_human":"","zh":"BettaCraft","status":"ai"}
+{"id":"4krpaGt1","en":"Atmos: Weather","zh_draft":"","zh_ai":"Atmos: 天气","zh_human":"","zh":"Atmos: 天气","status":"ai"}
+{"id":"m8DuIuVj","en":"InfiniteVersus","zh_draft":"","zh_ai":"无限对决","zh_human":"","zh":"无限对决","status":"ai"}
+{"id":"HssuLed1","en":"MTC Craft","zh_draft":"","zh_ai":"MTC Craft","zh_human":"","zh":"MTC Craft","status":"ai"}
+{"id":"eEFd7PQ7","en":"RealtimeSeasons","zh_draft":"","zh_ai":"实时季节","zh_human":"","zh":"实时季节","status":"ai"}
+{"id":"g98jH8gA","en":"Fantasy/RPG Style Armory | Weapons","zh_draft":"","zh_ai":"奇幻/角色扮演风格武器库","zh_human":"","zh":"奇幻/角色扮演风格武器库","status":"ai"}
+{"id":"JYy54i1T","en":"Region Packs","zh_draft":"","zh_ai":"地区包","zh_human":"","zh":"地区包","status":"ai"}
+{"id":"c58qwKaN","en":"Ultimate Nations API","zh_draft":"","zh_ai":"终极国家API","zh_human":"","zh":"终极国家API","status":"ai"}
+{"id":"cIwLmMD2","en":"Vampirism x Witchery x MCA Compat","zh_draft":"","zh_ai":"吸血鬼 x 巫术 x MCA 兼容","zh_human":"","zh":"吸血鬼 x 巫术 x MCA 兼容","status":"ai"}
+{"id":"zWCli6TN","en":"PMWeather: Mega Storms addon","zh_draft":"","zh_ai":"PMWeather: 大型风暴插件","zh_human":"","zh":"PMWeather: 大型风暴插件","status":"ai"}
+{"id":"TY79oqZo","en":"Boss Rifts — Compat+","zh_draft":"","zh_ai":"Boss裂隙 — 兼容+","zh_human":"","zh":"Boss裂隙 — 兼容+","status":"ai"}
+{"id":"OKxUBbbG","en":"Ice Age Survival","zh_draft":"","zh_ai":"冰河时代生存","zh_human":"","zh":"冰河时代生存","status":"ai"}
+{"id":"6v5F5Qfh","en":"PrYuan's The Sift","zh_draft":"","zh_ai":"PrYuan的筛选器","zh_human":"","zh":"PrYuan的筛选器","status":"ai"}
+{"id":"f6kmIbOg","en":"Innate Legacy (Legado Inato)","zh_draft":"","zh_ai":"天赋遗产","zh_human":"","zh":"天赋遗产","status":"ai"}
+{"id":"4p2MKW45","en":"Wayfarer's Wagons","zh_draft":"","zh_ai":"旅行者的马车","zh_human":"","zh":"旅行者的马车","status":"ai"}
+{"id":"ZOueucJU","en":"Cozy CIT: Furniture Comes Alive","zh_draft":"","zh_ai":"舒适的CIT：家具活过来","zh_human":"","zh":"舒适的CIT：家具活过来","status":"ai"}
+{"id":"kGXRVfnh","en":"Inclement Emerald Changes","zh_draft":"","zh_ai":"恶劣的翡翠变化","zh_human":"","zh":"恶劣的翡翠变化","status":"ai"}
+{"id":"8vH3adcq","en":"Heliosphere","zh_draft":"","zh_ai":"日球层","zh_human":"","zh":"日球层","status":"ai"}
+{"id":"Kt6yCnLq","en":"Light","zh_draft":"","zh_ai":"光","zh_human":"","zh":"光","status":"ai"}
+{"id":"Xn6plMRk","en":"Four Season","zh_draft":"","zh_ai":"四季","zh_human":"","zh":"四季","status":"ai"}
+{"id":"ZVKbrNd3","en":"Atmosphere Overhaul","zh_draft":"","zh_ai":"大气改造","zh_human":"","zh":"大气改造","status":"ai"}
+{"id":"eqxaliXy","en":"FrostBound","zh_draft":"","zh_ai":"冰封","zh_human":"","zh":"冰封","status":"ai"}
+{"id":"exnBakFH","en":"Night Frost","zh_draft":"","zh_ai":"夜霜","zh_human":"","zh":"夜霜","status":"ai"}
+{"id":"ieskqwMk","en":"The White Silence","zh_draft":"","zh_ai":"白色寂静","zh_human":"","zh":"白色寂静","status":"ai"}
+{"id":"jS6pXT5u","en":"Immersive Seasons: Create Compat","zh_draft":"","zh_ai":"沉浸式季节：Create 兼容","zh_human":"","zh":"沉浸式季节：Create 兼容","status":"ai"}
+{"id":"jXa0ZgiO","en":"ShabYalda","zh_draft":"","zh_ai":"ShabYalda","zh_human":"","zh":"ShabYalda","status":"ai"}
+{"id":"lrZxe4Z0","en":"Astrocraft: Reborn","zh_draft":"","zh_ai":"星际飞船：重生","zh_human":"","zh":"星际飞船：重生","status":"ai"}
+{"id":"mXRg3s7Y","en":"Real Seasons","zh_draft":"","zh_ai":"真实季节","zh_human":"","zh":"真实季节","status":"ai"}
+{"id":"4djHPwOf","en":"Saxoltl's Tweaks","zh_draft":"","zh_ai":"Saxoltl的调整","zh_human":"","zh":"Saxoltl的调整","status":"ai"}
+{"id":"5A4rI1IT","en":"Permafrosted","zh_draft":"","zh_ai":"永久冰冻","zh_human":"","zh":"永久冰冻","status":"ai"}
+{"id":"Q9eEwv6s","en":"space sandbox","zh_draft":"","zh_ai":"太空沙盒","zh_human":"","zh":"太空沙盒","status":"ai"}
+{"id":"d7zQCp5s","en":"BackMove","zh_draft":"","zh_ai":"后退移动","zh_human":"","zh":"后退移动","status":"ai"}
+{"id":"mBfA2Mya","en":"frostbound","zh_draft":"","zh_ai":"冰封","zh_human":"","zh":"冰封","status":"ai"}
+{"id":"yQT8lrg9","en":"EGB Discs","zh_draft":"","zh_ai":"EGB 光盘","zh_human":"","zh":"EGB 光盘","status":"ai"}
