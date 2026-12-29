@@ -1519,7 +1519,7 @@
 {"id":"7PjpGlfc","en":"MobSpawnFilter","zh_draft":"","zh_ai":"生物生成过滤","zh_human":"","zh":"生物生成过滤","status":"ai"}
 {"id":"BSnVBB5c","en":"HyperSync","zh_draft":"","zh_ai":"超级同步","zh_human":"","zh":"超级同步","status":"ai"}
 {"id":"FrwvRaOS","en":"Embodied Intelligence","zh_draft":"","zh_ai":"具身智能","zh_human":"","zh":"具身智能","status":"ai"}
-{"id":"GvTZwwX5","en":"Big ore deposits","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"GvTZwwX5","en":"Big ore deposits","zh_draft":"","zh_ai":"大型矿石矿脉","zh_human":"","zh":"大型矿石矿脉","status":"ai"}
 {"id":"LVyhzOyI","en":"AppleSkin CE","zh_draft":"","zh_ai":"苹果皮社区版","zh_human":"","zh":"苹果皮社区版","status":"ai"}
 {"id":"M9CZaQBV","en":"SacredTemple","zh_draft":"","zh_ai":"神圣神庙","zh_human":"","zh":"神圣神庙","status":"ai"}
 {"id":"Nr6tNnZc","en":"Villagers can Grief","zh_draft":"","zh_ai":"村民能破坏","zh_human":"","zh":"村民能破坏","status":"ai"}
@@ -1626,6 +1626,6 @@
 {"id":"4OUgLJnN","en":"Slot Accents","zh_draft":"","zh_ai":"格子装饰","zh_human":"","zh":"格子装饰","status":"ai"}
 {"id":"LQKoxLbk","en":"Crafting potions for all effects","zh_draft":"","zh_ai":"全效果药水合成","zh_human":"","zh":"全效果药水合成","status":"ai"}
 {"id":"UoqR5DfV","en":"Spellblades & Such Tweaks","zh_draft":"","zh_ai":"法术之刃及杂项调整","zh_human":"","zh":"法术之刃及杂项调整","status":"ai"}
-{"id":"aqMJPCcM","en":"Butchery Knife Role Compat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"tgMZx1Ca","en":"Belt Lantern","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uzyHmQW0","en":"Spyglass Ping","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"aqMJPCcM","en":"Butchery Knife Role Compat","zh_draft":"","zh_ai":"肉店刀角色兼容","zh_human":"","zh":"肉店刀角色兼容","status":"ai"}
+{"id":"tgMZx1Ca","en":"Belt Lantern","zh_draft":"","zh_ai":"腰带灯笼","zh_human":"","zh":"腰带灯笼","status":"ai"}
+{"id":"uzyHmQW0","en":"Spyglass Ping","zh_draft":"","zh_ai":"望远镜信号","zh_human":"","zh":"望远镜信号","status":"ai"}
