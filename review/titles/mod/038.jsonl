@@ -1709,259 +1709,259 @@
 {"id":"c4bkO2fM","en":"XP Hud","zh_draft":"","zh_ai":"经验值Hud","zh_human":"","zh":"经验值Hud","status":"ai"}
 {"id":"cCy3NuhB","en":"Fractional Hearts","zh_draft":"","zh_ai":"分数心","zh_human":"","zh":"分数心","status":"ai"}
 {"id":"gdMhrvz4","en":"Nischi Tweaker","zh_draft":"","zh_ai":"Nischi微调器","zh_human":"","zh":"Nischi微调器","status":"ai"}
-{"id":"qsbL3JNI","en":"Iris & Oculus Additions","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZvZAGAIT","en":"KJ Foliage","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hWL0DErt","en":"God Wand","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dcTxz7he","en":"Iris Extra","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oDvgMapK","en":"Truly Bright","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oIJpkeqA","en":"Hands-On Fishing","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"rHPhf0Pf","en":"Incision","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iR3nx0Sl","en":"Cozy's Improved Horses","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"JyduFVho","en":"Just Enough Shields","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"41Tzw8n6","en":"Decorative building blocks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xolRVRx0","en":"Shoulder Surfing Reloaded: Camera Fixes & Additions","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GXllZ2zI","en":"Farmer's Toolkit","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Xof5xcN7","en":"Killer Queen Creeper","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qmvZWWji","en":"Aura +","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"COq3xjI1","en":"Launch Pads","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CpHnzZqN","en":"Things: Forged","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"g0lSaaMa","en":"Simple Veinminer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"j0RlZo2Y","en":"CoroutineMC","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"opk07DIE","en":"Armor Durability Indicator","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"RImH316V","en":"Story Mode Prison Suit","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"RUWaF6tl","en":"ONYX FPS","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jCM8UDJM","en":"Wheeky Wheels","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Gj7xssAj","en":"ONYX Vision","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zjpNSYIg","en":"Discover New Versions","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Rfz3QLMp","en":"Cobblemon Daycare","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8x2odlTv","en":"Zodiblocks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AeeUjVLW","en":"Random Potion","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Ev7PHAdd","en":"Whoops","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IAIjmfzG","en":"Upgradable Vanilla Helmets","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"XjGHUcIe","en":"Better Server List","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bWQTqQFX","en":"Roofworks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Dbayb7CV","en":"Real Nicknames - Continued","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uSQ6Th2q","en":"Bigger Rabbit Hitboxes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2Z4lQV6c","en":"PortalMod: PuzzleMaker","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YLzD4ZPi","en":"Dungeons Takeover","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"y5JQFbR8","en":"Better Mount Steering","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AgSzD40C","en":"EdenRing Forge","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CBykXdyv","en":"Eh's API","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Dbxyhv53","en":"Wildscapes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"x2QkPH7b","en":"Cybernetics: Style Over Substance","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"sjulFHDY","en":"The Narrow Gate","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wbUMZE1y","en":"EntitySnapper","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HbP3nhnb","en":"Soul Sifted","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"TdP4kgOZ","en":"Better Brushes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UivyZokV","en":"Phonos Reforged","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hSHlb23R","en":"Meteor Meteors!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"tqD8DUzJ","en":"Cooldowns HUD","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"x8KVNp7G","en":"Mob Counter","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6siTTyfW","en":"Sea And Prehistory","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YLvsrH4R","en":"World of Elements","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kMvgwmdI","en":"Spyglass Rewind","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"rjjn3RZp","en":"Web Slingers","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xyS09WMh","en":"Below The Turf","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"554a7kId","en":"Phasors","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8oNoZmFq","en":"Voice Normalizer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DbrcK5ku","en":"Post Utility","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Ps44Weh0","en":"AnvilCraft: GeOre Addition","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YpC1B2EE","en":"Netherite Elytra","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Yqd0gD0w","en":"CobblePals World","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"a7FHPjfQ","en":"Prison Uniforms Expanded","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jnxTza4u","en":"Simulated: Hoses","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"r5OC51PG","en":"MIKAESUKUN","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3sy09wXR","en":"GUIZoom","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AtXELDP2","en":"Chroma Wool","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FRabu1ba","en":"Captureball","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Im8vYq0E","en":"Solareum","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"RouMoxCv","en":"Recipe Sketch","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Wxu4p0tF","en":"Piglin Bidding War","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YWloxAva","en":"KeepOut","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cFx5mAve","en":"Effect Hud Removal","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qDRbCIeT","en":"Realistic Night Sky","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qOwn0I0P","en":"Easy Torch Placement","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"vm2Ni9IW","en":"Item Tracker","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xSrkdVLK","en":"JINZAI Street Props","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xXuKqhA8","en":"GMic - Phone Mic for Simple Voice Chat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1aoowT9a","en":"Seramicx's Smooth F5","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AtwJuN75","en":"david goggins motivational quotes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"K58YZyMt","en":"O3 Lib","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ODuPkh7t","en":"Weapons of the Americas","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"PLqpLgSz","en":"Create: Computer Ages","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Td8W4ff2","en":"Big boards","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UZbk8Z2a","en":"Way Better Copper Golem","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cC8zBqkT","en":"Phantom Rework","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"gnlFAi0l","en":"Full Screen Recipe Browse","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"il0aFFxx","en":"XP Hearts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oFRQuitZ","en":"Ghost Traders","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"u7cnXlOh","en":"Create: Craftable Horse Crank","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7Uduhjb4","en":"Mekanism: Looting","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FbW8QXBy","en":"owo-lib null fix","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FuuC5WIh","en":"Virtual Market","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IsZPrnv3","en":"CreativeInv+","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Ofv28GF8","en":"Grid","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"RQtLuvM5","en":"BiomeBorders","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZxF8nZkF","en":"Overgrown's Origins: Soul Eater","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"be5XdnBq","en":"Zero Config API","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cgPuSg54","en":"Filing Cabinet","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dPcKr7wb","en":"Shimmering & Shining","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dkv80OAB","en":"Hamsters & Small Pets for Minecraft: AnimalX","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eJp2Ja1m","en":"creeper timer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"h9IS9uJI","en":"Mitama's Config Lib","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jCZ50CZf","en":"DDS Tweak","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jMFwrKze","en":"SkyRofls' Writing","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"pXT7GdDo","en":"Warium Dynamic Lights","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"r1nMEABI","en":"Salvage Fishing Minigame","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"todu89Ph","en":"Unbound Structure Blocks","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2RQxj9h9","en":"1867 Small Fixes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"454ke5ln","en":"Orva Alarms and Sirens","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7Yeha5C0","en":"Maid-TaCZ Guns Balance Adjustments Fix","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AGvTEqZI","en":"Auto-Drink Ominous Bottles","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ArXm3Sho","en":"Container crafting","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"EpNDDMUX","en":"Yappin' Heads","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"EsBqX5O4","en":"Just some difficults","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HB3LFpwr","en":"PBREditorX","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LXRnqh7G","en":"Infimeat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"O3HbGZIk","en":"Reel Matcha","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Q5jcQKHr","en":"Axe down trees properly","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"QGyj914r","en":"More maces","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"X7YbzZa1","en":"Create: Dismantle","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YgshU1KH","en":"Experience Emerald","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ZEZA4aZ0","en":"Wool to String – Craft String from Wool","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"fxuej96Z","en":"Donation Notification","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jkZjhVyh","en":"HerdStead","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kJvzqfGk","en":"Bubble Trail","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"m7bOsnuL","en":"A Bunch Of Totems","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"pwAvAcJT","en":"Svelto","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"vVKafBWr","en":"Shimmy10's Container Tools","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"yaEUXvti","en":"Slashblade Murasame:Refabricated","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"49LBBz7K","en":"Transportation Rethought","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"6LmxXOkK","en":"Sandstorms Ultimate","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8sXIZCcW","en":"Quick Hotbar Switch","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9TeLtlIk","en":"Bamboo Spreads","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CXnjEfvB","en":"MineFortress + Aeronautics Compat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"D02MiRWG","en":"MismatchedLeggings","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DScrOQLe","en":"Farmstead Feast Plugin","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"F9pHla6C","en":"No More Bats","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FCTWePkR","en":"Solis","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HiQfsWeT","en":"The Automaton Age","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IM5cm31z","en":"Quilted Covers","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IOpeX49e","en":"Hitboxes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Meenay28","en":"More Beautiful Torches: Biomes O' Plenty","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"NgGX2vEX","en":"Minester Jam","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"O7q551F0","en":"Mekanism Community Edition: Nuclear","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"PtTwLIbl","en":"Basic Sentry Guns","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"R9cjiIpw","en":"Easy Skyblock Island","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Rapb9Am4","en":"Dappled Moss","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"TblWo8YM","en":"Musicplayer Fabric/Neoforge","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UFmtWO2P","en":"Lattice Web Addon (Unofficial)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Ur5RTuLi","en":"SpearCooldown","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"W07Wj9yV","en":"Custom Mob Targets","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WkEkALRt","en":"Unknown man","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YJxVjVDi","en":"Sleep Across Dimensions","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bjB2ejRQ","en":"MCPvP TierTagger","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"d6aoJGNz","en":"Networked Storage Plus","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"e60m1tbr","en":"Signery Mod","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ejWNawUM","en":"Create: Ropeways","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"fwLnNfHB","en":"NPC Assembler: FTB Addon","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hWalPQNL","en":"Cloaky","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hqCDYVLs","en":"No More Leaf Litter","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jDT849gS","en":"Nine Challenges","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lqy9T8k2","en":"Mod Menu for RD","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"n5yZ4f2g","en":"Disc FX","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ni2LKwBG","en":"Vanish","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"o71fPBVx","en":"Trident Reborn","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"r928idwA","en":"Cape switcher","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"s4woCbK7","en":"[ITV1] SBW: Civilian Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"tHkYhcgo","en":"ONYX Armor Status","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"tyb36CVH","en":"Teyvat's Equipment","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"urYhAB6H","en":"Forgive Me Death","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"vfucrs22","en":"Skeleton AI Backport","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"yVMzf6hg","en":"KeySense","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"1J9ZoElP","en":"Archer's Layered Armor","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3NEeslGz","en":"Keep Attack!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7A9o1cOK","en":"Let My Display Sleep!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7KXZMHFP","en":"Create: Big [[shot]]","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"87UFxAlq","en":"Custom Tunes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9zbMGonD","en":"Mob Heads 3D","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"D4eWFzcz","en":"cartable command block","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DDkOS8RN","en":"Taxman(REPO)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DyLUsyED","en":"Aether Ore Fossilmon Addon","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FLObwwfG","en":"QuickStart","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FnJwoI93","en":"Webcam Relay","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GLcwWOBu","en":"More Paper Recipes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GkPX55TT","en":"On Join Health Fix","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GxUcPDYt","en":"Create: Glow Belts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IcDZ2IJj","en":"AnchorUI","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LWL5rbsE","en":"The Boon of the Elder Tree","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"MqqZjZ2v","en":"Confluence: Anvil Craft","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"SdFnQO3H","en":"SpleefMod","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"SqasqvkI","en":"Sulfur Sides","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"T4qwxne8","en":"Minecraft but everyone is Jason Duval (GTA 6)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UQWLlDuC","en":"Cheap TNT","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WxbltRme","en":"Create: Lost Cities Subways","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"XoZ0SZW7","en":"Kaleidoscope Startale","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Zg98LIGR","en":"Zero Realism","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"b5yFM86j","en":"Feelback Hud","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bjNsmjrd","en":"livinggrass","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cJzzEVBs","en":"Snow Golems Beta","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cz3tPZIx","en":"CoalXray","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"doDfe0M1","en":"Undead Party","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eIKIodMV","en":"Create:PowerTrain","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"eUk4aLBW","en":"Ceratosaurus","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ezo3hYV6","en":"Creeper Patch","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"huCehRKL","en":"Bungou Stray Dogs Mod","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iFFnumAH","en":"Epic Fight x Better Lock On: Movement & Camera Fixes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"irkZ89Os","en":"Dragon Fireball Backport","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jSzqBEnA","en":"Refurbished Electricity","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jpN7N3I5","en":"Seal Depot","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jznuBPOj","en":"Dungeons2","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kqPBWT6K","en":"LootLog HUD","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"m24nY7g4","en":"Traces of the Fallen","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mbOY8yzP","en":"Instant Kill Command","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mqVz3qpQ","en":"Sheep Sculptor","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nYdrwxiz","en":"Capybaras!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"r2XXI3oz","en":"Purrprise Box","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"w53epdUe","en":"Extended Build Height","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xjRslAgc","en":"Old Recipes Upgraded","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"y8N7DkhH","en":"Chicken Jockey Bombs","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ypiMhiOo","en":"Korevix's Better Recipes","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"z1zb2Tkt","en":"Map Hold","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4ZeYoAmb","en":"PerfHarmony","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4r4lGINu","en":"Explosions After Death","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8dybplLh","en":"Fachwerk - Dynamic Beams","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9xIQ4KoD","en":"DragDropLists","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Af9gjAHt","en":"Shadow Torch","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"C8omwQ8T","en":"PickupFilter","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"EdtgRD9F","en":"Quark: RotN Edition","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FnmGoUH4","en":"Nitwitch","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GmWRvPxg","en":"WynnillaHelper","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Jy4N0e53","en":"Metallum: Lead & Silver","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LE3FZGVS","en":"Luxium: Let there be light","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"MFvorrzR","en":"Snap Tapz","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"NuXblMqO","en":"Fear of Dark","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"OgYT0wxq","en":"No Additional Repair Cost - Anvil","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"R9vcFMRW","en":"Cooldown Clock","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"RPAJ5etQ","en":"AE Upgrade Tree","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"SGI06X19","en":"Bedrock Breakers","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"U56DpFS9","en":"DDRVPCore","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"UAxoh0y6","en":"Bundle Unload","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WWvipfym","en":"Artemis' Core","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bNu0QUnD","en":"Water Caustics","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"faSHvPyr","en":"Nostalgia","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ffOPvk8C","en":"ScoreCounter","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iNG5Wd2J","en":"Classic Squid Spawning","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iP8mkQgY","en":"Night's Villager Utils","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iTmOfsA3","en":"NPC Assembler: Cobblemon Addon","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jChE6nsL","en":"Empty Hand","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lS2TuuJW","en":"Xaero's Waypoint Commands","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mBdsXfN6","en":"Kaleidoscope Orchard","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mra03ZT1","en":"Slate Config","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"pjcFmhAI","en":"AFK Shots","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"shGFBUZr","en":"Realistic Fish","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wQXwtnzI","en":"THE ROOMS (Horror)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xQpFdICH","en":"Simply World Selection","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zMY8pJ9f","en":"Nephra","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"OHj8OZZy","en":"Assembler Core","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hhfEEkDv","en":"Cobblemon Cities & Structures - PokeBadges Compat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"qsbL3JNI","en":"Iris & Oculus Additions","zh_draft":"","zh_ai":"虹膜与欧卡扩展","zh_human":"","zh":"虹膜与欧卡扩展","status":"ai"}
+{"id":"ZvZAGAIT","en":"KJ Foliage","zh_draft":"","zh_ai":"KJ 叶子","zh_human":"","zh":"KJ 叶子","status":"ai"}
+{"id":"hWL0DErt","en":"God Wand","zh_draft":"","zh_ai":"神杖","zh_human":"","zh":"神杖","status":"ai"}
+{"id":"dcTxz7he","en":"Iris Extra","zh_draft":"","zh_ai":"虹膜额外","zh_human":"","zh":"虹膜额外","status":"ai"}
+{"id":"oDvgMapK","en":"Truly Bright","zh_draft":"","zh_ai":"真正明亮","zh_human":"","zh":"真正明亮","status":"ai"}
+{"id":"oIJpkeqA","en":"Hands-On Fishing","zh_draft":"","zh_ai":"亲手钓鱼","zh_human":"","zh":"亲手钓鱼","status":"ai"}
+{"id":"rHPhf0Pf","en":"Incision","zh_draft":"","zh_ai":"切割","zh_human":"","zh":"切割","status":"ai"}
+{"id":"iR3nx0Sl","en":"Cozy's Improved Horses","zh_draft":"","zh_ai":"Cozy 改进马","zh_human":"","zh":"Cozy 改进马","status":"ai"}
+{"id":"JyduFVho","en":"Just Enough Shields","zh_draft":"","zh_ai":"足够盾牌","zh_human":"","zh":"足够盾牌","status":"ai"}
+{"id":"41Tzw8n6","en":"Decorative building blocks","zh_draft":"","zh_ai":"装饰性建筑方块","zh_human":"","zh":"装饰性建筑方块","status":"ai"}
+{"id":"xolRVRx0","en":"Shoulder Surfing Reloaded: Camera Fixes & Additions","zh_draft":"","zh_ai":"肩滑重制版：相机修复与新增","zh_human":"","zh":"肩滑重制版：相机修复与新增","status":"ai"}
+{"id":"GXllZ2zI","en":"Farmer's Toolkit","zh_draft":"","zh_ai":"农夫工具包","zh_human":"","zh":"农夫工具包","status":"ai"}
+{"id":"Xof5xcN7","en":"Killer Queen Creeper","zh_draft":"","zh_ai":"杀手女王爬行者","zh_human":"","zh":"杀手女王爬行者","status":"ai"}
+{"id":"qmvZWWji","en":"Aura +","zh_draft":"","zh_ai":"光环+","zh_human":"","zh":"光环+","status":"ai"}
+{"id":"COq3xjI1","en":"Launch Pads","zh_draft":"","zh_ai":"发射台","zh_human":"","zh":"发射台","status":"ai"}
+{"id":"CpHnzZqN","en":"Things: Forged","zh_draft":"","zh_ai":"事物：锻造","zh_human":"","zh":"事物：锻造","status":"ai"}
+{"id":"g0lSaaMa","en":"Simple Veinminer","zh_draft":"","zh_ai":"简单脉矿","zh_human":"","zh":"简单脉矿","status":"ai"}
+{"id":"j0RlZo2Y","en":"CoroutineMC","zh_draft":"","zh_ai":"协程MC","zh_human":"","zh":"协程MC","status":"ai"}
+{"id":"opk07DIE","en":"Armor Durability Indicator","zh_draft":"","zh_ai":"护甲耐久度指示器","zh_human":"","zh":"护甲耐久度指示器","status":"ai"}
+{"id":"RImH316V","en":"Story Mode Prison Suit","zh_draft":"","zh_ai":"故事模式监狱套装","zh_human":"","zh":"故事模式监狱套装","status":"ai"}
+{"id":"RUWaF6tl","en":"ONYX FPS","zh_draft":"","zh_ai":"ONYX FPS","zh_human":"","zh":"ONYX FPS","status":"ai"}
+{"id":"jCM8UDJM","en":"Wheeky Wheels","zh_draft":"","zh_ai":"轮子","zh_human":"","zh":"轮子","status":"ai"}
+{"id":"Gj7xssAj","en":"ONYX Vision","zh_draft":"","zh_ai":"ONYX 视野","zh_human":"","zh":"ONYX 视野","status":"ai"}
+{"id":"zjpNSYIg","en":"Discover New Versions","zh_draft":"","zh_ai":"发现新版本","zh_human":"","zh":"发现新版本","status":"ai"}
+{"id":"Rfz3QLMp","en":"Cobblemon Daycare","zh_draft":"","zh_ai":"圆石龙日托","zh_human":"","zh":"圆石龙日托","status":"ai"}
+{"id":"8x2odlTv","en":"Zodiblocks","zh_draft":"","zh_ai":"Zodiblocks","zh_human":"","zh":"Zodiblocks","status":"ai"}
+{"id":"AeeUjVLW","en":"Random Potion","zh_draft":"","zh_ai":"随机药水","zh_human":"","zh":"随机药水","status":"ai"}
+{"id":"Ev7PHAdd","en":"Whoops","zh_draft":"","zh_ai":"哎呀","zh_human":"","zh":"哎呀","status":"ai"}
+{"id":"IAIjmfzG","en":"Upgradable Vanilla Helmets","zh_draft":"","zh_ai":"可升级原版头盔","zh_human":"","zh":"可升级原版头盔","status":"ai"}
+{"id":"XjGHUcIe","en":"Better Server List","zh_draft":"","zh_ai":"更好的服务器列表","zh_human":"","zh":"更好的服务器列表","status":"ai"}
+{"id":"bWQTqQFX","en":"Roofworks","zh_draft":"","zh_ai":"屋顶工程","zh_human":"","zh":"屋顶工程","status":"ai"}
+{"id":"Dbayb7CV","en":"Real Nicknames - Continued","zh_draft":"","zh_ai":"真实昵称 - 续","zh_human":"","zh":"真实昵称 - 续","status":"ai"}
+{"id":"uSQ6Th2q","en":"Bigger Rabbit Hitboxes","zh_draft":"","zh_ai":"更大的兔子碰撞箱","zh_human":"","zh":"更大的兔子碰撞箱","status":"ai"}
+{"id":"2Z4lQV6c","en":"PortalMod: PuzzleMaker","zh_draft":"","zh_ai":"传送门模组：拼图制作器","zh_human":"","zh":"传送门模组：拼图制作器","status":"ai"}
+{"id":"YLzD4ZPi","en":"Dungeons Takeover","zh_draft":"","zh_ai":"地牢接管","zh_human":"","zh":"地牢接管","status":"ai"}
+{"id":"y5JQFbR8","en":"Better Mount Steering","zh_draft":"","zh_ai":"更好的骑乘转向","zh_human":"","zh":"更好的骑乘转向","status":"ai"}
+{"id":"AgSzD40C","en":"EdenRing Forge","zh_draft":"","zh_ai":"伊甸环锻造台","zh_human":"","zh":"伊甸环锻造台","status":"ai"}
+{"id":"CBykXdyv","en":"Eh's API","zh_draft":"","zh_ai":"Eh 的 API","zh_human":"","zh":"Eh 的 API","status":"ai"}
+{"id":"Dbxyhv53","en":"Wildscapes","zh_draft":"","zh_ai":"野生景观","zh_human":"","zh":"野生景观","status":"ai"}
+{"id":"x2QkPH7b","en":"Cybernetics: Style Over Substance","zh_draft":"","zh_ai":"赛博朋克：虚有其表","zh_human":"","zh":"赛博朋克：虚有其表","status":"ai"}
+{"id":"sjulFHDY","en":"The Narrow Gate","zh_draft":"","zh_ai":"窄门","zh_human":"","zh":"窄门","status":"ai"}
+{"id":"wbUMZE1y","en":"EntitySnapper","zh_draft":"","zh_ai":"实体抓取器","zh_human":"","zh":"实体抓取器","status":"ai"}
+{"id":"HbP3nhnb","en":"Soul Sifted","zh_draft":"","zh_ai":"灵魂筛选","zh_human":"","zh":"灵魂筛选","status":"ai"}
+{"id":"TdP4kgOZ","en":"Better Brushes","zh_draft":"","zh_ai":"更好的刷子","zh_human":"","zh":"更好的刷子","status":"ai"}
+{"id":"UivyZokV","en":"Phonos Reforged","zh_draft":"","zh_ai":"留声机重制版","zh_human":"","zh":"留声机重制版","status":"ai"}
+{"id":"hSHlb23R","en":"Meteor Meteors!","zh_draft":"","zh_ai":"流星陨石","zh_human":"","zh":"流星陨石","status":"ai"}
+{"id":"tqD8DUzJ","en":"Cooldowns HUD","zh_draft":"","zh_ai":"冷却时间显示","zh_human":"","zh":"冷却时间显示","status":"ai"}
+{"id":"x8KVNp7G","en":"Mob Counter","zh_draft":"","zh_ai":"生物计数器","zh_human":"","zh":"生物计数器","status":"ai"}
+{"id":"6siTTyfW","en":"Sea And Prehistory","zh_draft":"","zh_ai":"海洋与史前","zh_human":"","zh":"海洋与史前","status":"ai"}
+{"id":"YLvsrH4R","en":"World of Elements","zh_draft":"","zh_ai":"元素世界","zh_human":"","zh":"元素世界","status":"ai"}
+{"id":"kMvgwmdI","en":"Spyglass Rewind","zh_draft":"","zh_ai":"望远镜回溯","zh_human":"","zh":"望远镜回溯","status":"ai"}
+{"id":"rjjn3RZp","en":"Web Slingers","zh_draft":"","zh_ai":"蛛网发射器","zh_human":"","zh":"蛛网发射器","status":"ai"}
+{"id":"xyS09WMh","en":"Below The Turf","zh_draft":"","zh_ai":"草皮之下","zh_human":"","zh":"草皮之下","status":"ai"}
+{"id":"554a7kId","en":"Phasors","zh_draft":"","zh_ai":"光能枪","zh_human":"","zh":"光能枪","status":"ai"}
+{"id":"8oNoZmFq","en":"Voice Normalizer","zh_draft":"","zh_ai":"语音平衡器","zh_human":"","zh":"语音平衡器","status":"ai"}
+{"id":"DbrcK5ku","en":"Post Utility","zh_draft":"","zh_ai":"邮政实用工具","zh_human":"","zh":"邮政实用工具","status":"ai"}
+{"id":"Ps44Weh0","en":"AnvilCraft: GeOre Addition","zh_draft":"","zh_ai":"铁砧工艺：地质矿物扩展","zh_human":"","zh":"铁砧工艺：地质矿物扩展","status":"ai"}
+{"id":"YpC1B2EE","en":"Netherite Elytra","zh_draft":"","zh_ai":"下界合金鞘翅","zh_human":"","zh":"下界合金鞘翅","status":"ai"}
+{"id":"Yqd0gD0w","en":"CobblePals World","zh_draft":"","zh_ai":"圆石伙伴世界","zh_human":"","zh":"圆石伙伴世界","status":"ai"}
+{"id":"a7FHPjfQ","en":"Prison Uniforms Expanded","zh_draft":"","zh_ai":"监狱制服扩展","zh_human":"","zh":"监狱制服扩展","status":"ai"}
+{"id":"jnxTza4u","en":"Simulated: Hoses","zh_draft":"","zh_ai":"模拟：软管","zh_human":"","zh":"模拟：软管","status":"ai"}
+{"id":"r5OC51PG","en":"MIKAESUKUN","zh_draft":"","zh_ai":"美嘉助","zh_human":"","zh":"美嘉助","status":"ai"}
+{"id":"3sy09wXR","en":"GUIZoom","zh_draft":"","zh_ai":"界面缩放","zh_human":"","zh":"界面缩放","status":"ai"}
+{"id":"AtXELDP2","en":"Chroma Wool","zh_draft":"","zh_ai":"幻彩羊毛","zh_human":"","zh":"幻彩羊毛","status":"ai"}
+{"id":"FRabu1ba","en":"Captureball","zh_draft":"","zh_ai":"捕获球","zh_human":"","zh":"捕获球","status":"ai"}
+{"id":"Im8vYq0E","en":"Solareum","zh_draft":"","zh_ai":"太阳能","zh_human":"","zh":"太阳能","status":"ai"}
+{"id":"RouMoxCv","en":"Recipe Sketch","zh_draft":"","zh_ai":"配方草图","zh_human":"","zh":"配方草图","status":"ai"}
+{"id":"Wxu4p0tF","en":"Piglin Bidding War","zh_draft":"","zh_ai":"猪灵竞价战","zh_human":"","zh":"猪灵竞价战","status":"ai"}
+{"id":"YWloxAva","en":"KeepOut","zh_draft":"","zh_ai":"严禁进入","zh_human":"","zh":"严禁进入","status":"ai"}
+{"id":"cFx5mAve","en":"Effect Hud Removal","zh_draft":"","zh_ai":"效果栏移除","zh_human":"","zh":"效果栏移除","status":"ai"}
+{"id":"qDRbCIeT","en":"Realistic Night Sky","zh_draft":"","zh_ai":"真实夜空","zh_human":"","zh":"真实夜空","status":"ai"}
+{"id":"qOwn0I0P","en":"Easy Torch Placement","zh_draft":"","zh_ai":"便捷插火把","zh_human":"","zh":"便捷插火把","status":"ai"}
+{"id":"vm2Ni9IW","en":"Item Tracker","zh_draft":"","zh_ai":"物品追踪器","zh_human":"","zh":"物品追踪器","status":"ai"}
+{"id":"xSrkdVLK","en":"JINZAI Street Props","zh_draft":"","zh_ai":"仁材街头道具","zh_human":"","zh":"仁材街头道具","status":"ai"}
+{"id":"xXuKqhA8","en":"GMic - Phone Mic for Simple Voice Chat","zh_draft":"","zh_ai":"简易语音聊天手机麦克风","zh_human":"","zh":"简易语音聊天手机麦克风","status":"ai"}
+{"id":"1aoowT9a","en":"Seramicx's Smooth F5","zh_draft":"","zh_ai":"平滑F5视角","zh_human":"","zh":"平滑F5视角","status":"ai"}
+{"id":"AtwJuN75","en":"david goggins motivational quotes","zh_draft":"","zh_ai":"大卫戈金斯励志名言","zh_human":"","zh":"大卫戈金斯励志名言","status":"ai"}
+{"id":"K58YZyMt","en":"O3 Lib","zh_draft":"","zh_ai":"O3前置库","zh_human":"","zh":"O3前置库","status":"ai"}
+{"id":"ODuPkh7t","en":"Weapons of the Americas","zh_draft":"","zh_ai":"美洲武器","zh_human":"","zh":"美洲武器","status":"ai"}
+{"id":"PLqpLgSz","en":"Create: Computer Ages","zh_draft":"","zh_ai":"计算机时代","zh_human":"","zh":"计算机时代","status":"ai"}
+{"id":"Td8W4ff2","en":"Big boards","zh_draft":"","zh_ai":"大板","zh_human":"","zh":"大板","status":"ai"}
+{"id":"UZbk8Z2a","en":"Way Better Copper Golem","zh_draft":"","zh_ai":"更好的铜石巨人","zh_human":"","zh":"更好的铜石巨人","status":"ai"}
+{"id":"cC8zBqkT","en":"Phantom Rework","zh_draft":"","zh_ai":"幻影重制","zh_human":"","zh":"幻影重制","status":"ai"}
+{"id":"gnlFAi0l","en":"Full Screen Recipe Browse","zh_draft":"","zh_ai":"全屏配方浏览","zh_human":"","zh":"全屏配方浏览","status":"ai"}
+{"id":"il0aFFxx","en":"XP Hearts","zh_draft":"","zh_ai":"经验心","zh_human":"","zh":"经验心","status":"ai"}
+{"id":"oFRQuitZ","en":"Ghost Traders","zh_draft":"","zh_ai":"幽灵商人","zh_human":"","zh":"幽灵商人","status":"ai"}
+{"id":"u7cnXlOh","en":"Create: Craftable Horse Crank","zh_draft":"","zh_ai":"可制作马齿轮","zh_human":"","zh":"可制作马齿轮","status":"ai"}
+{"id":"7Uduhjb4","en":"Mekanism: Looting","zh_draft":"","zh_ai":"机械主义：掠夺","zh_human":"","zh":"机械主义：掠夺","status":"ai"}
+{"id":"FbW8QXBy","en":"owo-lib null fix","zh_draft":"","zh_ai":"owo-lib空值修复","zh_human":"","zh":"owo-lib空值修复","status":"ai"}
+{"id":"FuuC5WIh","en":"Virtual Market","zh_draft":"","zh_ai":"虚拟市场","zh_human":"","zh":"虚拟市场","status":"ai"}
+{"id":"IsZPrnv3","en":"CreativeInv+","zh_draft":"","zh_ai":"创造物品栏+","zh_human":"","zh":"创造物品栏+","status":"ai"}
+{"id":"Ofv28GF8","en":"Grid","zh_draft":"","zh_ai":"网格","zh_human":"","zh":"网格","status":"ai"}
+{"id":"RQtLuvM5","en":"BiomeBorders","zh_draft":"","zh_ai":"生物群系边界","zh_human":"","zh":"生物群系边界","status":"ai"}
+{"id":"ZxF8nZkF","en":"Overgrown's Origins: Soul Eater","zh_draft":"","zh_ai":"茂盛之源：灵魂吞噬者","zh_human":"","zh":"茂盛之源：灵魂吞噬者","status":"ai"}
+{"id":"be5XdnBq","en":"Zero Config API","zh_draft":"","zh_ai":"零配置API","zh_human":"","zh":"零配置API","status":"ai"}
+{"id":"cgPuSg54","en":"Filing Cabinet","zh_draft":"","zh_ai":"文件柜","zh_human":"","zh":"文件柜","status":"ai"}
+{"id":"dPcKr7wb","en":"Shimmering & Shining","zh_draft":"","zh_ai":"闪烁与闪耀","zh_human":"","zh":"闪烁与闪耀","status":"ai"}
+{"id":"dkv80OAB","en":"Hamsters & Small Pets for Minecraft: AnimalX","zh_draft":"","zh_ai":"Minecraft：AnimalX仓鼠与小宠物","zh_human":"","zh":"Minecraft：AnimalX仓鼠与小宠物","status":"ai"}
+{"id":"eJp2Ja1m","en":"creeper timer","zh_draft":"","zh_ai":"爬行者计时器","zh_human":"","zh":"爬行者计时器","status":"ai"}
+{"id":"h9IS9uJI","en":"Mitama's Config Lib","zh_draft":"","zh_ai":"御魂配置库","zh_human":"","zh":"御魂配置库","status":"ai"}
+{"id":"jCZ50CZf","en":"DDS Tweak","zh_draft":"","zh_ai":"DDS微调","zh_human":"","zh":"DDS微调","status":"ai"}
+{"id":"jMFwrKze","en":"SkyRofls' Writing","zh_draft":"","zh_ai":"SkyRofls的写作","zh_human":"","zh":"SkyRofls的写作","status":"ai"}
+{"id":"pXT7GdDo","en":"Warium Dynamic Lights","zh_draft":"","zh_ai":"Warium动态光照","zh_human":"","zh":"Warium动态光照","status":"ai"}
+{"id":"r1nMEABI","en":"Salvage Fishing Minigame","zh_draft":"","zh_ai":"回收钓鱼小游戏","zh_human":"","zh":"回收钓鱼小游戏","status":"ai"}
+{"id":"todu89Ph","en":"Unbound Structure Blocks","zh_draft":"","zh_ai":"未绑定结构方块","zh_human":"","zh":"未绑定结构方块","status":"ai"}
+{"id":"2RQxj9h9","en":"1867 Small Fixes","zh_draft":"","zh_ai":"1867小修复","zh_human":"","zh":"1867小修复","status":"ai"}
+{"id":"454ke5ln","en":"Orva Alarms and Sirens","zh_draft":"","zh_ai":"Orva警报和警报器","zh_human":"","zh":"Orva警报和警报器","status":"ai"}
+{"id":"7Yeha5C0","en":"Maid-TaCZ Guns Balance Adjustments Fix","zh_draft":"","zh_ai":"Maid-TaCZ枪械平衡调整修复","zh_human":"","zh":"Maid-TaCZ枪械平衡调整修复","status":"ai"}
+{"id":"AGvTEqZI","en":"Auto-Drink Ominous Bottles","zh_draft":"","zh_ai":"自动饮用不祥瓶子","zh_human":"","zh":"自动饮用不祥瓶子","status":"ai"}
+{"id":"ArXm3Sho","en":"Container crafting","zh_draft":"","zh_ai":"容器合成","zh_human":"","zh":"容器合成","status":"ai"}
+{"id":"EpNDDMUX","en":"Yappin' Heads","zh_draft":"","zh_ai":"Yappin'头部","zh_human":"","zh":"Yappin'头部","status":"ai"}
+{"id":"EsBqX5O4","en":"Just some difficults","zh_draft":"","zh_ai":"一些困难","zh_human":"","zh":"一些困难","status":"ai"}
+{"id":"HB3LFpwr","en":"PBREditorX","zh_draft":"","zh_ai":"PBREditorX","zh_human":"","zh":"PBREditorX","status":"ai"}
+{"id":"LXRnqh7G","en":"Infimeat","zh_draft":"","zh_ai":"Infimeat","zh_human":"","zh":"Infimeat","status":"ai"}
+{"id":"O3HbGZIk","en":"Reel Matcha","zh_draft":"","zh_ai":"卷曲抹茶","zh_human":"","zh":"卷曲抹茶","status":"ai"}
+{"id":"Q5jcQKHr","en":"Axe down trees properly","zh_draft":"","zh_ai":"正确砍倒树木","zh_human":"","zh":"正确砍倒树木","status":"ai"}
+{"id":"QGyj914r","en":"More maces","zh_draft":"","zh_ai":"更多战锤","zh_human":"","zh":"更多战锤","status":"ai"}
+{"id":"X7YbzZa1","en":"Create: Dismantle","zh_draft":"","zh_ai":"创建：拆解","zh_human":"","zh":"创建：拆解","status":"ai"}
+{"id":"YgshU1KH","en":"Experience Emerald","zh_draft":"","zh_ai":"经验绿宝石","zh_human":"","zh":"经验绿宝石","status":"ai"}
+{"id":"ZEZA4aZ0","en":"Wool to String – Craft String from Wool","zh_draft":"","zh_ai":"羊毛变线 - 从羊毛制作线绳","zh_human":"","zh":"羊毛变线 - 从羊毛制作线绳","status":"ai"}
+{"id":"fxuej96Z","en":"Donation Notification","zh_draft":"","zh_ai":"捐赠通知","zh_human":"","zh":"捐赠通知","status":"ai"}
+{"id":"jkZjhVyh","en":"HerdStead","zh_draft":"","zh_ai":"牧群之地","zh_human":"","zh":"牧群之地","status":"ai"}
+{"id":"kJvzqfGk","en":"Bubble Trail","zh_draft":"","zh_ai":"气泡轨迹","zh_human":"","zh":"气泡轨迹","status":"ai"}
+{"id":"m7bOsnuL","en":"A Bunch Of Totems","zh_draft":"","zh_ai":"一束图腾","zh_human":"","zh":"一束图腾","status":"ai"}
+{"id":"pwAvAcJT","en":"Svelto","zh_draft":"","zh_ai":"Svelto","zh_human":"","zh":"Svelto","status":"ai"}
+{"id":"vVKafBWr","en":"Shimmy10's Container Tools","zh_draft":"","zh_ai":"Shimmy10的容器工具","zh_human":"","zh":"Shimmy10的容器工具","status":"ai"}
+{"id":"yaEUXvti","en":"Slashblade Murasame:Refabricated","zh_draft":"","zh_ai":"Slashblade村正：重制版","zh_human":"","zh":"Slashblade村正：重制版","status":"ai"}
+{"id":"49LBBz7K","en":"Transportation Rethought","zh_draft":"","zh_ai":"重新思考的运输系统","zh_human":"","zh":"重新思考的运输系统","status":"ai"}
+{"id":"6LmxXOkK","en":"Sandstorms Ultimate","zh_draft":"","zh_ai":"沙尘暴终极版","zh_human":"","zh":"沙尘暴终极版","status":"ai"}
+{"id":"8sXIZCcW","en":"Quick Hotbar Switch","zh_draft":"","zh_ai":"快速热键切换","zh_human":"","zh":"快速热键切换","status":"ai"}
+{"id":"9TeLtlIk","en":"Bamboo Spreads","zh_draft":"","zh_ai":"竹子蔓延","zh_human":"","zh":"竹子蔓延","status":"ai"}
+{"id":"CXnjEfvB","en":"MineFortress + Aeronautics Compat","zh_draft":"","zh_ai":"要塞堡垒 + 航空学兼容","zh_human":"","zh":"要塞堡垒 + 航空学兼容","status":"ai"}
+{"id":"D02MiRWG","en":"MismatchedLeggings","zh_draft":"","zh_ai":"不匹配的护腿","zh_human":"","zh":"不匹配的护腿","status":"ai"}
+{"id":"DScrOQLe","en":"Farmstead Feast Plugin","zh_draft":"","zh_ai":"农场盛宴插件","zh_human":"","zh":"农场盛宴插件","status":"ai"}
+{"id":"F9pHla6C","en":"No More Bats","zh_draft":"","zh_ai":"不再有蝙蝠","zh_human":"","zh":"不再有蝙蝠","status":"ai"}
+{"id":"FCTWePkR","en":"Solis","zh_draft":"","zh_ai":"索利斯","zh_human":"","zh":"索利斯","status":"ai"}
+{"id":"HiQfsWeT","en":"The Automaton Age","zh_draft":"","zh_ai":"自动机时代","zh_human":"","zh":"自动机时代","status":"ai"}
+{"id":"IM5cm31z","en":"Quilted Covers","zh_draft":"","zh_ai":"被子覆盖","zh_human":"","zh":"被子覆盖","status":"ai"}
+{"id":"IOpeX49e","en":"Hitboxes","zh_draft":"","zh_ai":"碰撞盒","zh_human":"","zh":"碰撞盒","status":"ai"}
+{"id":"Meenay28","en":"More Beautiful Torches: Biomes O' Plenty","zh_draft":"","zh_ai":"更美丽的火炬：丰富的生物群系","zh_human":"","zh":"更美丽的火炬：丰富的生物群系","status":"ai"}
+{"id":"NgGX2vEX","en":"Minester Jam","zh_draft":"","zh_ai":"Minester Jam","zh_human":"","zh":"Minester Jam","status":"ai"}
+{"id":"O7q551F0","en":"Mekanism Community Edition: Nuclear","zh_draft":"","zh_ai":"Mekanism社区版：核能","zh_human":"","zh":"Mekanism社区版：核能","status":"ai"}
+{"id":"PtTwLIbl","en":"Basic Sentry Guns","zh_draft":"","zh_ai":"基本哨兵枪","zh_human":"","zh":"基本哨兵枪","status":"ai"}
+{"id":"R9cjiIpw","en":"Easy Skyblock Island","zh_draft":"","zh_ai":"简易天空岛","zh_human":"","zh":"简易天空岛","status":"ai"}
+{"id":"Rapb9Am4","en":"Dappled Moss","zh_draft":"","zh_ai":"斑驳苔藓","zh_human":"","zh":"斑驳苔藓","status":"ai"}
+{"id":"TblWo8YM","en":"Musicplayer Fabric/Neoforge","zh_draft":"","zh_ai":"音乐播放器 Fabric/Neoforge","zh_human":"","zh":"音乐播放器 Fabric/Neoforge","status":"ai"}
+{"id":"UFmtWO2P","en":"Lattice Web Addon (Unofficial)","zh_draft":"","zh_ai":"格子网插件（非官方）","zh_human":"","zh":"格子网插件（非官方）","status":"ai"}
+{"id":"Ur5RTuLi","en":"SpearCooldown","zh_draft":"","zh_ai":"矛冷却时间","zh_human":"","zh":"矛冷却时间","status":"ai"}
+{"id":"W07Wj9yV","en":"Custom Mob Targets","zh_draft":"","zh_ai":"自定义怪物目标","zh_human":"","zh":"自定义怪物目标","status":"ai"}
+{"id":"WkEkALRt","en":"Unknown man","zh_draft":"","zh_ai":"未知男子","zh_human":"","zh":"未知男子","status":"ai"}
+{"id":"YJxVjVDi","en":"Sleep Across Dimensions","zh_draft":"","zh_ai":"穿越维度睡眠","zh_human":"","zh":"穿越维度睡眠","status":"ai"}
+{"id":"bjB2ejRQ","en":"MCPvP TierTagger","zh_draft":"","zh_ai":"MCPvP等级标签器","zh_human":"","zh":"MCPvP等级标签器","status":"ai"}
+{"id":"d6aoJGNz","en":"Networked Storage Plus","zh_draft":"","zh_ai":"网络存储增强版","zh_human":"","zh":"网络存储增强版","status":"ai"}
+{"id":"e60m1tbr","en":"Signery Mod","zh_draft":"","zh_ai":"Signery模组","zh_human":"","zh":"Signery模组","status":"ai"}
+{"id":"ejWNawUM","en":"Create: Ropeways","zh_draft":"","zh_ai":"Create：索道","zh_human":"","zh":"Create：索道","status":"ai"}
+{"id":"fwLnNfHB","en":"NPC Assembler: FTB Addon","zh_draft":"","zh_ai":"NPC组装器：FTB插件","zh_human":"","zh":"NPC组装器：FTB插件","status":"ai"}
+{"id":"hWalPQNL","en":"Cloaky","zh_draft":"","zh_ai":"隐形","zh_human":"","zh":"隐形","status":"ai"}
+{"id":"hqCDYVLs","en":"No More Leaf Litter","zh_draft":"","zh_ai":"不再有落叶","zh_human":"","zh":"不再有落叶","status":"ai"}
+{"id":"jDT849gS","en":"Nine Challenges","zh_draft":"","zh_ai":"九大挑战","zh_human":"","zh":"九大挑战","status":"ai"}
+{"id":"lqy9T8k2","en":"Mod Menu for RD","zh_draft":"","zh_ai":"模组菜单拓展","zh_human":"","zh":"模组菜单拓展","status":"ai"}
+{"id":"n5yZ4f2g","en":"Disc FX","zh_draft":"","zh_ai":"唱片特效","zh_human":"","zh":"唱片特效","status":"ai"}
+{"id":"ni2LKwBG","en":"Vanish","zh_draft":"","zh_ai":"隐身","zh_human":"","zh":"隐身","status":"ai"}
+{"id":"o71fPBVx","en":"Trident Reborn","zh_draft":"","zh_ai":"三叉戟重生","zh_human":"","zh":"三叉戟重生","status":"ai"}
+{"id":"r928idwA","en":"Cape switcher","zh_draft":"","zh_ai":"披风切换","zh_human":"","zh":"披风切换","status":"ai"}
+{"id":"s4woCbK7","en":"[ITV1] SBW: Civilian Pack","zh_draft":"","zh_ai":"SBW平民包","zh_human":"","zh":"SBW平民包","status":"ai"}
+{"id":"tHkYhcgo","en":"ONYX Armor Status","zh_draft":"","zh_ai":"黑玛瑙装备状态","zh_human":"","zh":"黑玛瑙装备状态","status":"ai"}
+{"id":"tyb36CVH","en":"Teyvat's Equipment","zh_draft":"","zh_ai":"提瓦特装备","zh_human":"","zh":"提瓦特装备","status":"ai"}
+{"id":"urYhAB6H","en":"Forgive Me Death","zh_draft":"","zh_ai":"死亡宽恕","zh_human":"","zh":"死亡宽恕","status":"ai"}
+{"id":"vfucrs22","en":"Skeleton AI Backport","zh_draft":"","zh_ai":"骷髅AI移植","zh_human":"","zh":"骷髅AI移植","status":"ai"}
+{"id":"yVMzf6hg","en":"KeySense","zh_draft":"","zh_ai":"按键显示","zh_human":"","zh":"按键显示","status":"ai"}
+{"id":"1J9ZoElP","en":"Archer's Layered Armor","zh_draft":"","zh_ai":"弓箭手分层盔甲","zh_human":"","zh":"弓箭手分层盔甲","status":"ai"}
+{"id":"3NEeslGz","en":"Keep Attack!","zh_draft":"","zh_ai":"保持攻击","zh_human":"","zh":"保持攻击","status":"ai"}
+{"id":"7A9o1cOK","en":"Let My Display Sleep!","zh_draft":"","zh_ai":"保持显示器休眠","zh_human":"","zh":"保持显示器休眠","status":"ai"}
+{"id":"7KXZMHFP","en":"Create: Big [[shot]]","zh_draft":"","zh_ai":"机械动力巨炮","zh_human":"","zh":"机械动力巨炮","status":"ai"}
+{"id":"87UFxAlq","en":"Custom Tunes","zh_draft":"","zh_ai":"自定义音乐","zh_human":"","zh":"自定义音乐","status":"ai"}
+{"id":"9zbMGonD","en":"Mob Heads 3D","zh_draft":"","zh_ai":"立体生物头颅","zh_human":"","zh":"立体生物头颅","status":"ai"}
+{"id":"D4eWFzcz","en":"cartable command block","zh_draft":"","zh_ai":"可合成命令方块","zh_human":"","zh":"可合成命令方块","status":"ai"}
+{"id":"DDkOS8RN","en":"Taxman(REPO)","zh_draft":"","zh_ai":"收税人","zh_human":"","zh":"收税人","status":"ai"}
+{"id":"DyLUsyED","en":"Aether Ore Fossilmon Addon","zh_draft":"","zh_ai":"天境矿石化石宝联动","zh_human":"","zh":"天境矿石化石宝联动","status":"ai"}
+{"id":"FLObwwfG","en":"QuickStart","zh_draft":"","zh_ai":"快速启动","zh_human":"","zh":"快速启动","status":"ai"}
+{"id":"FnJwoI93","en":"Webcam Relay","zh_draft":"","zh_ai":"网络摄像头中继","zh_human":"","zh":"网络摄像头中继","status":"ai"}
+{"id":"GLcwWOBu","en":"More Paper Recipes","zh_draft":"","zh_ai":"更多纸张配方","zh_human":"","zh":"更多纸张配方","status":"ai"}
+{"id":"GkPX55TT","en":"On Join Health Fix","zh_draft":"","zh_ai":"进服生命值修复","zh_human":"","zh":"进服生命值修复","status":"ai"}
+{"id":"GxUcPDYt","en":"Create: Glow Belts","zh_draft":"","zh_ai":"机械动力发光腰带","zh_human":"","zh":"机械动力发光腰带","status":"ai"}
+{"id":"IcDZ2IJj","en":"AnchorUI","zh_draft":"","zh_ai":"锚点UI","zh_human":"","zh":"锚点UI","status":"ai"}
+{"id":"LWL5rbsE","en":"The Boon of the Elder Tree","zh_draft":"","zh_ai":"远古之树的恩赐","zh_human":"","zh":"远古之树的恩赐","status":"ai"}
+{"id":"MqqZjZ2v","en":"Confluence: Anvil Craft","zh_draft":"","zh_ai":"铁砧工艺交汇","zh_human":"","zh":"铁砧工艺交汇","status":"ai"}
+{"id":"SdFnQO3H","en":"SpleefMod","zh_draft":"","zh_ai":"掘一死战","zh_human":"","zh":"掘一死战","status":"ai"}
+{"id":"SqasqvkI","en":"Sulfur Sides","zh_draft":"","zh_ai":"硫磺之边","zh_human":"","zh":"硫磺之边","status":"ai"}
+{"id":"T4qwxne8","en":"Minecraft but everyone is Jason Duval (GTA 6)","zh_draft":"","zh_ai":"全员杰森","zh_human":"","zh":"全员杰森","status":"ai"}
+{"id":"UQWLlDuC","en":"Cheap TNT","zh_draft":"","zh_ai":"廉价TNT","zh_human":"","zh":"廉价TNT","status":"ai"}
+{"id":"WxbltRme","en":"Create: Lost Cities Subways","zh_draft":"","zh_ai":"机械动力失落城市地铁","zh_human":"","zh":"机械动力失落城市地铁","status":"ai"}
+{"id":"XoZ0SZW7","en":"Kaleidoscope Startale","zh_draft":"","zh_ai":"万花筒星之轨迹","zh_human":"","zh":"万花筒星之轨迹","status":"ai"}
+{"id":"Zg98LIGR","en":"Zero Realism","zh_draft":"","zh_ai":"零度真实","zh_human":"","zh":"零度真实","status":"ai"}
+{"id":"b5yFM86j","en":"Feelback Hud","zh_draft":"","zh_ai":"震动反馈HUD","zh_human":"","zh":"震动反馈HUD","status":"ai"}
+{"id":"bjNsmjrd","en":"livinggrass","zh_draft":"","zh_ai":"活跃草方块","zh_human":"","zh":"活跃草方块","status":"ai"}
+{"id":"cJzzEVBs","en":"Snow Golems Beta","zh_draft":"","zh_ai":"测试版雪傀儡","zh_human":"","zh":"测试版雪傀儡","status":"ai"}
+{"id":"cz3tPZIx","en":"CoalXray","zh_draft":"","zh_ai":"煤炭透视","zh_human":"","zh":"煤炭透视","status":"ai"}
+{"id":"doDfe0M1","en":"Undead Party","zh_draft":"","zh_ai":"亡灵派对","zh_human":"","zh":"亡灵派对","status":"ai"}
+{"id":"eIKIodMV","en":"Create:PowerTrain","zh_draft":"","zh_ai":"机械动力：传动","zh_human":"","zh":"机械动力：传动","status":"ai"}
+{"id":"eUk4aLBW","en":"Ceratosaurus","zh_draft":"","zh_ai":"角鼻龙","zh_human":"","zh":"角鼻龙","status":"ai"}
+{"id":"ezo3hYV6","en":"Creeper Patch","zh_draft":"","zh_ai":"苦力怕修复","zh_human":"","zh":"苦力怕修复","status":"ai"}
+{"id":"huCehRKL","en":"Bungou Stray Dogs Mod","zh_draft":"","zh_ai":"文豪野犬","zh_human":"","zh":"文豪野犬","status":"ai"}
+{"id":"iFFnumAH","en":"Epic Fight x Better Lock On: Movement & Camera Fixes","zh_draft":"","zh_ai":"史诗战斗与锁定联动","zh_human":"","zh":"史诗战斗与锁定联动","status":"ai"}
+{"id":"irkZ89Os","en":"Dragon Fireball Backport","zh_draft":"","zh_ai":"龙息火球回溯","zh_human":"","zh":"龙息火球回溯","status":"ai"}
+{"id":"jSzqBEnA","en":"Refurbished Electricity","zh_draft":"","zh_ai":"重制电力","zh_human":"","zh":"重制电力","status":"ai"}
+{"id":"jpN7N3I5","en":"Seal Depot","zh_draft":"","zh_ai":"海豹仓库","zh_human":"","zh":"海豹仓库","status":"ai"}
+{"id":"jznuBPOj","en":"Dungeons2","zh_draft":"","zh_ai":"地牢2","zh_human":"","zh":"地牢2","status":"ai"}
+{"id":"kqPBWT6K","en":"LootLog HUD","zh_draft":"","zh_ai":"战利品日志显示","zh_human":"","zh":"战利品日志显示","status":"ai"}
+{"id":"m24nY7g4","en":"Traces of the Fallen","zh_draft":"","zh_ai":"陨落者的足迹","zh_human":"","zh":"陨落者的足迹","status":"ai"}
+{"id":"mbOY8yzP","en":"Instant Kill Command","zh_draft":"","zh_ai":"秒杀指令","zh_human":"","zh":"秒杀指令","status":"ai"}
+{"id":"mqVz3qpQ","en":"Sheep Sculptor","zh_draft":"","zh_ai":"绵羊雕刻师","zh_human":"","zh":"绵羊雕刻师","status":"ai"}
+{"id":"nYdrwxiz","en":"Capybaras!","zh_draft":"","zh_ai":"水豚","zh_human":"","zh":"水豚","status":"ai"}
+{"id":"r2XXI3oz","en":"Purrprise Box","zh_draft":"","zh_ai":"猫咪惊喜盒","zh_human":"","zh":"猫咪惊喜盒","status":"ai"}
+{"id":"w53epdUe","en":"Extended Build Height","zh_draft":"","zh_ai":"扩展建筑高度","zh_human":"","zh":"扩展建筑高度","status":"ai"}
+{"id":"xjRslAgc","en":"Old Recipes Upgraded","zh_draft":"","zh_ai":"旧配方升级","zh_human":"","zh":"旧配方升级","status":"ai"}
+{"id":"y8N7DkhH","en":"Chicken Jockey Bombs","zh_draft":"","zh_ai":"小鸡骑士炸弹","zh_human":"","zh":"小鸡骑士炸弹","status":"ai"}
+{"id":"ypiMhiOo","en":"Korevix's Better Recipes","zh_draft":"","zh_ai":"更好合成配方","zh_human":"","zh":"更好合成配方","status":"ai"}
+{"id":"z1zb2Tkt","en":"Map Hold","zh_draft":"","zh_ai":"地图持有","zh_human":"","zh":"地图持有","status":"ai"}
+{"id":"4ZeYoAmb","en":"PerfHarmony","zh_draft":"","zh_ai":"性能和谐","zh_human":"","zh":"性能和谐","status":"ai"}
+{"id":"4r4lGINu","en":"Explosions After Death","zh_draft":"","zh_ai":"死后爆炸","zh_human":"","zh":"死后爆炸","status":"ai"}
+{"id":"8dybplLh","en":"Fachwerk - Dynamic Beams","zh_draft":"","zh_ai":"半木结构动态梁","zh_human":"","zh":"半木结构动态梁","status":"ai"}
+{"id":"9xIQ4KoD","en":"DragDropLists","zh_draft":"","zh_ai":"拖拽列表","zh_human":"","zh":"拖拽列表","status":"ai"}
+{"id":"Af9gjAHt","en":"Shadow Torch","zh_draft":"","zh_ai":"暗影火把","zh_human":"","zh":"暗影火把","status":"ai"}
+{"id":"C8omwQ8T","en":"PickupFilter","zh_draft":"","zh_ai":"拾取过滤","zh_human":"","zh":"拾取过滤","status":"ai"}
+{"id":"EdtgRD9F","en":"Quark: RotN Edition","zh_draft":"","zh_ai":"夸克整合包版","zh_human":"","zh":"夸克整合包版","status":"ai"}
+{"id":"FnmGoUH4","en":"Nitwitch","zh_draft":"","zh_ai":"傻子村民","zh_human":"","zh":"傻子村民","status":"ai"}
+{"id":"GmWRvPxg","en":"WynnillaHelper","zh_draft":"","zh_ai":"原生辅助","zh_human":"","zh":"原生辅助","status":"ai"}
+{"id":"Jy4N0e53","en":"Metallum: Lead & Silver","zh_draft":"","zh_ai":"金属：铅与银","zh_human":"","zh":"金属：铅与银","status":"ai"}
+{"id":"LE3FZGVS","en":"Luxium: Let there be light","zh_draft":"","zh_ai":"勒克修姆：要有光","zh_human":"","zh":"勒克修姆：要有光","status":"ai"}
+{"id":"MFvorrzR","en":"Snap Tapz","zh_draft":"","zh_ai":"快速轻击","zh_human":"","zh":"快速轻击","status":"ai"}
+{"id":"NuXblMqO","en":"Fear of Dark","zh_draft":"","zh_ai":"黑暗恐惧","zh_human":"","zh":"黑暗恐惧","status":"ai"}
+{"id":"OgYT0wxq","en":"No Additional Repair Cost - Anvil","zh_draft":"","zh_ai":"铁砧无额外修复费用","zh_human":"","zh":"铁砧无额外修复费用","status":"ai"}
+{"id":"R9vcFMRW","en":"Cooldown Clock","zh_draft":"","zh_ai":"冷却时钟","zh_human":"","zh":"冷却时钟","status":"ai"}
+{"id":"RPAJ5etQ","en":"AE Upgrade Tree","zh_draft":"","zh_ai":"应用能源升级树","zh_human":"","zh":"应用能源升级树","status":"ai"}
+{"id":"SGI06X19","en":"Bedrock Breakers","zh_draft":"","zh_ai":"基岩破坏者","zh_human":"","zh":"基岩破坏者","status":"ai"}
+{"id":"U56DpFS9","en":"DDRVPCore","zh_draft":"","zh_ai":"核心组件","zh_human":"","zh":"核心组件","status":"ai"}
+{"id":"UAxoh0y6","en":"Bundle Unload","zh_draft":"","zh_ai":"收纳袋卸载","zh_human":"","zh":"收纳袋卸载","status":"ai"}
+{"id":"WWvipfym","en":"Artemis' Core","zh_draft":"","zh_ai":"阿尔忒弥斯核心","zh_human":"","zh":"阿尔忒弥斯核心","status":"ai"}
+{"id":"bNu0QUnD","en":"Water Caustics","zh_draft":"","zh_ai":"水面焦散","zh_human":"","zh":"水面焦散","status":"ai"}
+{"id":"faSHvPyr","en":"Nostalgia","zh_draft":"","zh_ai":"怀旧","zh_human":"","zh":"怀旧","status":"ai"}
+{"id":"ffOPvk8C","en":"ScoreCounter","zh_draft":"","zh_ai":"分数计数器","zh_human":"","zh":"分数计数器","status":"ai"}
+{"id":"iNG5Wd2J","en":"Classic Squid Spawning","zh_draft":"","zh_ai":"经典乌贼生成","zh_human":"","zh":"经典乌贼生成","status":"ai"}
+{"id":"iP8mkQgY","en":"Night's Villager Utils","zh_draft":"","zh_ai":"夜间村民工具","zh_human":"","zh":"夜间村民工具","status":"ai"}
+{"id":"iTmOfsA3","en":"NPC Assembler: Cobblemon Addon","zh_draft":"","zh_ai":"NPC组装机宝可梦附属","zh_human":"","zh":"NPC组装机宝可梦附属","status":"ai"}
+{"id":"jChE6nsL","en":"Empty Hand","zh_draft":"","zh_ai":"空手","zh_human":"","zh":"空手","status":"ai"}
+{"id":"lS2TuuJW","en":"Xaero's Waypoint Commands","zh_draft":"","zh_ai":"Xaero小地图航点指令","zh_human":"","zh":"Xaero小地图航点指令","status":"ai"}
+{"id":"mBdsXfN6","en":"Kaleidoscope Orchard","zh_draft":"","zh_ai":"万花筒果园","zh_human":"","zh":"万花筒果园","status":"ai"}
+{"id":"mra03ZT1","en":"Slate Config","zh_draft":"","zh_ai":"石板配置","zh_human":"","zh":"石板配置","status":"ai"}
+{"id":"pjcFmhAI","en":"AFK Shots","zh_draft":"","zh_ai":"挂机截图","zh_human":"","zh":"挂机截图","status":"ai"}
+{"id":"shGFBUZr","en":"Realistic Fish","zh_draft":"","zh_ai":"真实鱼类","zh_human":"","zh":"真实鱼类","status":"ai"}
+{"id":"wQXwtnzI","en":"THE ROOMS (Horror)","zh_draft":"","zh_ai":"迷室恐怖","zh_human":"","zh":"迷室恐怖","status":"ai"}
+{"id":"xQpFdICH","en":"Simply World Selection","zh_draft":"","zh_ai":"简易世界选择","zh_human":"","zh":"简易世界选择","status":"ai"}
+{"id":"zMY8pJ9f","en":"Nephra","zh_draft":"","zh_ai":"内弗拉","zh_human":"","zh":"内弗拉","status":"ai"}
+{"id":"OHj8OZZy","en":"Assembler Core","zh_draft":"","zh_ai":"组装核心","zh_human":"","zh":"组装核心","status":"ai"}
+{"id":"hhfEEkDv","en":"Cobblemon Cities & Structures - PokeBadges Compat","zh_draft":"","zh_ai":"宝可梦城市与结构宝可梦徽章兼容","zh_human":"","zh":"宝可梦城市与结构宝可梦徽章兼容","status":"ai"}

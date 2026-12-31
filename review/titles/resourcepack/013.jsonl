@@ -1793,29 +1793,29 @@
 {"id":"YJS4xkX9","en":"Cute Axolotl Boats","zh_draft":"","zh_ai":"可爱的蝾螈船","zh_human":"","zh":"可爱的蝾螈船","status":"ai"}
 {"id":"hEWWa6xR","en":"New and Cute Trains","zh_draft":"","zh_ai":"新潮可爱的火车","zh_human":"","zh":"新潮可爱的火车","status":"ai"}
 {"id":"zn0WhOZT","en":"Beds to Hammocks","zh_draft":"","zh_ai":"床到吊床","zh_human":"","zh":"床到吊床","status":"ai"}
-{"id":"9bzk4zsm","en":"Red Glint Enchants","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oBpGU9iz","en":"[MTR] French Infrastructure","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CZpVEL2M","en":"transparent water","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"x5rCODq0","en":"transparent lava","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"QmWsRiRB","en":"Connected Glass / Ores - Minecraft Rust edition","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bZ2fUD1z","en":"Αίμα Shard","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wlCZqurE","en":"Renilla","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"4E431mvM","en":"Green Heart","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Q6XDZsm5","en":"Turtle Hearts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"wqTlrMZ3","en":"KiddingOverlay","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"MrHwRiif","en":"Mo'Dyed Blocks x Bare Bones","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mxCged45","en":"CwF for combat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nZrBAmKa","en":"Farmstead Feast RP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uzJ829Iy","en":"oldpotions","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9ANJrdvL","en":"Blue Heart","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"B0jlV1no","en":"Haybale String Changer","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CZepQsQF","en":"Voidhead | Wynncraft Outer Void Pack (Resource-Lite)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Ch04Eswa","en":"Tools & Weapons Overhaul","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"MW0atpg7","en":"[MTR] ADL Enviro500 Bus Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Oxy8LwGy","en":"Soulely Blue","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"PCq4HZQr","en":"noLeek","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kYgY3UBZ","en":"Bungou Stray Dogs Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lUIG3Q0D","en":"one piece gum gum fruit","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"mbTbZCkw","en":"Accurate Inventory Slot","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xpdgm95h","en":"Mahiru Totem of Undying","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3Mq0sry2","en":"Fusion","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"9bzk4zsm","en":"Red Glint Enchants","zh_draft":"","zh_ai":"红色附魔闪光","zh_human":"","zh":"红色附魔闪光","status":"ai"}
+{"id":"oBpGU9iz","en":"[MTR] French Infrastructure","zh_draft":"","zh_ai":"MTR法国基础设施","zh_human":"","zh":"MTR法国基础设施","status":"ai"}
+{"id":"CZpVEL2M","en":"transparent water","zh_draft":"","zh_ai":"透明水","zh_human":"","zh":"透明水","status":"ai"}
+{"id":"x5rCODq0","en":"transparent lava","zh_draft":"","zh_ai":"透明岩浆","zh_human":"","zh":"透明岩浆","status":"ai"}
+{"id":"QmWsRiRB","en":"Connected Glass / Ores - Minecraft Rust edition","zh_draft":"","zh_ai":"连纹玻璃与矿石生存版","zh_human":"","zh":"连纹玻璃与矿石生存版","status":"ai"}
+{"id":"bZ2fUD1z","en":"Αίμα Shard","zh_draft":"","zh_ai":"血之碎片","zh_human":"","zh":"血之碎片","status":"ai"}
+{"id":"wlCZqurE","en":"Renilla","zh_draft":"","zh_ai":"雷尼拉","zh_human":"","zh":"雷尼拉","status":"ai"}
+{"id":"4E431mvM","en":"Green Heart","zh_draft":"","zh_ai":"绿心","zh_human":"","zh":"绿心","status":"ai"}
+{"id":"Q6XDZsm5","en":"Turtle Hearts","zh_draft":"","zh_ai":"海龟之心","zh_human":"","zh":"海龟之心","status":"ai"}
+{"id":"wqTlrMZ3","en":"KiddingOverlay","zh_draft":"","zh_ai":"玩笑覆盖层","zh_human":"","zh":"玩笑覆盖层","status":"ai"}
+{"id":"MrHwRiif","en":"Mo'Dyed Blocks x Bare Bones","zh_draft":"","zh_ai":"更多染色方块与素描材质兼容","zh_human":"","zh":"更多染色方块与素描材质兼容","status":"ai"}
+{"id":"mxCged45","en":"CwF for combat","zh_draft":"","zh_ai":"战斗连接玻璃","zh_human":"","zh":"战斗连接玻璃","status":"ai"}
+{"id":"nZrBAmKa","en":"Farmstead Feast RP","zh_draft":"","zh_ai":"农庄盛宴材质包","zh_human":"","zh":"农庄盛宴材质包","status":"ai"}
+{"id":"uzJ829Iy","en":"oldpotions","zh_draft":"","zh_ai":"旧版药水","zh_human":"","zh":"旧版药水","status":"ai"}
+{"id":"9ANJrdvL","en":"Blue Heart","zh_draft":"","zh_ai":"蓝心","zh_human":"","zh":"蓝心","status":"ai"}
+{"id":"B0jlV1no","en":"Haybale String Changer","zh_draft":"","zh_ai":"干草捆绳索更改器","zh_human":"","zh":"干草捆绳索更改器","status":"ai"}
+{"id":"CZepQsQF","en":"Voidhead | Wynncraft Outer Void Pack (Resource-Lite)","zh_draft":"","zh_ai":"虚空之头永恒服外虚空资源包","zh_human":"","zh":"虚空之头永恒服外虚空资源包","status":"ai"}
+{"id":"Ch04Eswa","en":"Tools & Weapons Overhaul","zh_draft":"","zh_ai":"工具与武器重制","zh_human":"","zh":"工具与武器重制","status":"ai"}
+{"id":"MW0atpg7","en":"[MTR] ADL Enviro500 Bus Pack","zh_draft":"","zh_ai":"MTR 亚历山大丹尼士E500巴士包","zh_human":"","zh":"MTR 亚历山大丹尼士E500巴士包","status":"ai"}
+{"id":"Oxy8LwGy","en":"Soulely Blue","zh_draft":"","zh_ai":"纯粹蔚蓝","zh_human":"","zh":"纯粹蔚蓝","status":"ai"}
+{"id":"PCq4HZQr","en":"noLeek","zh_draft":"","zh_ai":"防泄密","zh_human":"","zh":"防泄密","status":"ai"}
+{"id":"kYgY3UBZ","en":"Bungou Stray Dogs Pack","zh_draft":"","zh_ai":"文豪野犬包","zh_human":"","zh":"文豪野犬包","status":"ai"}
+{"id":"lUIG3Q0D","en":"one piece gum gum fruit","zh_draft":"","zh_ai":"海贼王橡胶果实","zh_human":"","zh":"海贼王橡胶果实","status":"ai"}
+{"id":"mbTbZCkw","en":"Accurate Inventory Slot","zh_draft":"","zh_ai":"精确物品栏槽位","zh_human":"","zh":"精确物品栏槽位","status":"ai"}
+{"id":"xpdgm95h","en":"Mahiru Totem of Undying","zh_draft":"","zh_ai":"真昼不死图腾","zh_human":"","zh":"真昼不死图腾","status":"ai"}
+{"id":"3Mq0sry2","en":"Fusion","zh_draft":"","zh_ai":"融合连接","zh_human":"","zh":"融合连接","status":"ai"}
