@@ -1819,17 +1819,17 @@
 {"id":"mbTbZCkw","en":"Accurate Inventory Slot","zh_draft":"","zh_ai":"精确物品栏槽位","zh_human":"","zh":"精确物品栏槽位","status":"ai"}
 {"id":"xpdgm95h","en":"Mahiru Totem of Undying","zh_draft":"","zh_ai":"真昼不死图腾","zh_human":"","zh":"真昼不死图腾","status":"ai"}
 {"id":"3Mq0sry2","en":"Fusion","zh_draft":"","zh_ai":"融合连接","zh_human":"","zh":"融合连接","status":"ai"}
-{"id":"oaXlWlSX","en":"Saturated Grass","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qw7LNtJU","en":"Christmas Dweller – Brazilian Portuguese Dub","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AOCxkPQk","en":"Simply 3D Items","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nLQQuwYJ","en":"ChristmasUI","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ucobrizO","en":"The Very Red Lytra!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"73q1qsEN","en":"Anti-Block Rotations","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"N4Rt6783","en":"AM LIMITLESS","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"zOyZCSSc","en":"Baby chicken totem with hat","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"2DT6Lmq6","en":"Wind Charge Counter","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CLfgeqOT","en":"AnimSource","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"TqpFxTSr","en":"Brown Pearls","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"oaXlWlSX","en":"Saturated Grass","zh_draft":"","zh_ai":"饱和草","zh_human":"","zh":"饱和草","status":"ai"}
+{"id":"qw7LNtJU","en":"Christmas Dweller – Brazilian Portuguese Dub","zh_draft":"","zh_ai":"圣诞居民 – 巴西葡萄牙语配音","zh_human":"","zh":"圣诞居民 – 巴西葡萄牙语配音","status":"ai"}
+{"id":"AOCxkPQk","en":"Simply 3D Items","zh_draft":"","zh_ai":"简单3D物品","zh_human":"","zh":"简单3D物品","status":"ai"}
+{"id":"nLQQuwYJ","en":"ChristmasUI","zh_draft":"","zh_ai":"圣诞UI","zh_human":"","zh":"圣诞UI","status":"ai"}
+{"id":"ucobrizO","en":"The Very Red Lytra!","zh_draft":"","zh_ai":"非常红的Lytra！","zh_human":"","zh":"非常红的Lytra！","status":"ai"}
+{"id":"73q1qsEN","en":"Anti-Block Rotations","zh_draft":"","zh_ai":"抗方块旋转","zh_human":"","zh":"抗方块旋转","status":"ai"}
+{"id":"N4Rt6783","en":"AM LIMITLESS","zh_draft":"","zh_ai":"AM无限","zh_human":"","zh":"AM无限","status":"ai"}
+{"id":"zOyZCSSc","en":"Baby chicken totem with hat","zh_draft":"","zh_ai":"戴帽子的婴儿鸡图腾","zh_human":"","zh":"戴帽子的婴儿鸡图腾","status":"ai"}
+{"id":"2DT6Lmq6","en":"Wind Charge Counter","zh_draft":"","zh_ai":"风充能计数器","zh_human":"","zh":"风充能计数器","status":"ai"}
+{"id":"CLfgeqOT","en":"AnimSource","zh_draft":"","zh_ai":"动画源","zh_human":"","zh":"动画源","status":"ai"}
+{"id":"TqpFxTSr","en":"Brown Pearls","zh_draft":"","zh_ai":"棕色珍珠","zh_human":"","zh":"棕色珍珠","status":"ai"}
 {"id":"ntBJh9Jw","en":"Small totem","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
 {"id":"u0Mlw4O7","en":"Old JukeBox Textures","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
 {"id":"8HetPHh2","en":"Otter 3D Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
@@ -1870,85 +1870,85 @@
 {"id":"u1BbZIuB","en":"brittle ice visual","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
 {"id":"uswQPb4E","en":"Golden Heads Instead of Enchanted Golden Apples","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
 {"id":"vCIbuaxz","en":"Visuality Barebones","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"41pMIwDC","en":"Mahiru Theme Pvp Texture pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"62GkS2SL","en":"Cold Ores","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"7arhZj8l","en":"Flint & Stuff","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"8dDTy8jR","en":"blue pvp pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9F6n3P0V","en":"Mker PvP Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9WRhd79Y","en":"ShinyEggHighlight","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"ARdln0oK","en":"Light Gray Pearls","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Axu6yeL3","en":"Pekit's Retro Computer Anvil [Light-Mode]","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CljzOAZy","en":"Shulker Crates","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CmV8RRQF","en":"Naruto Outlast","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DviUy6hS","en":"Agony PvP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GIDdVzPH","en":"[ MTR4 ] StarTrain A720","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HR9UhtWO","en":"The Dragons Tooth Totem","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"HxbYOpEA","en":"Johnnytoy Edit","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"IBrskzsO","en":"Magmivka resource pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"J06BGAEY","en":"Better Croshair","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LLphIgqA","en":"Better Redstone","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LlY7Tjes","en":"Accurate Fishing Rods","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"LrAcdctt","en":"Universal Snowy Layers","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"T9pE8sUj","en":"Create: Split the Atom Ru translate","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"U9UPr3tR","en":"No Sky Occluder","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"XF2RhJui","en":"Armor Durability","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YN8P35vO","en":"GTA VI Sky","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YNze47NT","en":"Female Hurt Sounds","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"YxZNGeDk","en":"Recognizable Ores","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"aR0mqXpQ","en":"RETmetro(MTR)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"bdhPbXLO","en":"Transparent Creepers","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cOBnuNXz","en":"Better 3D Potions","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"cdpFIYCZ","en":"borthox totems","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dRise4Ju","en":"Christmas Rocket!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"dnEBUcgZ","en":"Extremely Obvious Ores","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"gP9u0XbI","en":"Construction Wands: Revitalised","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"gUKUPRXz","en":"Anshen Crown - Dark Fantasy","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"h98Q7lzZ","en":"Breeze Wand Resource","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hcNtx9Wl","en":"Ancient Lichen","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hm7SEAS9","en":"iphone 17 totem","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"iuKH0raM","en":"PVP Moi Green","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jX4zeUQb","en":"Glow Horizon 3D","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"k9Fbuoh5","en":"Better Ping Indicator","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"lKOwbLKD","en":"Vanilla Plus Armor Durability","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"m6NgsraV","en":"Clean sunset sky overlay","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"m8GC4v8y","en":"I Hate Glow Lichen","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qGnnaEQP","en":"[BBDA] Boya's Block Destroy Animation","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qNOKZVls","en":"Fossilized Pack [Cobblemon]","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"rTkYcFtU","en":"Pekit's Retro Computer Anvil [No-GUI]","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"vQZK2KO4","en":"TheoBaldTheBird Custom Golden Apple (seed)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"vWBQPlya","en":"Half-life button sound","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"xwKYvnza","en":"Shy Guy Enderman","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"9PIPLwSA","en":"Silent Gems- Repolished Ores","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AYLzWcVX","en":"Vintage Pvp","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"AbGRuccR","en":"Viral Parrot","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"BuUMm16Y","en":"Vanilla Christmas pvp edit","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"CHQGj16T","en":"Orange Pearls","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"COJ3Mxlf","en":"Quark Pride Bees","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DF09KBX4","en":"Dino's Dragons (nulljaw only)","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"DzkFmDSX","en":"Cobblemon Legends: Arceus Designs","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"FfOhWX7j","en":"Shenzhen Metro \"Line 6\" with LCD","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"GKmniUSc","en":"No Dragon Saddles [Saint's Dragons]","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"I1FrFffp","en":"Small Items","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"J2XlSN08","en":"Rustic Reforged Textures","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"J2kQ9PIk","en":"Symmetric Discs","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"NyWCItDr","en":"Potions Reforged","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Nz6uiQVU","en":"Boat's Emissive Christmas Leaves","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"PMiUtS30","en":"Murder-Drones-Totems-MC-DS-F","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"S5DjjmaR","en":"StarHeart","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"SZZqhTrm","en":"Axolotl Hearts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"VGmfwYMy","en":"Smaller Shield","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"WxuEotvu","en":"Wyxabis HT3 Pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"Yax05j5L","en":"sh1kigami_ pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"e5MVtLrK","en":"Maroon squids","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"hDLzi9dD","en":"Golden Carrot To Pizza","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"jKSFfTyq","en":"Awesome 3D Ores!","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"kA8aH8zL","en":"[MTR4] Cursed London Underground Trains","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"nmvbmvMY","en":"LowFire","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"oEz0Ulwr","en":"Cleaner hotbar","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"qRVdApmP","en":"Carrier Pidgey Envelope x Cobblemon Resourcepack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"rqfoXboI","en":"Fixed Crystal Pixel","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"sIdhkGvQ","en":"Dark Purple Items","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"shkD1mwH","en":"Satana Song","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"sxrp7rEx","en":"Aquatic Panorama","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"u5ZfhsSb","en":"CraftGlow Go-Karts","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uaJYD8Bc","en":"justkillercam pack","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"41pMIwDC","en":"Mahiru Theme Pvp Texture pack","zh_draft":"","zh_ai":"麻衣主题PVP纹理包","zh_human":"","zh":"麻衣主题PVP纹理包","status":"ai"}
+{"id":"62GkS2SL","en":"Cold Ores","zh_draft":"","zh_ai":"冷矿石","zh_human":"","zh":"冷矿石","status":"ai"}
+{"id":"7arhZj8l","en":"Flint & Stuff","zh_draft":"","zh_ai":"燧石与配件","zh_human":"","zh":"燧石与配件","status":"ai"}
+{"id":"8dDTy8jR","en":"blue pvp pack","zh_draft":"","zh_ai":"蓝色PVP包","zh_human":"","zh":"蓝色PVP包","status":"ai"}
+{"id":"9F6n3P0V","en":"Mker PvP Pack","zh_draft":"","zh_ai":"Mker PVP包","zh_human":"","zh":"Mker PVP包","status":"ai"}
+{"id":"9WRhd79Y","en":"ShinyEggHighlight","zh_draft":"","zh_ai":"闪亮蛋高亮","zh_human":"","zh":"闪亮蛋高亮","status":"ai"}
+{"id":"ARdln0oK","en":"Light Gray Pearls","zh_draft":"","zh_ai":"浅灰色珍珠","zh_human":"","zh":"浅灰色珍珠","status":"ai"}
+{"id":"Axu6yeL3","en":"Pekit's Retro Computer Anvil [Light-Mode]","zh_draft":"","zh_ai":"Pekit复古电脑砧 [亮模式]","zh_human":"","zh":"Pekit复古电脑砧 [亮模式]","status":"ai"}
+{"id":"CljzOAZy","en":"Shulker Crates","zh_draft":"","zh_ai":"潜影箱","zh_human":"","zh":"潜影箱","status":"ai"}
+{"id":"CmV8RRQF","en":"Naruto Outlast","zh_draft":"","zh_ai":"火影忍者生存挑战","zh_human":"","zh":"火影忍者生存挑战","status":"ai"}
+{"id":"DviUy6hS","en":"Agony PvP","zh_draft":"","zh_ai":"痛苦PVP","zh_human":"","zh":"痛苦PVP","status":"ai"}
+{"id":"GIDdVzPH","en":"[ MTR4 ] StarTrain A720","zh_draft":"","zh_ai":"[ MTR4 ] 星际列车A720","zh_human":"","zh":"[ MTR4 ] 星际列车A720","status":"ai"}
+{"id":"HR9UhtWO","en":"The Dragons Tooth Totem","zh_draft":"","zh_ai":"龙牙图腾","zh_human":"","zh":"龙牙图腾","status":"ai"}
+{"id":"HxbYOpEA","en":"Johnnytoy Edit","zh_draft":"","zh_ai":"Johnnytoy编辑器","zh_human":"","zh":"Johnnytoy编辑器","status":"ai"}
+{"id":"IBrskzsO","en":"Magmivka resource pack","zh_draft":"","zh_ai":"Magmivka资源包","zh_human":"","zh":"Magmivka资源包","status":"ai"}
+{"id":"J06BGAEY","en":"Better Croshair","zh_draft":"","zh_ai":"更好的准星","zh_human":"","zh":"更好的准星","status":"ai"}
+{"id":"LLphIgqA","en":"Better Redstone","zh_draft":"","zh_ai":"更好的红石","zh_human":"","zh":"更好的红石","status":"ai"}
+{"id":"LlY7Tjes","en":"Accurate Fishing Rods","zh_draft":"","zh_ai":"精准鱼竿","zh_human":"","zh":"精准鱼竿","status":"ai"}
+{"id":"LrAcdctt","en":"Universal Snowy Layers","zh_draft":"","zh_ai":"通用雪层","zh_human":"","zh":"通用雪层","status":"ai"}
+{"id":"T9pE8sUj","en":"Create: Split the Atom Ru translate","zh_draft":"","zh_ai":"Create: 分裂原子中文翻译","zh_human":"","zh":"Create: 分裂原子中文翻译","status":"ai"}
+{"id":"U9UPr3tR","en":"No Sky Occluder","zh_draft":"","zh_ai":"无天空遮挡","zh_human":"","zh":"无天空遮挡","status":"ai"}
+{"id":"XF2RhJui","en":"Armor Durability","zh_draft":"","zh_ai":"护甲耐久度","zh_human":"","zh":"护甲耐久度","status":"ai"}
+{"id":"YN8P35vO","en":"GTA VI Sky","zh_draft":"","zh_ai":"GTA VI天空","zh_human":"","zh":"GTA VI天空","status":"ai"}
+{"id":"YNze47NT","en":"Female Hurt Sounds","zh_draft":"","zh_ai":"女性受伤声音","zh_human":"","zh":"女性受伤声音","status":"ai"}
+{"id":"YxZNGeDk","en":"Recognizable Ores","zh_draft":"","zh_ai":"可识别矿石","zh_human":"","zh":"可识别矿石","status":"ai"}
+{"id":"aR0mqXpQ","en":"RETmetro(MTR)","zh_draft":"","zh_ai":"RET地铁(MTR)","zh_human":"","zh":"RET地铁(MTR)","status":"ai"}
+{"id":"bdhPbXLO","en":"Transparent Creepers","zh_draft":"","zh_ai":"透明的爬行者","zh_human":"","zh":"透明的爬行者","status":"ai"}
+{"id":"cOBnuNXz","en":"Better 3D Potions","zh_draft":"","zh_ai":"更好的3D药水","zh_human":"","zh":"更好的3D药水","status":"ai"}
+{"id":"cdpFIYCZ","en":"borthox totems","zh_draft":"","zh_ai":"borthox图腾","zh_human":"","zh":"borthox图腾","status":"ai"}
+{"id":"dRise4Ju","en":"Christmas Rocket!","zh_draft":"","zh_ai":"圣诞火箭！","zh_human":"","zh":"圣诞火箭！","status":"ai"}
+{"id":"dnEBUcgZ","en":"Extremely Obvious Ores","zh_draft":"","zh_ai":"极其明显的矿石","zh_human":"","zh":"极其明显的矿石","status":"ai"}
+{"id":"gP9u0XbI","en":"Construction Wands: Revitalised","zh_draft":"","zh_ai":"建筑魔杖：新生","zh_human":"","zh":"建筑魔杖：新生","status":"ai"}
+{"id":"gUKUPRXz","en":"Anshen Crown - Dark Fantasy","zh_draft":"","zh_ai":"安申王冠 - 暗黑幻想","zh_human":"","zh":"安申王冠 - 暗黑幻想","status":"ai"}
+{"id":"h98Q7lzZ","en":"Breeze Wand Resource","zh_draft":"","zh_ai":"微风魔杖资源","zh_human":"","zh":"微风魔杖资源","status":"ai"}
+{"id":"hcNtx9Wl","en":"Ancient Lichen","zh_draft":"","zh_ai":"古老地衣","zh_human":"","zh":"古老地衣","status":"ai"}
+{"id":"hm7SEAS9","en":"iphone 17 totem","zh_draft":"","zh_ai":"iPhone 17图腾","zh_human":"","zh":"iPhone 17图腾","status":"ai"}
+{"id":"iuKH0raM","en":"PVP Moi Green","zh_draft":"","zh_ai":"PVP莫伊绿","zh_human":"","zh":"PVP莫伊绿","status":"ai"}
+{"id":"jX4zeUQb","en":"Glow Horizon 3D","zh_draft":"","zh_ai":"发光地平线3D","zh_human":"","zh":"发光地平线3D","status":"ai"}
+{"id":"k9Fbuoh5","en":"Better Ping Indicator","zh_draft":"","zh_ai":"更好的ping指示器","zh_human":"","zh":"更好的ping指示器","status":"ai"}
+{"id":"lKOwbLKD","en":"Vanilla Plus Armor Durability","zh_draft":"","zh_ai":"香草增强护甲耐久度","zh_human":"","zh":"香草增强护甲耐久度","status":"ai"}
+{"id":"m6NgsraV","en":"Clean sunset sky overlay","zh_draft":"","zh_ai":"清新日落天空叠加","zh_human":"","zh":"清新日落天空叠加","status":"ai"}
+{"id":"m8GC4v8y","en":"I Hate Glow Lichen","zh_draft":"","zh_ai":"讨厌发光苔藓","zh_human":"","zh":"讨厌发光苔藓","status":"ai"}
+{"id":"qGnnaEQP","en":"[BBDA] Boya's Block Destroy Animation","zh_draft":"","zh_ai":"博亚方块破坏动画","zh_human":"","zh":"博亚方块破坏动画","status":"ai"}
+{"id":"qNOKZVls","en":"Fossilized Pack [Cobblemon]","zh_draft":"","zh_ai":"化石包 [圆石兽]","zh_human":"","zh":"化石包 [圆石兽]","status":"ai"}
+{"id":"rTkYcFtU","en":"Pekit's Retro Computer Anvil [No-GUI]","zh_draft":"","zh_ai":"佩基特复古电脑砧板 [无GUI]","zh_human":"","zh":"佩基特复古电脑砧板 [无GUI]","status":"ai"}
+{"id":"vQZK2KO4","en":"TheoBaldTheBird Custom Golden Apple (seed)","zh_draft":"","zh_ai":"特奥巴德定制金苹果（种子）","zh_human":"","zh":"特奥巴德定制金苹果（种子）","status":"ai"}
+{"id":"vWBQPlya","en":"Half-life button sound","zh_draft":"","zh_ai":"半衰期按钮音效","zh_human":"","zh":"半衰期按钮音效","status":"ai"}
+{"id":"xwKYvnza","en":"Shy Guy Enderman","zh_draft":"","zh_ai":"害羞的末影人","zh_human":"","zh":"害羞的末影人","status":"ai"}
+{"id":"9PIPLwSA","en":"Silent Gems- Repolished Ores","zh_draft":"","zh_ai":"寂静宝石-重磨矿石","zh_human":"","zh":"寂静宝石-重磨矿石","status":"ai"}
+{"id":"AYLzWcVX","en":"Vintage Pvp","zh_draft":"","zh_ai":"复古PvP","zh_human":"","zh":"复古PvP","status":"ai"}
+{"id":"AbGRuccR","en":"Viral Parrot","zh_draft":"","zh_ai":"病毒鹦鹉","zh_human":"","zh":"病毒鹦鹉","status":"ai"}
+{"id":"BuUMm16Y","en":"Vanilla Christmas pvp edit","zh_draft":"","zh_ai":"原味圣诞PvP编辑","zh_human":"","zh":"原味圣诞PvP编辑","status":"ai"}
+{"id":"CHQGj16T","en":"Orange Pearls","zh_draft":"","zh_ai":"橙色珍珠","zh_human":"","zh":"橙色珍珠","status":"ai"}
+{"id":"COJ3Mxlf","en":"Quark Pride Bees","zh_draft":"","zh_ai":"夸克骄傲蜜蜂","zh_human":"","zh":"夸克骄傲蜜蜂","status":"ai"}
+{"id":"DF09KBX4","en":"Dino's Dragons (nulljaw only)","zh_draft":"","zh_ai":"恐龙的龙（仅无颌）","zh_human":"","zh":"恐龙的龙（仅无颌）","status":"ai"}
+{"id":"DzkFmDSX","en":"Cobblemon Legends: Arceus Designs","zh_draft":"","zh_ai":"圆石兽传说：阿露露斯设计","zh_human":"","zh":"圆石兽传说：阿露露斯设计","status":"ai"}
+{"id":"FfOhWX7j","en":"Shenzhen Metro \"Line 6\" with LCD","zh_draft":"","zh_ai":"深圳地铁“6号线”带LCD","zh_human":"","zh":"深圳地铁“6号线”带LCD","status":"ai"}
+{"id":"GKmniUSc","en":"No Dragon Saddles [Saint's Dragons]","zh_draft":"","zh_ai":"无龙鞍 [圣龙]","zh_human":"","zh":"无龙鞍 [圣龙]","status":"ai"}
+{"id":"I1FrFffp","en":"Small Items","zh_draft":"","zh_ai":"小型物品","zh_human":"","zh":"小型物品","status":"ai"}
+{"id":"J2XlSN08","en":"Rustic Reforged Textures","zh_draft":"","zh_ai":"乡村重铸纹理","zh_human":"","zh":"乡村重铸纹理","status":"ai"}
+{"id":"J2kQ9PIk","en":"Symmetric Discs","zh_draft":"","zh_ai":"对称圆盘","zh_human":"","zh":"对称圆盘","status":"ai"}
+{"id":"NyWCItDr","en":"Potions Reforged","zh_draft":"","zh_ai":"药水重铸","zh_human":"","zh":"药水重铸","status":"ai"}
+{"id":"Nz6uiQVU","en":"Boat's Emissive Christmas Leaves","zh_draft":"","zh_ai":"船发光圣诞树叶","zh_human":"","zh":"船发光圣诞树叶","status":"ai"}
+{"id":"PMiUtS30","en":"Murder-Drones-Totems-MC-DS-F","zh_draft":"","zh_ai":"谋杀-无人机-图腾-MC-DS-F","zh_human":"","zh":"谋杀-无人机-图腾-MC-DS-F","status":"ai"}
+{"id":"S5DjjmaR","en":"StarHeart","zh_draft":"","zh_ai":"星之心","zh_human":"","zh":"星之心","status":"ai"}
+{"id":"SZZqhTrm","en":"Axolotl Hearts","zh_draft":"","zh_ai":"蝾螈之心","zh_human":"","zh":"蝾螈之心","status":"ai"}
+{"id":"VGmfwYMy","en":"Smaller Shield","zh_draft":"","zh_ai":"小盾牌","zh_human":"","zh":"小盾牌","status":"ai"}
+{"id":"WxuEotvu","en":"Wyxabis HT3 Pack","zh_draft":"","zh_ai":"威克斯比斯HT3包","zh_human":"","zh":"威克斯比斯HT3包","status":"ai"}
+{"id":"Yax05j5L","en":"sh1kigami_ pack","zh_draft":"","zh_ai":"sh1kigami_包","zh_human":"","zh":"sh1kigami_包","status":"ai"}
+{"id":"e5MVtLrK","en":"Maroon squids","zh_draft":"","zh_ai":"深红色乌贼","zh_human":"","zh":"深红色乌贼","status":"ai"}
+{"id":"hDLzi9dD","en":"Golden Carrot To Pizza","zh_draft":"","zh_ai":"金胡萝卜到披萨","zh_human":"","zh":"金胡萝卜到披萨","status":"ai"}
+{"id":"jKSFfTyq","en":"Awesome 3D Ores!","zh_draft":"","zh_ai":"惊人的3D矿石！","zh_human":"","zh":"惊人的3D矿石！","status":"ai"}
+{"id":"kA8aH8zL","en":"[MTR4] Cursed London Underground Trains","zh_draft":"","zh_ai":"[MTR4] 咒怨伦敦地铁列车","zh_human":"","zh":"[MTR4] 咒怨伦敦地铁列车","status":"ai"}
+{"id":"nmvbmvMY","en":"LowFire","zh_draft":"","zh_ai":"低火","zh_human":"","zh":"低火","status":"ai"}
+{"id":"oEz0Ulwr","en":"Cleaner hotbar","zh_draft":"","zh_ai":"更干净的快捷栏","zh_human":"","zh":"更干净的快捷栏","status":"ai"}
+{"id":"qRVdApmP","en":"Carrier Pidgey Envelope x Cobblemon Resourcepack","zh_draft":"","zh_ai":"信鸽信封 x 圆石兽资源包","zh_human":"","zh":"信鸽信封 x 圆石兽资源包","status":"ai"}
+{"id":"rqfoXboI","en":"Fixed Crystal Pixel","zh_draft":"","zh_ai":"固定水晶像素","zh_human":"","zh":"固定水晶像素","status":"ai"}
+{"id":"sIdhkGvQ","en":"Dark Purple Items","zh_draft":"","zh_ai":"深紫色物品","zh_human":"","zh":"深紫色物品","status":"ai"}
+{"id":"shkD1mwH","en":"Satana Song","zh_draft":"","zh_ai":"撒旦之歌","zh_human":"","zh":"撒旦之歌","status":"ai"}
+{"id":"sxrp7rEx","en":"Aquatic Panorama","zh_draft":"","zh_ai":"水景全景","zh_human":"","zh":"水景全景","status":"ai"}
+{"id":"u5ZfhsSb","en":"CraftGlow Go-Karts","zh_draft":"","zh_ai":"CraftGlow 赛车","zh_human":"","zh":"CraftGlow 赛车","status":"ai"}
+{"id":"uaJYD8Bc","en":"justkillercam pack","zh_draft":"","zh_ai":"justkillercam 包","zh_human":"","zh":"justkillercam 包","status":"ai"}
