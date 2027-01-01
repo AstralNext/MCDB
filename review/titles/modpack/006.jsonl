@@ -2453,7 +2453,7 @@
 {"id":"luL5uWAa","en":"FactoryCraft Fullpack","zh_draft":"","zh_ai":"工厂工艺完整包","zh_human":"","zh":"工厂工艺完整包","status":"ai"}
 {"id":"3IHEFlPR","en":"Vanilla Adventure!","zh_draft":"","zh_ai":"原版冒险","zh_human":"","zh":"原版冒险","status":"ai"}
 {"id":"hyUlw0qx","en":"ReforgeSMP Modpack","zh_draft":"","zh_ai":"重铸SMP模组包","zh_human":"","zh":"重铸SMP模组包","status":"ai"}
-{"id":"Bc0Ed9By","en":"Crazy Craft Modded SMP","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"3c0snuLj","en":"Forged Horizons","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"uYeAnD84","en":"Poke Journeys","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
-{"id":"B9ZX7ttV","en":"AeroDynamics | Repacked","zh_draft":"","zh_ai":"","zh_human":"","zh":"","status":"pending"}
+{"id":"Bc0Ed9By","en":"Crazy Craft Modded SMP","zh_draft":"","zh_ai":"疯狂工艺模组化生存模式","zh_human":"","zh":"疯狂工艺模组化生存模式","status":"ai"}
+{"id":"3c0snuLj","en":"Forged Horizons","zh_draft":"","zh_ai":"锻造地平线","zh_human":"","zh":"锻造地平线","status":"ai"}
+{"id":"uYeAnD84","en":"Poke Journeys","zh_draft":"","zh_ai":"宝可梦之旅","zh_human":"","zh":"宝可梦之旅","status":"ai"}
+{"id":"B9ZX7ttV","en":"AeroDynamics | Repacked","zh_draft":"","zh_ai":"空气动力学 | 重新打包","zh_human":"","zh":"空气动力学 | 重新打包","status":"ai"}
